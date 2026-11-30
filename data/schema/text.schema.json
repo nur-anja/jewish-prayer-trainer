@@ -170,7 +170,7 @@
           ]
         },
         "type": {
-          "description": "Kind of pronoun; only on pos pronoun. Pronoun suffixes are always personal. The article followed by a 3rd person personal pronoun, meaning that or those, is one demonstrative part, with the article and the personal pronoun as its nested parts.",
+          "description": "Kind of pronoun; only on pos pronoun. Pronoun suffixes are always personal. A 3rd person pronoun after the article, meaning that or those, is personal: the word's meaning gives the demonstrative sense.",
           "enum": ["personal", "demonstrative", "interrogative"]
         },
         "binyan": {
@@ -209,7 +209,7 @@
           "const": true
         },
         "parts": {
-          "description": "The parts a part is built from, given only for a preposition built from a preposition and a noun, and for a demonstrative built from the article and a 3rd person personal pronoun. Each follows the rules for parts.",
+          "description": "The parts a preposition is built from, given where it is built from a preposition and a noun but stands as one part. Each follows the rules for parts.",
           "type": "array",
           "minItems": 2,
           "items": { "$ref": "#/$defs/part" }
