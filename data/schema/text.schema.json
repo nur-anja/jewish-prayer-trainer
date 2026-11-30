@@ -68,6 +68,10 @@
           "type": "array",
           "minItems": 1,
           "items": { "$ref": "#/$defs/clause" }
+        },
+        "condition": {
+          "description": "Who says the line, given where the siddur prints different wordings for men and for women. Each wording is its own line with its condition, the men's first; where only part of a line differs, each wording of that part is its own clause with its condition instead, and the line has none. Left out for a line everyone says.",
+          "$ref": "#/$defs/condition"
         }
       }
     },
@@ -92,6 +96,10 @@
           "type": "array",
           "minItems": 1,
           "items": { "$ref": "#/$defs/word" }
+        },
+        "condition": {
+          "description": "Who says the clause, given only where part of its line has different wordings for men and for women; see the line's condition.",
+          "$ref": "#/$defs/condition"
         }
       }
     },
@@ -343,6 +351,9 @@
           "then": { "properties": { "gender": false } }
         }
       ]
+    },
+    "condition": {
+      "enum": ["men", "women"]
     },
     "root": {
       "description": "3 or 4 Hebrew letters separated by hyphens, e.g. \"ש-מ-ר\". Only the last letter may be a final form, and it must be one where it exists (\"ל-א-ך\", not \"ל-א-כ\"), so each root has exactly one spelling.",
