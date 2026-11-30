@@ -1,0 +1,2652 @@
+{
+  "id": "birkot_hashachar",
+  "title": "Birkot HaShachar",
+  "kind": "prose",
+  "sections": [
+    {
+      "title": "Hanoten Lasechvi Vinah",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, הַנּוֹתֵן לַשֶּׂכְוִי בִינָה לְהַבְחִין בֵּין יוֹם וּבֵין לָיְלָה.",
+          "translation": "B.A.A.E.M.H, Who gives the rooster understanding to distinguish between day and night.",
+          "clauses": [
+            {
+              "hebrew": "הַנּוֹתֵן לַשֶּׂכְוִי בִינָה לְהַבְחִין בֵּין יוֹם וּבֵין לָיְלָה",
+              "translation": "Who gives the rooster understanding to distinguish between day and night",
+              "words": [
+                {
+                  "hebrew": "הַנּוֹתֵן",
+                  "meaning": "the One who gives",
+                  "parts": [
+                    {
+                      "hebrew": "הַ־",
+                      "meaning": "the",
+                      "pos": "article"
+                    },
+                    {
+                      "hebrew": "נוֹתֵן",
+                      "meaning": "giving",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "נ-ת-ן"
+                },
+                {
+                  "hebrew": "לַשֶּׂכְוִי",
+                  "meaning": "to the rooster",
+                  "parts": [
+                    {
+                      "hebrew": "לַ־",
+                      "meaning": "to the",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "שֶׂכְוִי",
+                      "meaning": "rooster, mind",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "בִינָה",
+                  "meaning": "understanding",
+                  "parts": [
+                    {
+                      "hebrew": "בִּינָה",
+                      "meaning": "understanding",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ב-י-ן"
+                },
+                {
+                  "hebrew": "לְהַבְחִין",
+                  "meaning": "to distinguish",
+                  "parts": [
+                    {
+                      "hebrew": "לְהַבְחִין",
+                      "meaning": "to distinguish",
+                      "pos": "verb",
+                      "binyan": "hifil",
+                      "form": "infinitive-construct"
+                    }
+                  ],
+                  "root": "ב-ח-ן"
+                },
+                {
+                  "hebrew": "בֵּין",
+                  "meaning": "between",
+                  "parts": [
+                    {
+                      "hebrew": "בֵּין",
+                      "meaning": "between",
+                      "pos": "preposition"
+                    }
+                  ],
+                  "root": "ב-י-ן"
+                },
+                {
+                  "hebrew": "יוֹם",
+                  "meaning": "day",
+                  "parts": [
+                    {
+                      "hebrew": "יוֹם",
+                      "meaning": "day",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "י-ו-ם"
+                },
+                {
+                  "hebrew": "וּבֵין",
+                  "meaning": "and between",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "בֵּין",
+                      "meaning": "between",
+                      "pos": "preposition"
+                    }
+                  ],
+                  "root": "ב-י-ן"
+                },
+                {
+                  "hebrew": "לָיְלָה",
+                  "meaning": "night",
+                  "parts": [
+                    {
+                      "hebrew": "לַיְלָה",
+                      "meaning": "night",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ל-י-ל"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Shelo Asani Goy",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, שֶׁלֹּא עָשַׂנִי גּוֹי.",
+          "translation": "B.A.A.E.M.H, Who has not made me [a] gentile.",
+          "clauses": [
+            {
+              "hebrew": "שֶׁלֹּא עָשַׂנִי גּוֹי",
+              "translation": "Who has not made me [a] gentile",
+              "words": [
+                {
+                  "hebrew": "שֶׁלֹּא",
+                  "meaning": "that not",
+                  "parts": [
+                    {
+                      "hebrew": "שֶׁ־",
+                      "meaning": "that",
+                      "pos": "particle"
+                    },
+                    {
+                      "hebrew": "לֹא",
+                      "meaning": "not",
+                      "pos": "adverb"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "עָשַׂנִי",
+                  "meaning": "He made me",
+                  "parts": [
+                    {
+                      "hebrew": "עָשָׂה",
+                      "meaning": "He made",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "past",
+                      "person": 3,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־נִי",
+                      "meaning": "me",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ש-ה"
+                },
+                {
+                  "hebrew": "גּוֹי",
+                  "meaning": "gentile",
+                  "parts": [
+                    {
+                      "hebrew": "גּוֹי",
+                      "meaning": "nation, gentile",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ג-ו-י"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Shelo Asani Aved",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, שֶׁלֹּא עָשַׂנִי עָבֶד.",
+          "translation": "B.A.A.E.M.H, Who has not made me [a] slave.",
+          "clauses": [
+            {
+              "hebrew": "שֶׁלֹּא עָשַׂנִי עָבֶד",
+              "translation": "Who has not made me [a] slave",
+              "words": [
+                {
+                  "hebrew": "שֶׁלֹּא",
+                  "meaning": "that not",
+                  "parts": [
+                    {
+                      "hebrew": "שֶׁ־",
+                      "meaning": "that",
+                      "pos": "particle"
+                    },
+                    {
+                      "hebrew": "לֹא",
+                      "meaning": "not",
+                      "pos": "adverb"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "עָשַׂנִי",
+                  "meaning": "He made me",
+                  "parts": [
+                    {
+                      "hebrew": "עָשָׂה",
+                      "meaning": "He made",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "past",
+                      "person": 3,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־נִי",
+                      "meaning": "me",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ש-ה"
+                },
+                {
+                  "hebrew": "עָבֶד",
+                  "meaning": "slave",
+                  "parts": [
+                    {
+                      "hebrew": "עֶבֶד",
+                      "meaning": "slave, servant",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ב-ד"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Shelo Asani Isha",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, שֶׁלֹּא עָשַׂנִי אִשָּׁה.",
+          "translation": "B.A.A.E.M.H, Who has not made me [a] woman.",
+          "clauses": [
+            {
+              "hebrew": "שֶׁלֹּא עָשַׂנִי אִשָּׁה",
+              "translation": "Who has not made me [a] woman",
+              "words": [
+                {
+                  "hebrew": "שֶׁלֹּא",
+                  "meaning": "that not",
+                  "parts": [
+                    {
+                      "hebrew": "שֶׁ־",
+                      "meaning": "that",
+                      "pos": "particle"
+                    },
+                    {
+                      "hebrew": "לֹא",
+                      "meaning": "not",
+                      "pos": "adverb"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "עָשַׂנִי",
+                  "meaning": "He made me",
+                  "parts": [
+                    {
+                      "hebrew": "עָשָׂה",
+                      "meaning": "He made",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "past",
+                      "person": 3,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־נִי",
+                      "meaning": "me",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ש-ה"
+                },
+                {
+                  "hebrew": "אִשָּׁה",
+                  "meaning": "woman",
+                  "parts": [
+                    {
+                      "hebrew": "אִשָּׁה",
+                      "meaning": "woman, wife",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg",
+                      "assimilated": "nun"
+                    }
+                  ],
+                  "root": "א-נ-ש"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "She'asani Kirtzono",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, שֶׁעָשַׂנִי כִּרְצוֹנוֹ.",
+          "translation": "B.A.A.E.M.H, Who has made me according to His will.",
+          "clauses": [
+            {
+              "hebrew": "שֶׁעָשַׂנִי כִּרְצוֹנוֹ",
+              "translation": "Who has made me according to His will",
+              "words": [
+                {
+                  "hebrew": "שֶׁעָשַׂנִי",
+                  "meaning": "that He made me",
+                  "parts": [
+                    {
+                      "hebrew": "שֶׁ־",
+                      "meaning": "that",
+                      "pos": "particle"
+                    },
+                    {
+                      "hebrew": "עָשָׂה",
+                      "meaning": "He made",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "past",
+                      "person": 3,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־נִי",
+                      "meaning": "me",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ש-ה"
+                },
+                {
+                  "hebrew": "כִּרְצוֹנוֹ",
+                  "meaning": "according to His will",
+                  "parts": [
+                    {
+                      "hebrew": "כִּ־",
+                      "meaning": "according to",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "רְצוֹן",
+                      "meaning": "will of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־וֹ",
+                      "meaning": "His",
+                      "pos": "pronoun-suffix",
+                      "person": 3,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ר-צ-ה"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pokeach Ivrim",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, פּוֹקֵחַ עִוְרִים.",
+          "translation": "B.A.A.E.M.H, Who opens [the eyes of the] blind.",
+          "clauses": [
+            {
+              "hebrew": "פּוֹקֵחַ עִוְרִים",
+              "translation": "Who opens [the eyes of the] blind",
+              "words": [
+                {
+                  "hebrew": "פּוֹקֵחַ",
+                  "meaning": "the One who opens",
+                  "parts": [
+                    {
+                      "hebrew": "פּוֹקֵחַ",
+                      "meaning": "opening",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "פ-ק-ח"
+                },
+                {
+                  "hebrew": "עִוְרִים",
+                  "meaning": "blind",
+                  "parts": [
+                    {
+                      "hebrew": "עִוְרִים",
+                      "meaning": "blind",
+                      "pos": "adjective",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ע-ו-ר"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Malbish Arumim",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, מַלְבִּישׁ עֲרֻמִּים.",
+          "translation": "B.A.A.E.M.H, Who clothes [the] naked.",
+          "clauses": [
+            {
+              "hebrew": "מַלְבִּישׁ עֲרֻמִּים",
+              "translation": "Who clothes [the] naked",
+              "words": [
+                {
+                  "hebrew": "מַלְבִּישׁ",
+                  "meaning": "the One who clothes",
+                  "parts": [
+                    {
+                      "hebrew": "מַלְבִּישׁ",
+                      "meaning": "clothing",
+                      "pos": "verb",
+                      "binyan": "hifil",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ל-ב-ש"
+                },
+                {
+                  "hebrew": "עֲרֻמִּים",
+                  "meaning": "naked",
+                  "parts": [
+                    {
+                      "hebrew": "עֲרֻמִּים",
+                      "meaning": "naked",
+                      "pos": "adjective",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ע-ר-ם"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Matir Asurim",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, מַתִּיר אֲסוּרִים.",
+          "translation": "B.A.A.E.M.H, Who releases prisoners.",
+          "clauses": [
+            {
+              "hebrew": "מַתִּיר אֲסוּרִים",
+              "translation": "Who releases prisoners",
+              "words": [
+                {
+                  "hebrew": "מַתִּיר",
+                  "meaning": "the One who releases",
+                  "parts": [
+                    {
+                      "hebrew": "מַתִּיר",
+                      "meaning": "releasing",
+                      "pos": "verb",
+                      "binyan": "hifil",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg",
+                      "assimilated": "nun"
+                    }
+                  ],
+                  "root": "נ-ת-ר"
+                },
+                {
+                  "hebrew": "אֲסוּרִים",
+                  "meaning": "prisoners",
+                  "parts": [
+                    {
+                      "hebrew": "אֲסוּרִים",
+                      "meaning": "bound, imprisoned",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "passive-participle",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "א-ס-ר"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Zokef Kefufim",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, זוֹקֵף כְּפוּפִים.",
+          "translation": "B.A.A.E.M.H, Who straightens [the] bent.",
+          "clauses": [
+            {
+              "hebrew": "זוֹקֵף כְּפוּפִים",
+              "translation": "Who straightens [the] bent",
+              "words": [
+                {
+                  "hebrew": "זוֹקֵף",
+                  "meaning": "the One who straightens",
+                  "parts": [
+                    {
+                      "hebrew": "זוֹקֵף",
+                      "meaning": "straightening",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ז-ק-ף"
+                },
+                {
+                  "hebrew": "כְּפוּפִים",
+                  "meaning": "those who are bent",
+                  "parts": [
+                    {
+                      "hebrew": "כְּפוּפִים",
+                      "meaning": "bent",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "passive-participle",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "כ-פ-ף"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Roka Ha'aretz",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, רוֹקַע הָאָרֶץ עַל הַמָּיִם.",
+          "translation": "B.A.A.E.M.H, Who spreads out the earth upon the waters.",
+          "clauses": [
+            {
+              "hebrew": "רוֹקַע הָאָרֶץ עַל הַמָּיִם",
+              "translation": "Who spreads out the earth upon the waters",
+              "words": [
+                {
+                  "hebrew": "רוֹקַע",
+                  "meaning": "the One who spreads out",
+                  "parts": [
+                    {
+                      "hebrew": "רוֹקַע",
+                      "meaning": "spreading out",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ר-ק-ע"
+                },
+                {
+                  "hebrew": "הָאָרֶץ",
+                  "meaning": "the earth",
+                  "parts": [
+                    {
+                      "hebrew": "הָ־",
+                      "meaning": "the",
+                      "pos": "article"
+                    },
+                    {
+                      "hebrew": "אֶרֶץ",
+                      "meaning": "earth, land",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "א-ר-ץ"
+                },
+                {
+                  "hebrew": "עַל",
+                  "meaning": "upon",
+                  "parts": [
+                    {
+                      "hebrew": "עַל",
+                      "meaning": "upon",
+                      "pos": "preposition"
+                    }
+                  ],
+                  "root": "ע-ל-ה"
+                },
+                {
+                  "hebrew": "הַמָּיִם",
+                  "meaning": "the waters",
+                  "parts": [
+                    {
+                      "hebrew": "הַ־",
+                      "meaning": "the",
+                      "pos": "article"
+                    },
+                    {
+                      "hebrew": "מַיִם",
+                      "meaning": "water",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "מ-י-ם"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "She'asa Li Kol Tzorki",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, שֶׁעָשָׂה לִּי כָּל צָרְכִּי.",
+          "translation": "B.A.A.E.M.H, Who has provided for me all my needs.",
+          "clauses": [
+            {
+              "hebrew": "שֶׁעָשָׂה לִּי כָּל צָרְכִּי",
+              "translation": "Who has provided for me all my needs",
+              "words": [
+                {
+                  "hebrew": "שֶׁעָשָׂה",
+                  "meaning": "that He did",
+                  "parts": [
+                    {
+                      "hebrew": "שֶׁ־",
+                      "meaning": "that",
+                      "pos": "particle"
+                    },
+                    {
+                      "hebrew": "עָשָׂה",
+                      "meaning": "He did",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "past",
+                      "person": 3,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ש-ה"
+                },
+                {
+                  "hebrew": "לִּי",
+                  "meaning": "for me",
+                  "parts": [
+                    {
+                      "hebrew": "לְ־",
+                      "meaning": "for",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "־ִי",
+                      "meaning": "me",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "sg"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "כָּל",
+                  "meaning": "all of",
+                  "parts": [
+                    {
+                      "hebrew": "כָּל",
+                      "meaning": "all of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "כ-ל-ל"
+                },
+                {
+                  "hebrew": "צָרְכִּי",
+                  "meaning": "my need",
+                  "parts": [
+                    {
+                      "hebrew": "צֹרֶךְ",
+                      "meaning": "need of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ִי",
+                      "meaning": "my",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "צ-ר-ך"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hameichin Mitzadei Gaver",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, הַמֵּכִין מִצְעֲדֵי גָבֶר.",
+          "translation": "B.A.A.E.M.H, Who establishes [the] steps of man.",
+          "clauses": [
+            {
+              "hebrew": "הַמֵּכִין מִצְעֲדֵי גָבֶר",
+              "translation": "Who establishes [the] steps of man",
+              "words": [
+                {
+                  "hebrew": "הַמֵּכִין",
+                  "meaning": "the One who establishes",
+                  "parts": [
+                    {
+                      "hebrew": "הַ־",
+                      "meaning": "the",
+                      "pos": "article"
+                    },
+                    {
+                      "hebrew": "מֵכִין",
+                      "meaning": "preparing, establishing",
+                      "pos": "verb",
+                      "binyan": "hifil",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "כ-ו-ן"
+                },
+                {
+                  "hebrew": "מִצְעֲדֵי",
+                  "meaning": "steps of",
+                  "parts": [
+                    {
+                      "hebrew": "מִצְעֲדֵי",
+                      "meaning": "steps of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl",
+                      "construct": true,
+                      "pattern": "mem-prefix"
+                    }
+                  ],
+                  "root": "צ-ע-ד"
+                },
+                {
+                  "hebrew": "גָבֶר",
+                  "meaning": "man",
+                  "parts": [
+                    {
+                      "hebrew": "גֶּבֶר",
+                      "meaning": "man",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ג-ב-ר"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ozer Yisrael",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, אוֹזֵר יִשְׂרָאֵל בִּגְבוּרָה.",
+          "translation": "B.A.A.E.M.H, Who girds Israel with might.",
+          "clauses": [
+            {
+              "hebrew": "אוֹזֵר יִשְׂרָאֵל בִּגְבוּרָה",
+              "translation": "Who girds Israel with might",
+              "words": [
+                {
+                  "hebrew": "אוֹזֵר",
+                  "meaning": "the One who girds",
+                  "parts": [
+                    {
+                      "hebrew": "אוֹזֵר",
+                      "meaning": "girding",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "א-ז-ר"
+                },
+                {
+                  "hebrew": "יִשְׂרָאֵל",
+                  "meaning": "Israel",
+                  "parts": [
+                    {
+                      "hebrew": "יִשְׂרָאֵל",
+                      "meaning": "Israel",
+                      "pos": "name",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ר-ה"
+                },
+                {
+                  "hebrew": "בִּגְבוּרָה",
+                  "meaning": "with might",
+                  "parts": [
+                    {
+                      "hebrew": "בִּ־",
+                      "meaning": "with",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "גְּבוּרָה",
+                      "meaning": "might",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ג-ב-ר"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Oter Yisrael",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, עוֹטֵר יִשְׂרָאֵל בְּתִפְאָרָה.",
+          "translation": "B.A.A.E.M.H, Who crowns Israel with glory.",
+          "clauses": [
+            {
+              "hebrew": "עוֹטֵר יִשְׂרָאֵל בְּתִפְאָרָה",
+              "translation": "Who crowns Israel with glory",
+              "words": [
+                {
+                  "hebrew": "עוֹטֵר",
+                  "meaning": "the One who crowns",
+                  "parts": [
+                    {
+                      "hebrew": "עוֹטֵר",
+                      "meaning": "crowning",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ט-ר"
+                },
+                {
+                  "hebrew": "יִשְׂרָאֵל",
+                  "meaning": "Israel",
+                  "parts": [
+                    {
+                      "hebrew": "יִשְׂרָאֵל",
+                      "meaning": "Israel",
+                      "pos": "name",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ר-ה"
+                },
+                {
+                  "hebrew": "בְּתִפְאָרָה",
+                  "meaning": "with glory",
+                  "parts": [
+                    {
+                      "hebrew": "בְּ־",
+                      "meaning": "with",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "תִּפְאָרָה",
+                      "meaning": "glory, splendor",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg",
+                      "pattern": "tav-prefix"
+                    }
+                  ],
+                  "root": "פ-א-ר"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hanoten Laya'ef Koach",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, הַנּוֹתֵן לַיָּעֵף כֹּחַ.",
+          "translation": "B.A.A.E.M.H, Who gives strength to the weary.",
+          "clauses": [
+            {
+              "hebrew": "הַנּוֹתֵן לַיָּעֵף כֹּחַ",
+              "translation": "Who gives strength to the weary",
+              "words": [
+                {
+                  "hebrew": "הַנּוֹתֵן",
+                  "meaning": "the One who gives",
+                  "parts": [
+                    {
+                      "hebrew": "הַ־",
+                      "meaning": "the",
+                      "pos": "article"
+                    },
+                    {
+                      "hebrew": "נוֹתֵן",
+                      "meaning": "giving",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "נ-ת-ן"
+                },
+                {
+                  "hebrew": "לַיָּעֵף",
+                  "meaning": "to the weary",
+                  "parts": [
+                    {
+                      "hebrew": "לַ־",
+                      "meaning": "to the",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "יָעֵף",
+                      "meaning": "weary",
+                      "pos": "adjective",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "י-ע-ף"
+                },
+                {
+                  "hebrew": "כֹּחַ",
+                  "meaning": "strength",
+                  "parts": [
+                    {
+                      "hebrew": "כֹּחַ",
+                      "meaning": "strength",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hama'avir Sheina",
+      "lines": [
+        {
+          "hebrew": "בא״י אמ״ה, הַמַּעֲבִיר שֵׁנָה מֵעֵינָי וּתְנוּמָה מֵעַפְעַפָּי.",
+          "translation": "B.A.A.E.M.H, Who removes sleep from my eyes and slumber from my eyelids.",
+          "clauses": [
+            {
+              "hebrew": "הַמַּעֲבִיר שֵׁנָה מֵעֵינָי וּתְנוּמָה מֵעַפְעַפָּי",
+              "translation": "Who removes sleep from my eyes and slumber from my eyelids",
+              "words": [
+                {
+                  "hebrew": "הַמַּעֲבִיר",
+                  "meaning": "the One who removes",
+                  "parts": [
+                    {
+                      "hebrew": "הַ־",
+                      "meaning": "the",
+                      "pos": "article"
+                    },
+                    {
+                      "hebrew": "מַעֲבִיר",
+                      "meaning": "causing to pass, removing",
+                      "pos": "verb",
+                      "binyan": "hifil",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ב-ר"
+                },
+                {
+                  "hebrew": "שֵׁנָה",
+                  "meaning": "sleep",
+                  "parts": [
+                    {
+                      "hebrew": "שֵׁנָה",
+                      "meaning": "sleep",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "י-ש-ן"
+                },
+                {
+                  "hebrew": "מֵעֵינָי",
+                  "meaning": "from my eyes",
+                  "parts": [
+                    {
+                      "hebrew": "מֵ־",
+                      "meaning": "from",
+                      "pos": "preposition",
+                      "assimilated": "nun"
+                    },
+                    {
+                      "hebrew": "עֵינֵי",
+                      "meaning": "eyes of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "dual",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ָי",
+                      "meaning": "my",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-י-ן"
+                },
+                {
+                  "hebrew": "וּתְנוּמָה",
+                  "meaning": "and slumber",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "תְּנוּמָה",
+                      "meaning": "slumber",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg",
+                      "pattern": "tav-prefix"
+                    }
+                  ],
+                  "root": "נ-ו-ם"
+                },
+                {
+                  "hebrew": "מֵעַפְעַפָּי",
+                  "meaning": "from my eyelids",
+                  "parts": [
+                    {
+                      "hebrew": "מֵ־",
+                      "meaning": "from",
+                      "pos": "preposition",
+                      "assimilated": "nun"
+                    },
+                    {
+                      "hebrew": "עַפְעַפֵּי",
+                      "meaning": "eyelids of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "dual",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ָי",
+                      "meaning": "my",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "sg"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hebrew": "וִיהִי רָצוֹן מִלְּפָנֶיךָ יְיָ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁתַּרְגִּילֵנוּ בְּתוֹרָתֶךָ, וְדַבְּקֵנוּ בְּמִצְוֹתֶיךָ, וְאַל תְּבִיאֵנוּ לֹא לִידֵי חֵטְא, וְלֹא לִידֵי עֲבֵרָה וְעָוֹן, וְלֹא לִידֵי נִסָּיוֹן, וְלֹא לִידֵי בִזָּיוֹן, וְאַל תַּשְׁלֶט בָּנוּ יֵצֶר הָרָע, וְהַרְחִיקֵנוּ מֵאָדָם רָע וּמֵחָבֵר רָע, וְדַבְּקֵנוּ בְּיֵצֶר הַטּוֹב וּבְמַעֲשִׂים טוֹבִים, וְכוֹף אֶת יִצְרֵנוּ לְהִשְׁתַּעְבֶּד לָךְ, וּתְנֵנוּ הַיּוֹם וּבְכָל יוֹם לְחֵן וּלְחֶסֶד וּלְרַחֲמִים בְּעֵינֶיךָ וּבְעֵינֵי כָל רוֹאֵינוּ, וְתִגְמְלֵנוּ חֲסָדִים טוֹבִים.",
+          "translation": "And may it be [the] will from before You, the LORD our God and God of our fathers, that You will accustom us to Your Torah, and attach us to Your commandments, and do not bring us, neither into [the] hands of sin, nor into [the] hands of transgression and iniquity, nor into [the] hands of trial, nor into [the] hands of disgrace, and do not let [the] evil inclination rule over us, and distance us from [an] evil person and from [an] evil companion, and attach us to the good inclination and to good deeds, and compel our inclination to be subservient to You, and grant us, today and every day, grace and kindness and mercy in Your eyes and in the eyes of all who see us, and bestow upon us good kindnesses.",
+          "clauses": [
+            {
+              "hebrew": "וִיהִי רָצוֹן מִלְּפָנֶיךָ יְיָ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ",
+              "translation": "And may it be [the] will from before You, the LORD our God and God of our fathers",
+              "words": [
+                {
+                  "hebrew": "וִיהִי",
+                  "meaning": "and may it be",
+                  "literal": "and he will be",
+                  "parts": [
+                    {
+                      "hebrew": "וִ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "יְהִי",
+                      "meaning": "he will be",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "future",
+                      "person": 3,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ה-י-ה"
+                },
+                {
+                  "hebrew": "רָצוֹן",
+                  "meaning": "will",
+                  "parts": [
+                    {
+                      "hebrew": "רָצוֹן",
+                      "meaning": "will, desire",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ר-צ-ה"
+                },
+                {
+                  "hebrew": "מִלְּפָנֶיךָ",
+                  "meaning": "from before You",
+                  "parts": [
+                    {
+                      "hebrew": "מִ־",
+                      "meaning": "from",
+                      "pos": "preposition",
+                      "assimilated": "nun"
+                    },
+                    {
+                      "hebrew": "לִפְנֵי",
+                      "meaning": "before",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "־ֶיךָ",
+                      "meaning": "You",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "פ-נ-ה"
+                },
+                {
+                  "hebrew": "יְיָ",
+                  "meaning": "the LORD",
+                  "parts": [
+                    {
+                      "hebrew": "יְיָ",
+                      "meaning": "the LORD",
+                      "pos": "name",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ה-י-ה"
+                },
+                {
+                  "hebrew": "אֱלֹהֵינוּ",
+                  "meaning": "our God",
+                  "parts": [
+                    {
+                      "hebrew": "אֱלֹהֵי",
+                      "meaning": "God of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֵינוּ",
+                      "meaning": "our",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "א-ל-ה"
+                },
+                {
+                  "hebrew": "וֵאלֹהֵי",
+                  "meaning": "and God of",
+                  "parts": [
+                    {
+                      "hebrew": "וֵ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "אֱלֹהֵי",
+                      "meaning": "God of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl",
+                      "construct": true
+                    }
+                  ],
+                  "root": "א-ל-ה"
+                },
+                {
+                  "hebrew": "אֲבוֹתֵינוּ",
+                  "meaning": "our fathers",
+                  "parts": [
+                    {
+                      "hebrew": "אֲבוֹת",
+                      "meaning": "fathers of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֵינוּ",
+                      "meaning": "our",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "א-ב-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "שֶׁתַּרְגִּילֵנוּ בְּתוֹרָתֶךָ",
+              "translation": "that You will accustom us to Your Torah",
+              "words": [
+                {
+                  "hebrew": "שֶׁתַּרְגִּילֵנוּ",
+                  "meaning": "that You will accustom us",
+                  "parts": [
+                    {
+                      "hebrew": "שֶׁ־",
+                      "meaning": "that",
+                      "pos": "particle"
+                    },
+                    {
+                      "hebrew": "תַּרְגִּיל",
+                      "meaning": "You will accustom",
+                      "pos": "verb",
+                      "binyan": "hifil",
+                      "form": "future",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־ֵנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ר-ג-ל"
+                },
+                {
+                  "hebrew": "בְּתוֹרָתֶךָ",
+                  "meaning": "to Your Torah",
+                  "literal": "in Your Torah",
+                  "parts": [
+                    {
+                      "hebrew": "בְּ־",
+                      "meaning": "in",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "תּוֹרַת",
+                      "meaning": "Torah of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg",
+                      "construct": true,
+                      "pattern": "tav-prefix"
+                    },
+                    {
+                      "hebrew": "־ֶךָ",
+                      "meaning": "Your",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "י-ר-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "וְדַבְּקֵנוּ בְּמִצְוֹתֶיךָ",
+              "translation": "and attach us to Your commandments",
+              "words": [
+                {
+                  "hebrew": "וְדַבְּקֵנוּ",
+                  "meaning": "and attach us",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "דַּבֵּק",
+                      "meaning": "attach",
+                      "pos": "verb",
+                      "binyan": "piel",
+                      "form": "imperative",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־ֵנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ד-ב-ק"
+                },
+                {
+                  "hebrew": "בְּמִצְוֹתֶיךָ",
+                  "meaning": "to Your commandments",
+                  "literal": "in Your commandments",
+                  "parts": [
+                    {
+                      "hebrew": "בְּ־",
+                      "meaning": "in",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "מִצְוֹת",
+                      "meaning": "commandments of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "pl",
+                      "construct": true,
+                      "pattern": "mem-prefix"
+                    },
+                    {
+                      "hebrew": "־ֶיךָ",
+                      "meaning": "Your",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "צ-ו-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "וְאַל תְּבִיאֵנוּ לֹא לִידֵי חֵטְא",
+              "translation": "and do not bring us, neither into [the] hands of sin",
+              "words": [
+                {
+                  "hebrew": "וְאַל",
+                  "meaning": "and do not",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "אַל",
+                      "meaning": "do not",
+                      "pos": "adverb"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "תְּבִיאֵנוּ",
+                  "meaning": "bring us",
+                  "literal": "You will bring us",
+                  "parts": [
+                    {
+                      "hebrew": "תָּבִיא",
+                      "meaning": "You will bring",
+                      "pos": "verb",
+                      "binyan": "hifil",
+                      "form": "future",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־ֵנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ב-ו-א"
+                },
+                {
+                  "hebrew": "לֹא",
+                  "meaning": "not",
+                  "parts": [
+                    {
+                      "hebrew": "לֹא",
+                      "meaning": "not",
+                      "pos": "adverb"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "לִידֵי",
+                  "meaning": "into hands of",
+                  "parts": [
+                    {
+                      "hebrew": "לִ־",
+                      "meaning": "to, into",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "יְדֵי",
+                      "meaning": "hands of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "dual",
+                      "construct": true
+                    }
+                  ],
+                  "root": "י-ד-י"
+                },
+                {
+                  "hebrew": "חֵטְא",
+                  "meaning": "sin",
+                  "parts": [
+                    {
+                      "hebrew": "חֵטְא",
+                      "meaning": "sin",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ח-ט-א"
+                }
+              ]
+            },
+            {
+              "hebrew": "וְלֹא לִידֵי עֲבֵרָה וְעָוֹן",
+              "translation": "nor into [the] hands of transgression and iniquity",
+              "words": [
+                {
+                  "hebrew": "וְלֹא",
+                  "meaning": "and not",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "לֹא",
+                      "meaning": "not",
+                      "pos": "adverb"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "לִידֵי",
+                  "meaning": "into hands of",
+                  "parts": [
+                    {
+                      "hebrew": "לִ־",
+                      "meaning": "to, into",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "יְדֵי",
+                      "meaning": "hands of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "dual",
+                      "construct": true
+                    }
+                  ],
+                  "root": "י-ד-י"
+                },
+                {
+                  "hebrew": "עֲבֵרָה",
+                  "meaning": "transgression",
+                  "parts": [
+                    {
+                      "hebrew": "עֲבֵרָה",
+                      "meaning": "transgression",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ב-ר"
+                },
+                {
+                  "hebrew": "וְעָוֹן",
+                  "meaning": "and iniquity",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "עָוֹן",
+                      "meaning": "iniquity",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ו-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "וְלֹא לִידֵי נִסָּיוֹן",
+              "translation": "nor into [the] hands of trial",
+              "words": [
+                {
+                  "hebrew": "וְלֹא",
+                  "meaning": "and not",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "לֹא",
+                      "meaning": "not",
+                      "pos": "adverb"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "לִידֵי",
+                  "meaning": "into hands of",
+                  "parts": [
+                    {
+                      "hebrew": "לִ־",
+                      "meaning": "to, into",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "יְדֵי",
+                      "meaning": "hands of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "dual",
+                      "construct": true
+                    }
+                  ],
+                  "root": "י-ד-י"
+                },
+                {
+                  "hebrew": "נִסָּיוֹן",
+                  "meaning": "trial",
+                  "parts": [
+                    {
+                      "hebrew": "נִסָּיוֹן",
+                      "meaning": "trial, test",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "נ-ס-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "וְלֹא לִידֵי בִזָּיוֹן",
+              "translation": "nor into [the] hands of disgrace",
+              "words": [
+                {
+                  "hebrew": "וְלֹא",
+                  "meaning": "and not",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "לֹא",
+                      "meaning": "not",
+                      "pos": "adverb"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "לִידֵי",
+                  "meaning": "into hands of",
+                  "parts": [
+                    {
+                      "hebrew": "לִ־",
+                      "meaning": "to, into",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "יְדֵי",
+                      "meaning": "hands of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "dual",
+                      "construct": true
+                    }
+                  ],
+                  "root": "י-ד-י"
+                },
+                {
+                  "hebrew": "בִזָּיוֹן",
+                  "meaning": "disgrace",
+                  "parts": [
+                    {
+                      "hebrew": "בִּזָּיוֹן",
+                      "meaning": "disgrace, contempt",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ב-ז-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "וְאַל תַּשְׁלֶט בָּנוּ יֵצֶר הָרָע",
+              "translation": "and do not let [the] evil inclination rule over us",
+              "words": [
+                {
+                  "hebrew": "וְאַל",
+                  "meaning": "and do not",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "אַל",
+                      "meaning": "do not",
+                      "pos": "adverb"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "תַּשְׁלֶט",
+                  "meaning": "let rule",
+                  "literal": "You will make rule",
+                  "parts": [
+                    {
+                      "hebrew": "תַּשְׁלֶט",
+                      "meaning": "You will make rule",
+                      "pos": "verb",
+                      "binyan": "hifil",
+                      "form": "future",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ל-ט"
+                },
+                {
+                  "hebrew": "בָּנוּ",
+                  "meaning": "over us",
+                  "literal": "in us",
+                  "parts": [
+                    {
+                      "hebrew": "בְּ־",
+                      "meaning": "in",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "־ָנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "יֵצֶר",
+                  "meaning": "inclination of",
+                  "parts": [
+                    {
+                      "hebrew": "יֵצֶר",
+                      "meaning": "inclination of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "י-צ-ר"
+                },
+                {
+                  "hebrew": "הָרָע",
+                  "meaning": "the evil",
+                  "parts": [
+                    {
+                      "hebrew": "הָ־",
+                      "meaning": "the",
+                      "pos": "article"
+                    },
+                    {
+                      "hebrew": "רַע",
+                      "meaning": "evil",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ר-ע-ע"
+                }
+              ]
+            },
+            {
+              "hebrew": "וְהַרְחִיקֵנוּ מֵאָדָם רָע וּמֵחָבֵר רָע",
+              "translation": "and distance us from [an] evil person and from [an] evil companion",
+              "words": [
+                {
+                  "hebrew": "וְהַרְחִיקֵנוּ",
+                  "meaning": "and distance us",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "הַרְחֵק",
+                      "meaning": "distance",
+                      "pos": "verb",
+                      "binyan": "hifil",
+                      "form": "imperative",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־ֵנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ר-ח-ק"
+                },
+                {
+                  "hebrew": "מֵאָדָם",
+                  "meaning": "from person",
+                  "parts": [
+                    {
+                      "hebrew": "מֵ־",
+                      "meaning": "from",
+                      "pos": "preposition",
+                      "assimilated": "nun"
+                    },
+                    {
+                      "hebrew": "אָדָם",
+                      "meaning": "person",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "א-ד-ם"
+                },
+                {
+                  "hebrew": "רָע",
+                  "meaning": "evil",
+                  "parts": [
+                    {
+                      "hebrew": "רַע",
+                      "meaning": "evil",
+                      "pos": "adjective",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ר-ע-ע"
+                },
+                {
+                  "hebrew": "וּמֵחָבֵר",
+                  "meaning": "and from companion",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "מֵ־",
+                      "meaning": "from",
+                      "pos": "preposition",
+                      "assimilated": "nun"
+                    },
+                    {
+                      "hebrew": "חָבֵר",
+                      "meaning": "companion, friend",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ח-ב-ר"
+                },
+                {
+                  "hebrew": "רָע",
+                  "meaning": "evil",
+                  "parts": [
+                    {
+                      "hebrew": "רַע",
+                      "meaning": "evil",
+                      "pos": "adjective",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ר-ע-ע"
+                }
+              ]
+            },
+            {
+              "hebrew": "וְדַבְּקֵנוּ בְּיֵצֶר הַטּוֹב וּבְמַעֲשִׂים טוֹבִים",
+              "translation": "and attach us to the good inclination and to good deeds",
+              "words": [
+                {
+                  "hebrew": "וְדַבְּקֵנוּ",
+                  "meaning": "and attach us",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "דַּבֵּק",
+                      "meaning": "attach",
+                      "pos": "verb",
+                      "binyan": "piel",
+                      "form": "imperative",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־ֵנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ד-ב-ק"
+                },
+                {
+                  "hebrew": "בְּיֵצֶר",
+                  "meaning": "to inclination of",
+                  "literal": "in inclination of",
+                  "parts": [
+                    {
+                      "hebrew": "בְּ־",
+                      "meaning": "in",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "יֵצֶר",
+                      "meaning": "inclination of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "י-צ-ר"
+                },
+                {
+                  "hebrew": "הַטּוֹב",
+                  "meaning": "the good",
+                  "parts": [
+                    {
+                      "hebrew": "הַ־",
+                      "meaning": "the",
+                      "pos": "article"
+                    },
+                    {
+                      "hebrew": "טוֹב",
+                      "meaning": "good",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ט-ו-ב"
+                },
+                {
+                  "hebrew": "וּבְמַעֲשִׂים",
+                  "meaning": "and to deeds",
+                  "literal": "and in deeds",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "בְ־",
+                      "meaning": "in",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "מַעֲשִׂים",
+                      "meaning": "deeds",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl",
+                      "pattern": "mem-prefix"
+                    }
+                  ],
+                  "root": "ע-ש-ה"
+                },
+                {
+                  "hebrew": "טוֹבִים",
+                  "meaning": "good",
+                  "parts": [
+                    {
+                      "hebrew": "טוֹבִים",
+                      "meaning": "good",
+                      "pos": "adjective",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ט-ו-ב"
+                }
+              ]
+            },
+            {
+              "hebrew": "וְכוֹף אֶת יִצְרֵנוּ לְהִשְׁתַּעְבֶּד לָךְ",
+              "translation": "and compel our inclination to be subservient to You",
+              "words": [
+                {
+                  "hebrew": "וְכוֹף",
+                  "meaning": "and compel",
+                  "literal": "and force",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "כּוֹף",
+                      "meaning": "bend, force",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "imperative",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "אֶת",
+                  "meaning": "(marks the direct object)",
+                  "parts": [
+                    {
+                      "hebrew": "אֶת",
+                      "meaning": "(marks the direct object)",
+                      "pos": "particle"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "יִצְרֵנוּ",
+                  "meaning": "our inclination",
+                  "parts": [
+                    {
+                      "hebrew": "יֵצֶר",
+                      "meaning": "inclination of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֵנוּ",
+                      "meaning": "our",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "י-צ-ר"
+                },
+                {
+                  "hebrew": "לְהִשְׁתַּעְבֶּד",
+                  "meaning": "to be subservient",
+                  "literal": "to enslave oneself",
+                  "parts": [
+                    {
+                      "hebrew": "לְהִשְׁתַּעְבֵּד",
+                      "meaning": "to enslave oneself",
+                      "pos": "verb",
+                      "binyan": "hitpael",
+                      "form": "infinitive-construct"
+                    }
+                  ],
+                  "root": "ע-ב-ד"
+                },
+                {
+                  "hebrew": "לָךְ",
+                  "meaning": "to You",
+                  "parts": [
+                    {
+                      "hebrew": "לְ־",
+                      "meaning": "to",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "־ָךְ",
+                      "meaning": "You",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "hebrew": "וּתְנֵנוּ הַיּוֹם וּבְכָל יוֹם לְחֵן וּלְחֶסֶד וּלְרַחֲמִים",
+              "translation": "and grant us, today and every day, grace and kindness and mercy",
+              "words": [
+                {
+                  "hebrew": "וּתְנֵנוּ",
+                  "meaning": "and grant us",
+                  "literal": "and give us",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "תֵּן",
+                      "meaning": "give",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "imperative",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־ֵנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "נ-ת-ן"
+                },
+                {
+                  "hebrew": "הַיּוֹם",
+                  "meaning": "today",
+                  "literal": "the day",
+                  "parts": [
+                    {
+                      "hebrew": "הַ־",
+                      "meaning": "the",
+                      "pos": "article"
+                    },
+                    {
+                      "hebrew": "יוֹם",
+                      "meaning": "day",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "י-ו-ם"
+                },
+                {
+                  "hebrew": "וּבְכָל",
+                  "meaning": "and on every",
+                  "literal": "and on all of",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "בְ־",
+                      "meaning": "on",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "כָּל",
+                      "meaning": "all of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "כ-ל-ל"
+                },
+                {
+                  "hebrew": "יוֹם",
+                  "meaning": "day",
+                  "parts": [
+                    {
+                      "hebrew": "יוֹם",
+                      "meaning": "day",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "י-ו-ם"
+                },
+                {
+                  "hebrew": "לְחֵן",
+                  "meaning": "for grace",
+                  "parts": [
+                    {
+                      "hebrew": "לְ־",
+                      "meaning": "for",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "חֵן",
+                      "meaning": "grace, favor",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ח-נ-ן"
+                },
+                {
+                  "hebrew": "וּלְחֶסֶד",
+                  "meaning": "and for kindness",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "לְ־",
+                      "meaning": "for",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "חֶסֶד",
+                      "meaning": "kindness",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ח-ס-ד"
+                },
+                {
+                  "hebrew": "וּלְרַחֲמִים",
+                  "meaning": "and for mercy",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "לְ־",
+                      "meaning": "for",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "רַחֲמִים",
+                      "meaning": "mercy",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ר-ח-ם"
+                }
+              ]
+            },
+            {
+              "hebrew": "בְּעֵינֶיךָ וּבְעֵינֵי כָל רוֹאֵינוּ",
+              "translation": "in Your eyes and in the eyes of all who see us",
+              "words": [
+                {
+                  "hebrew": "בְּעֵינֶיךָ",
+                  "meaning": "in Your eyes",
+                  "parts": [
+                    {
+                      "hebrew": "בְּ־",
+                      "meaning": "in",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "עֵינֵי",
+                      "meaning": "eyes of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "dual",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֶיךָ",
+                      "meaning": "Your",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-י-ן"
+                },
+                {
+                  "hebrew": "וּבְעֵינֵי",
+                  "meaning": "and in eyes of",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "בְ־",
+                      "meaning": "in",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "עֵינֵי",
+                      "meaning": "eyes of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "dual",
+                      "construct": true
+                    }
+                  ],
+                  "root": "ע-י-ן"
+                },
+                {
+                  "hebrew": "כָל",
+                  "meaning": "all of",
+                  "parts": [
+                    {
+                      "hebrew": "כָּל",
+                      "meaning": "all of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "כ-ל-ל"
+                },
+                {
+                  "hebrew": "רוֹאֵינוּ",
+                  "meaning": "those who see us",
+                  "literal": "our seeing ones",
+                  "parts": [
+                    {
+                      "hebrew": "רוֹאֵי",
+                      "meaning": "seeing ones of",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "pl",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֵינוּ",
+                      "meaning": "our",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ר-א-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "וְתִגְמְלֵנוּ חֲסָדִים טוֹבִים",
+              "translation": "and bestow upon us good kindnesses",
+              "words": [
+                {
+                  "hebrew": "וְתִגְמְלֵנוּ",
+                  "meaning": "and may You grant us",
+                  "literal": "and You will grant us",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "תִּגְמֹל",
+                      "meaning": "You will render, grant",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "future",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־ֵנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ג-מ-ל"
+                },
+                {
+                  "hebrew": "חֲסָדִים",
+                  "meaning": "kindnesses",
+                  "parts": [
+                    {
+                      "hebrew": "חֲסָדִים",
+                      "meaning": "kindnesses",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ח-ס-ד"
+                },
+                {
+                  "hebrew": "טוֹבִים",
+                  "meaning": "good",
+                  "parts": [
+                    {
+                      "hebrew": "טוֹבִים",
+                      "meaning": "good",
+                      "pos": "adjective",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ט-ו-ב"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, גּוֹמֵל חֲסָדִים טוֹבִים לְעַמּוֹ יִשְׂרָאֵל.",
+          "translation": "Blessed [are] You, the LORD, Who bestows good kindnesses to His people Israel.",
+          "clauses": [
+            {
+              "hebrew": "בָּרוּךְ אַתָּה יְיָ",
+              "translation": "Blessed [are] You, the LORD",
+              "words": [
+                {
+                  "hebrew": "בָּרוּךְ",
+                  "meaning": "blessed",
+                  "parts": [
+                    {
+                      "hebrew": "בָּרוּךְ",
+                      "meaning": "blessed",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "passive-participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ב-ר-ך"
+                },
+                {
+                  "hebrew": "אַתָּה",
+                  "meaning": "You",
+                  "parts": [
+                    {
+                      "hebrew": "אַתָּה",
+                      "meaning": "You",
+                      "pos": "pronoun",
+                      "type": "personal",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "יְיָ",
+                  "meaning": "the LORD",
+                  "parts": [
+                    {
+                      "hebrew": "יְיָ",
+                      "meaning": "the LORD",
+                      "pos": "name",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ה-י-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "גּוֹמֵל חֲסָדִים טוֹבִים לְעַמּוֹ יִשְׂרָאֵל",
+              "translation": "Who bestows good kindnesses to His people Israel",
+              "words": [
+                {
+                  "hebrew": "גּוֹמֵל",
+                  "meaning": "the One who bestows",
+                  "parts": [
+                    {
+                      "hebrew": "גּוֹמֵל",
+                      "meaning": "rendering, bestowing",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ג-מ-ל"
+                },
+                {
+                  "hebrew": "חֲסָדִים",
+                  "meaning": "kindnesses",
+                  "parts": [
+                    {
+                      "hebrew": "חֲסָדִים",
+                      "meaning": "kindnesses",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ח-ס-ד"
+                },
+                {
+                  "hebrew": "טוֹבִים",
+                  "meaning": "good",
+                  "parts": [
+                    {
+                      "hebrew": "טוֹבִים",
+                      "meaning": "good",
+                      "pos": "adjective",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ט-ו-ב"
+                },
+                {
+                  "hebrew": "לְעַמּוֹ",
+                  "meaning": "to His people",
+                  "parts": [
+                    {
+                      "hebrew": "לְ־",
+                      "meaning": "to",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "עַם",
+                      "meaning": "people of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־וֹ",
+                      "meaning": "His",
+                      "pos": "pronoun-suffix",
+                      "person": 3,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-מ-ם"
+                },
+                {
+                  "hebrew": "יִשְׂרָאֵל",
+                  "meaning": "Israel",
+                  "parts": [
+                    {
+                      "hebrew": "יִשְׂרָאֵל",
+                      "meaning": "Israel",
+                      "pos": "name",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ר-ה"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
