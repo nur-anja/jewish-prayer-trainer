@@ -32,3 +32,8 @@ Then list the cuts the clause rule made in clauses of more than 7 words, one row
 Then list the decisions where you chose between answers that all fit the schemas and this skill. A decision belongs on the list only if a different answer would also have matched every rule. Before listing one, look for a rule that decides it, even if the rule is stated in general terms and doesn't name the case. If you find one, leave the decision out. A convention copied from an existing text in `processed/json/`, including its breakdown of the same word or phrase, belongs on the list only if the rules allowed another answer. Leave out matters of grammar or translation. Also list anything you did that contradicts a rule. For each item, say what you did and where, and whether it should become a rule.
 
 Number the rows of each table from 1, in a first column named #. Write the decisions as a numbered list, not a table.
+
+After the report, go through it with the user one part at a time, in the order above, skipping parts with nothing to report:
+
+- For each table, print the table again at the start of its part, then ask whether the user has comments on any of its items. Apply the changes they ask for, and move to the next part only when they say they have no more comments.
+- For the decisions, take them one at a time. For each, explain in more detail what you did and where, which other answers would also have matched every rule and what each would change, and whether it should become a rule. Then ask the user what to do, apply their decision, and only then move to the next decision.
