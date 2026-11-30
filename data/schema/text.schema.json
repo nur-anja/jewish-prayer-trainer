@@ -70,7 +70,7 @@
           "items": { "$ref": "#/$defs/clause" }
         },
         "condition": {
-          "description": "Who says the line, given where the siddur prints different wordings for men and for women. Each wording is its own line with its condition, the men's first, even where only part of the line differs. Left out for a line everyone says.",
+          "description": "Who says the line, given where the siddur prints different wordings for men and for women. Left out for a line everyone says.",
           "$ref": "#/$defs/condition"
         }
       }

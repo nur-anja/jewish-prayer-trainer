@@ -8,9 +8,9 @@ Show in the PDFs and the Anki deck which wording is said by men and which by wom
 
 ## Background
 
-- Some prayers have different wordings for men and for women. The schema marks them with `condition` (`men` or `women`) on a line; each wording is its own line (see the line's `condition` in data/schema/text.schema.json).
+- Some prayers have different wordings for men and for women. The schema marks them with `condition` (`men` or `women`) on a line (see the line's `condition` in data/schema/text.schema.json).
 - First use: Birkot HaShachar, whose fourth blessing has a men's wording (Shelo Asani Isha) and a women's wording (She'asani Kirtzono), each its own section with one line.
-- Clauses and words don't carry a condition: they belong to a line, so they inherit its condition.
+- Only lines have a condition for now; sections, clauses or words get one when a text needs it.
 - Today both PDFs print the two wordings one after the other with nothing marking them, as if both were said, and the deck makes cards for both.
 
 ## Open questions
