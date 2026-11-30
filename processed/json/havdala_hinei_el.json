@@ -383,11 +383,11 @@
         },
         {
           "hebrew": "לַיְיָ הַיְשׁוּעָה, עַל עַמְּךָ בִרְכָתֶךָ סֶּלָה.",
-          "translation": "Salvation belongs to the LORD; may Your blessing be upon Your people, Selah.",
+          "translation": "To the LORD belongs salvation; upon Your people be Your blessing, Selah.",
           "clauses": [
             {
               "hebrew": "לַיְיָ הַיְשׁוּעָה",
-              "translation": "Salvation belongs to the LORD",
+              "translation": "To the LORD belongs salvation",
               "words": [
                 {
                   "hebrew": "לַיְיָ",
@@ -431,7 +431,7 @@
             },
             {
               "hebrew": "עַל עַמְּךָ בִרְכָתֶךָ סֶּלָה",
-              "translation": "may Your blessing be upon Your people, Selah",
+              "translation": "upon Your people be Your blessing, Selah",
               "words": [
                 {
                   "hebrew": "עַל",
@@ -508,7 +508,7 @@
         },
         {
           "hebrew": "יְיָ צְבָאוֹת עִמָּנוּ, מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה.",
-          "translation": "The LORD of Hosts is with us; the God of Jacob is a stronghold for us, Selah.",
+          "translation": "The LORD of Hosts is with us; a stronghold for us is the God of Jacob, Selah.",
           "clauses": [
             {
               "hebrew": "יְיָ צְבָאוֹת עִמָּנוּ",
@@ -565,7 +565,7 @@
             },
             {
               "hebrew": "מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה",
-              "translation": "the God of Jacob is a stronghold for us, Selah",
+              "translation": "a stronghold for us is the God of Jacob, Selah",
               "words": [
                 {
                   "hebrew": "מִשְׂגָּב",
@@ -1072,11 +1072,11 @@
         },
         {
           "hebrew": "כּוֹס יְשׁוּעוֹת אֶשָּׂא, וּבְשֵׁם יְיָ אֶקְרָא.",
-          "translation": "I will raise the cup of salvations, and call out in the name of the LORD.",
+          "translation": "The cup of salvations I will raise, and in the name of the LORD I will call out.",
           "clauses": [
             {
               "hebrew": "כּוֹס יְשׁוּעוֹת אֶשָּׂא",
-              "translation": "I will raise the cup of salvations",
+              "translation": "The cup of salvations I will raise",
               "words": [
                 {
                   "hebrew": "כּוֹס",
@@ -1128,7 +1128,7 @@
             },
             {
               "hebrew": "וּבְשֵׁם יְיָ אֶקְרָא",
-              "translation": "and I will call out in the name of the LORD",
+              "translation": "and in the name of the LORD I will call out",
               "words": [
                 {
                   "hebrew": "וּבְשֵׁם",

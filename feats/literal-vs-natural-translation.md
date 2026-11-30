@@ -198,3 +198,46 @@ Why not "is" or "are":
 |---|---|---|---|---|
 | Shema | בָּרוּךְ | blessed | is blessed (fits) | Blessed is the name of His glorious kingdom forever and ever. |
 | Menucha V'simcha | בְּרוּאִים | created | are created (misleading) | That in six [days] all were created and endure |
+
+---
+
+## Decided: word order in line translations
+
+Status: decided. The rule is in the line's translation description in data/schema/text.schema.json.
+
+### Rule
+
+> Uses the meanings of the line's words, in the line's order. The order changes only where English grammar doesn't allow it, or where keeping it would change the meaning; a shift in emphasis alone doesn't count.
+
+Keeping the Hebrew order makes the Hebrew easier to recall from the English, so a translation may read as poetic or slightly unusual English. It replaces "changed only where natural English needs it, such as in word order".
+
+Lines changed by it: Birkot HaShachar 15; Eshet Chayil 1 and 8; Havdala 3, 4 and 9; Maoz Tsur 2; Menucha V'simcha 12, 16 and 19. Hanerot Halalu 2 keeps "but only to look at them": moving "only" to the end would make it apply to "them" instead of to the looking.
+
+The meaning test replaced "where keeping it would change what a word applies to", which missed orders that change the meaning without moving a word's attachment, such as a subject and object swapping roles or a statement reading as a question.
+
+### On trial: ambiguous English
+
+A stricter test was considered: change the order also where keeping it "would let the English be read as saying something the Hebrew doesn't". It also catches English with two readings, one of them right. To see how often that happens, the breakdown skill's report lists such lines. If they come up and are worth fixing, the stricter test replaces the meaning test; if the list stays empty or its lines are fine, the report item is dropped.
+
+### Options, not applied
+
+Two further limits were considered and left out, because the lines they block are still understandable. Add them if translations start to read as hard to follow.
+
+| Option | Rule | Lines it would keep in English order |
+|---|---|---|
+| One fronted phrase | No more than one phrase comes before the subject of a clause. | Maoz Tsur 2: "and there a thanksgiving offering we will sacrifice" |
+| No repeated subject | The subject isn't named twice, as a pronoun and again in full. | Menucha V'simcha 19: "They will merit much good, those who delight in it" |
+
+---
+
+## Decided: square brackets in translations
+
+Status: decided. The rule is in the line's translation description in data/schema/text.schema.json.
+
+### Rule
+
+> Words that add meaning the Hebrew doesn't express, in its words or its grammar, are in [square brackets]. Words English needs to say what the Hebrew already expresses through its grammar have no brackets.
+
+It replaces "words with no Hebrew counterpart in [square brackets]", which the texts applied unevenly: articles and "to be" were bracketed in some texts and not in others, and words like "who", "has" and "there" never were. The test is what a word means, not its part of speech.
+
+Brackets removed: Birkot HaShachar 2, 3, 4, 7, 9, 12, 17 and 18; Chanukah candles 1; Maoz Tsur 1; Menucha V'simcha 7. Birkot HaShachar 6 became "[the eyes of] the blind": the second "the" belongs to a word that is in the Hebrew. Brackets kept: "[the eyes of]", "[with]", "[days]" and "[Say]".

@@ -7,7 +7,7 @@
       "lines": [
         {
           "hebrew": "מָעוֹז צוּר יְשׁוּעָתִי, לְךָ נָאֶה לְשַׁבֵּחַ,",
-          "translation": "Stronghold, Rock of my salvation, to You [it is] fitting to praise,",
+          "translation": "Stronghold, Rock of my salvation, to You it is fitting to praise,",
           "clauses": [
             {
               "hebrew": "מָעוֹז צוּר יְשׁוּעָתִי",
@@ -69,7 +69,7 @@
             },
             {
               "hebrew": "לְךָ נָאֶה לְשַׁבֵּחַ",
-              "translation": "to You [it is] fitting to praise",
+              "translation": "to You it is fitting to praise",
               "words": [
                 {
                   "hebrew": "לְךָ",
@@ -124,11 +124,11 @@
         },
         {
           "hebrew": "תִּכּוֹן בֵּית תְּפִלָּתִי, וְשָׁם תּוֹדָה נְזַבֵּחַ,",
-          "translation": "may the house of my prayer be established, and there we will sacrifice a thanksgiving offering,",
+          "translation": "may there be established the house of my prayer, and there a thanksgiving offering we will sacrifice,",
           "clauses": [
             {
               "hebrew": "תִּכּוֹן בֵּית תְּפִלָּתִי",
-              "translation": "may the house of my prayer be established",
+              "translation": "may there be established the house of my prayer",
               "words": [
                 {
                   "hebrew": "תִּכּוֹן",
@@ -190,7 +190,7 @@
             },
             {
               "hebrew": "וְשָׁם תּוֹדָה נְזַבֵּחַ",
-              "translation": "and there we will sacrifice a thanksgiving offering",
+              "translation": "and there a thanksgiving offering we will sacrifice",
               "words": [
                 {
                   "hebrew": "וְשָׁם",
