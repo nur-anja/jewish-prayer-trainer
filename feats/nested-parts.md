@@ -16,4 +16,16 @@ Show in the PDFs and the Anki deck what a part is built from, where a part that 
 
 - PDFs: how to show the nested parts (a sub-line under the part, in brackets after it)?
 - Anki: on the word card, a sub-row under the part, or a line in the part's row? Does each nested part link to its grammar note, like a top-level part?
-- Which other parts should get nested parts later (other compound prepositions; an article with a personal pronoun meaning "that" or "those")?
+- Which other compound prepositions should get nested parts later?
+
+## Planned: an article with a personal pronoun
+
+The article followed by a 3rd person personal pronoun makes a new word meaning "that" or "those". Today it is two top-level parts, the article and the personal pronoun, and the word's meaning gives the demonstrative sense. The plan is to make it one demonstrative pronoun part, meaning "that" or "those", with the article and the personal pronoun as its nested parts. It appears today in Al Hanissim, Chanukah Candle Blessings and Hanerot Halalu.
+
+Not affected: the article followed by a word that is already a demonstrative (the article agrees with the noun, and both parts keep their own meaning), and a demonstrative that exists only with the article (the rest isn't a word on its own).
+
+Steps:
+
+1. Schema: rewrite the part's `type` rule (a 3rd person pronoun after the article is personal, and the word's meaning gives the demonstrative sense) and the word's `literal` rule (left out for a pronoun with the article; its grammar note explains how it is built), and allow nested parts on such a pronoun.
+2. Texts: change the three texts.
+3. Outputs: `wordGrammarNotes` in scripts/render/grammar-notes.mjs finds an article followed by a pronoun among the top-level parts and links the word to the "This and that" note. Make it also look in nested parts, so the link isn't lost.
