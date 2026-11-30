@@ -70,7 +70,7 @@
           "items": { "$ref": "#/$defs/clause" }
         },
         "condition": {
-          "description": "When the line is said, given where the siddur says it only under a condition, such as by men or by women. Left out for a line that is always said.",
+          "description": "When the line is said, given where the siddur says it only under a condition. Left out for a line that is always said.",
           "$ref": "#/$defs/condition"
         }
       }
