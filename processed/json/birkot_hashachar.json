@@ -713,11 +713,11 @@
       "lines": [
         {
           "hebrew": "בא״י אמ״ה, שֶׁעָשָׂה לִּי כָּל צָרְכִּי.",
-          "translation": "B.A.A.E.M.H, Who has provided for me all my needs.",
+          "translation": "B.A.A.E.M.H, Who has done for me all that I need.",
           "clauses": [
             {
               "hebrew": "שֶׁעָשָׂה לִּי כָּל צָרְכִּי",
-              "translation": "Who has provided for me all my needs",
+              "translation": "Who has done for me all that I need",
               "words": [
                 {
                   "hebrew": "שֶׁעָשָׂה",
@@ -1200,7 +1200,7 @@
         },
         {
           "hebrew": "וִיהִי רָצוֹן מִלְּפָנֶיךָ יְיָ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁתַּרְגִּילֵנוּ בְּתוֹרָתֶךָ, וְדַבְּקֵנוּ בְּמִצְוֹתֶיךָ, וְאַל תְּבִיאֵנוּ לֹא לִידֵי חֵטְא, וְלֹא לִידֵי עֲבֵרָה וְעָוֹן, וְלֹא לִידֵי נִסָּיוֹן, וְלֹא לִידֵי בִזָּיוֹן, וְאַל תַּשְׁלֶט בָּנוּ יֵצֶר הָרָע, וְהַרְחִיקֵנוּ מֵאָדָם רָע וּמֵחָבֵר רָע, וְדַבְּקֵנוּ בְּיֵצֶר הַטּוֹב וּבְמַעֲשִׂים טוֹבִים, וְכוֹף אֶת יִצְרֵנוּ לְהִשְׁתַּעְבֶּד לָךְ, וּתְנֵנוּ הַיּוֹם וּבְכָל יוֹם לְחֵן וּלְחֶסֶד וּלְרַחֲמִים בְּעֵינֶיךָ וּבְעֵינֵי כָל רוֹאֵינוּ, וְתִגְמְלֵנוּ חֲסָדִים טוֹבִים.",
-          "translation": "And may it be [the] will from before You, the LORD our God and God of our fathers, that You will accustom us to Your Torah, and attach us to Your commandments, and do not bring us, neither into [the] hands of sin, nor into [the] hands of transgression and iniquity, nor into [the] hands of trial, nor into [the] hands of disgrace, and do not let [the] evil inclination rule over us, and distance us from [an] evil person and from [an] evil companion, and attach us to the good inclination and to good deeds, and bend our inclination to subjugate itself to You, and grant us, today and every day, grace and kindness and mercy in Your eyes and in the eyes of all who see us, and bestow upon us good kindnesses.",
+          "translation": "And may it be [the] will from before You, the LORD our God and God of our fathers, that You will accustom us to Your Torah, and attach us to Your commandments, and do not bring us, neither into [the] hands of sin, nor into [the] hands of transgression and iniquity, nor into [the] hands of trial, nor into [the] hands of disgrace, and do not let [the] evil inclination rule over us, and distance us from [an] evil person and from [an] evil companion, and attach us to the good inclination and to good deeds, and bend our inclination to subjugate itself to You, and give us, today and every day, grace and kindness and mercy in Your eyes and in the eyes of all who see us, and may You grant us good kindnesses.",
           "clauses": [
             {
               "hebrew": "וִיהִי רָצוֹן מִלְּפָנֶיךָ יְיָ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ",
@@ -2169,7 +2169,7 @@
             },
             {
               "hebrew": "וּתְנֵנוּ הַיּוֹם וּבְכָל יוֹם לְחֵן וּלְחֶסֶד וּלְרַחֲמִים",
-              "translation": "and grant us, today and every day, grace and kindness and mercy",
+              "translation": "and give us, today and every day, grace and kindness and mercy",
               "words": [
                 {
                   "hebrew": "וּתְנֵנוּ",
@@ -2429,7 +2429,7 @@
             },
             {
               "hebrew": "וְתִגְמְלֵנוּ חֲסָדִים טוֹבִים",
-              "translation": "and bestow upon us good kindnesses",
+              "translation": "and may You grant us good kindnesses",
               "words": [
                 {
                   "hebrew": "וְתִגְמְלֵנוּ",
