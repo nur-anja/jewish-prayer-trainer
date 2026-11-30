@@ -271,18 +271,28 @@
                   "meaning": "those",
                   "parts": [
                     {
-                      "hebrew": "הָ־",
-                      "meaning": "the",
-                      "pos": "article"
-                    },
-                    {
-                      "hebrew": "הֵם",
-                      "meaning": "they",
+                      "hebrew": "הָהֵם",
+                      "meaning": "those",
                       "pos": "pronoun",
-                      "type": "personal",
-                      "person": 3,
+                      "type": "demonstrative",
                       "gender": "masc",
-                      "number": "pl"
+                      "number": "pl",
+                      "parts": [
+                        {
+                          "hebrew": "הָ־",
+                          "meaning": "the",
+                          "pos": "article"
+                        },
+                        {
+                          "hebrew": "הֵם",
+                          "meaning": "they",
+                          "pos": "pronoun",
+                          "type": "personal",
+                          "person": 3,
+                          "gender": "masc",
+                          "number": "pl"
+                        }
+                      ]
                     }
                   ]
                 },

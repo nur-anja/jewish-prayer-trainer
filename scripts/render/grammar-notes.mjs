@@ -21,7 +21,8 @@
 //
 // A word gets a link when its meaning comes from its parts together, not from one of them:
 //
-//   article followed by a pronoun (this, that, these, those)  This and that
+//   article followed by a pronoun (this, that, these, those)  This and that; also where they are the nested
+//                                                             parts of one part (that, those)
 //   article followed by the whole word, as a pronoun          This and that, Pronouns only with "the"
 //
 // Nothing else links. Anchors follow GitHub's heading ids, so renaming a heading in grammar/ means updating
@@ -92,10 +93,18 @@ export function grammarNotes(parts, i) {
 // The notes for the word as a whole, as [{ url, title }]; empty when no note applies.
 export function wordGrammarNotes(word) {
   const keys = [];
-  const parts = word.parts;
-  for (let i = 1; i < parts.length; i++) {
-    if (parts[i - 1].pos === "article" && parts[i].pos === "pronoun") {
-      keys.push(parts[i].hebrew === word.hebrew ? "onlyWithThe" : "demonstrative");
+  // The word's parts and, for each part built from smaller parts, those too.
+  const lists = [];
+  const collect = (parts) => {
+    lists.push(parts);
+    for (const p of parts) if (p.parts) collect(p.parts);
+  };
+  collect(word.parts);
+  for (const parts of lists) {
+    for (let i = 1; i < parts.length; i++) {
+      if (parts[i - 1].pos === "article" && parts[i].pos === "pronoun") {
+        keys.push(parts[i].hebrew === word.hebrew ? "onlyWithThe" : "demonstrative");
+      }
     }
   }
   return keys.map((k) => link(k, word.hebrew));
