@@ -8,7 +8,7 @@ Show in the PDFs and the Anki deck when a line is said only under a condition (b
 
 ## Background
 
-- Some lines are said only under a condition. The schema marks them with `condition`, today `men` or `women`; more values are added when a text needs them, on a line (see the line's `condition` in data/schema/text.schema.json).
+- Some lines are said only under a condition. The schema marks such a line with `condition` (see the line's `condition` in data/schema/text.schema.json). Its values today are `men` and `women`; more are added when a text needs them.
 - First use: Birkot HaShachar, whose fourth blessing has a men's wording (Shelo Asani Isha) and a women's wording (She'asani Kirtzono), each its own section with one line.
 - Only lines have a condition for now; sections, clauses or words get one when a text needs it.
 - Today both PDFs print the two wordings one after the other with nothing marking them, as if both were said, and the deck makes cards for both.
