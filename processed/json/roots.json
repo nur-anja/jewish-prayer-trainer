@@ -68,6 +68,19 @@
       }
     ]
   },
+  "א-ז-ר": {
+    "meaning": "to gird",
+    "related": [
+      {
+        "hebrew": "אֵזוֹר",
+        "meaning": "belt"
+      },
+      {
+        "hebrew": "עֹז הִתְאַזָּר",
+        "meaning": "He has girded Himself with strength"
+      }
+    ]
+  },
   "א-ח-ד": {
     "meaning": "one, to unite",
     "related": [
@@ -150,6 +163,19 @@
       }
     ]
   },
+  "א-ס-ר": {
+    "meaning": "to bind, imprison; to forbid",
+    "related": [
+      {
+        "hebrew": "אָסוּר",
+        "meaning": "forbidden"
+      },
+      {
+        "hebrew": "אִסּוּר",
+        "meaning": "prohibition"
+      }
+    ]
+  },
   "א-ר-ץ": {
     "meaning": "land, earth",
     "related": [
@@ -199,6 +225,32 @@
       {
         "hebrew": "וּבָא",
         "meaning": "and will come"
+      }
+    ]
+  },
+  "ב-ז-ה": {
+    "meaning": "to despise, scorn",
+    "related": [
+      {
+        "hebrew": "וַיִּבֶז עֵשָׂו אֶת הַבְּכֹרָה",
+        "meaning": "and Esau despised the birthright"
+      },
+      {
+        "hebrew": "נִבְזֶה",
+        "meaning": "despicable"
+      }
+    ]
+  },
+  "ב-ח-ן": {
+    "meaning": "to test, examine; to distinguish",
+    "related": [
+      {
+        "hebrew": "מִבְחָן",
+        "meaning": "test"
+      },
+      {
+        "hebrew": "בְּחִינָה",
+        "meaning": "exam; aspect"
       }
     ]
   },
@@ -365,6 +417,19 @@
       }
     ]
   },
+  "ג-ו-י": {
+    "meaning": "nation; body",
+    "related": [
+      {
+        "hebrew": "גּוֹיִם",
+        "meaning": "nations"
+      },
+      {
+        "hebrew": "גְּוִיָּה",
+        "meaning": "body"
+      }
+    ]
+  },
   "ג-מ-ל": {
     "meaning": "to render, deal out; to wean",
     "related": [
@@ -392,6 +457,19 @@
       {
         "hebrew": "גְּמַר חֲתִימָה טוֹבָה",
         "meaning": "a good final sealing"
+      }
+    ]
+  },
+  "ד-ב-ק": {
+    "meaning": "to cling, attach",
+    "related": [
+      {
+        "hebrew": "דְּבֵקוּת",
+        "meaning": "cleaving to God"
+      },
+      {
+        "hebrew": "וְאַתֶּם הַדְּבֵקִים בַּיְיָ",
+        "meaning": "and you who cling to the LORD"
       }
     ]
   },
@@ -623,6 +701,19 @@
       }
     ]
   },
+  "ז-ק-ף": {
+    "meaning": "to raise upright",
+    "related": [
+      {
+        "hebrew": "וְזוֹקֵף לְכָל הַכְּפוּפִים",
+        "meaning": "and straightens all who are bent"
+      },
+      {
+        "hebrew": "זָקוּף",
+        "meaning": "upright"
+      }
+    ]
+  },
   "ז-ר-ע": {
     "meaning": "to sow, seed; arm",
     "related": [
@@ -637,6 +728,23 @@
       {
         "hebrew": "זֶרַע",
         "meaning": "seed, offspring"
+      }
+    ]
+  },
+  "ח-ב-ר": {
+    "meaning": "to join, connect",
+    "related": [
+      {
+        "hebrew": "חָבֵר",
+        "meaning": "friend"
+      },
+      {
+        "hebrew": "חֲבֵרִים כָּל יִשְׂרָאֵל",
+        "meaning": "all Israel are comrades"
+      },
+      {
+        "hebrew": "חֶבְרָה",
+        "meaning": "society"
       }
     ]
   },
@@ -663,6 +771,23 @@
       {
         "hebrew": "חִישׁ",
         "meaning": "quickly"
+      }
+    ]
+  },
+  "ח-ט-א": {
+    "meaning": "to sin, miss",
+    "related": [
+      {
+        "hebrew": "עַל חֵטְא",
+        "meaning": "for the sin"
+      },
+      {
+        "hebrew": "חָטָאנוּ לְפָנֶיךָ",
+        "meaning": "we have sinned before You"
+      },
+      {
+        "hebrew": "חַטָּאת",
+        "meaning": "sin offering"
       }
     ]
   },
@@ -728,6 +853,36 @@
       {
         "hebrew": "חִנּוּךְ",
         "meaning": "education"
+      }
+    ]
+  },
+  "ח-נ-ן": {
+    "meaning": "to be gracious, favor",
+    "related": [
+      {
+        "hebrew": "חָנֵּנוּ וַעֲנֵנוּ",
+        "meaning": "be gracious to us and answer us"
+      },
+      {
+        "hebrew": "חַנּוּן",
+        "meaning": "gracious"
+      },
+      {
+        "hebrew": "תְּחִנָּה",
+        "meaning": "supplication"
+      }
+    ]
+  },
+  "ח-ס-ד": {
+    "meaning": "kindness, loyalty",
+    "related": [
+      {
+        "hebrew": "כִּי לְעוֹלָם חַסְדּוֹ",
+        "meaning": "for His kindness endures forever"
+      },
+      {
+        "hebrew": "חָסִיד",
+        "meaning": "pious"
       }
     ]
   },
@@ -878,6 +1033,15 @@
       }
     ]
   },
+  "י-ע-ף": {
+    "meaning": "to be weary",
+    "related": [
+      {
+        "hebrew": "וְלֹא יִיעָפוּ",
+        "meaning": "and they will not grow weary"
+      }
+    ]
+  },
   "י-צ-א": {
     "meaning": "to go out",
     "related": [
@@ -888,6 +1052,23 @@
       {
         "hebrew": "הַמּוֹצִיא",
         "meaning": "Who brings forth"
+      }
+    ]
+  },
+  "י-צ-ר": {
+    "meaning": "to form, create",
+    "related": [
+      {
+        "hebrew": "יוֹצֵר אוֹר",
+        "meaning": "Who forms light"
+      },
+      {
+        "hebrew": "יְצִירָה",
+        "meaning": "creation"
+      },
+      {
+        "hebrew": "יֵצֶר הָרָע",
+        "meaning": "the evil inclination"
       }
     ]
   },
@@ -904,6 +1085,23 @@
       }
     ]
   },
+  "י-ר-ה": {
+    "meaning": "to teach; to throw, shoot",
+    "related": [
+      {
+        "hebrew": "תּוֹרָה",
+        "meaning": "Torah, teaching"
+      },
+      {
+        "hebrew": "מוֹרֶה",
+        "meaning": "teacher"
+      },
+      {
+        "hebrew": "הוֹרָאָה",
+        "meaning": "instruction"
+      }
+    ]
+  },
   "י-ש-ב": {
     "meaning": "to sit, to dwell",
     "related": [
@@ -914,6 +1112,19 @@
       {
         "hebrew": "יְשִׁיבָה",
         "meaning": "yeshiva"
+      }
+    ]
+  },
+  "י-ש-ן": {
+    "meaning": "to sleep; old",
+    "related": [
+      {
+        "hebrew": "יָשֵׁן",
+        "meaning": "asleep"
+      },
+      {
+        "hebrew": "יָשָׁן",
+        "meaning": "old"
       }
     ]
   },
@@ -1082,6 +1293,19 @@
       {
         "hebrew": "לִבֵּנוּ",
         "meaning": "our heart"
+      }
+    ]
+  },
+  "ל-ב-ש": {
+    "meaning": "to wear, dress",
+    "related": [
+      {
+        "hebrew": "לְבוּשׁ",
+        "meaning": "garment"
+      },
+      {
+        "hebrew": "גֵּאוּת לָבֵשׁ",
+        "meaning": "He is robed in majesty"
       }
     ]
   },
@@ -1267,6 +1491,19 @@
       }
     ]
   },
+  "נ-ו-ם": {
+    "meaning": "to slumber",
+    "related": [
+      {
+        "hebrew": "הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן",
+        "meaning": "behold, He neither slumbers nor sleeps"
+      },
+      {
+        "hebrew": "נִמְנוּם",
+        "meaning": "nap"
+      }
+    ]
+  },
   "נ-ו-ר": {
     "meaning": "light, lamp; fire",
     "related": [
@@ -1294,6 +1531,19 @@
       {
         "hebrew": "נְטִיעָה",
         "meaning": "planting"
+      }
+    ]
+  },
+  "נ-ס-ה": {
+    "meaning": "to test, try",
+    "related": [
+      {
+        "hebrew": "וְהָאֱלֹהִים נִסָּה אֶת אַבְרָהָם",
+        "meaning": "and God tested Abraham"
+      },
+      {
+        "hebrew": "לְנַסּוֹת",
+        "meaning": "to try"
       }
     ]
   },
@@ -1387,6 +1637,19 @@
       }
     ]
   },
+  "נ-ת-ר": {
+    "meaning": "to release, permit; to leap",
+    "related": [
+      {
+        "hebrew": "מֻתָּר",
+        "meaning": "permitted"
+      },
+      {
+        "hebrew": "הֶתֵּר",
+        "meaning": "permission"
+      }
+    ]
+  },
   "ס-ג-ל": {
     "meaning": "treasure, special quality",
     "related": [
@@ -1409,6 +1672,40 @@
       }
     ]
   },
+  "ע-ב-ד": {
+    "meaning": "to work, serve",
+    "related": [
+      {
+        "hebrew": "עֲבוֹדָה",
+        "meaning": "service, worship"
+      },
+      {
+        "hebrew": "עֲבָדִים הָיִינוּ",
+        "meaning": "we were slaves"
+      },
+      {
+        "hebrew": "עֶבֶד",
+        "meaning": "slave, servant"
+      }
+    ]
+  },
+  "ע-ב-ר": {
+    "meaning": "to pass, cross; to transgress",
+    "related": [
+      {
+        "hebrew": "עֲבֵרָה",
+        "meaning": "transgression"
+      },
+      {
+        "hebrew": "וּמַעֲבִיר יוֹם וּמֵבִיא לָיְלָה",
+        "meaning": "and makes day pass and brings night"
+      },
+      {
+        "hebrew": "עִבְרִי",
+        "meaning": "Hebrew"
+      }
+    ]
+  },
   "ע-ו-ד": {
     "meaning": "to testify; still, again; until, ever",
     "related": [
@@ -1426,6 +1723,36 @@
       }
     ]
   },
+  "ע-ו-ה": {
+    "meaning": "to twist, do wrong",
+    "related": [
+      {
+        "hebrew": "וְהוּא רַחוּם יְכַפֵּר עָוֹן",
+        "meaning": "and He, being merciful, forgives iniquity"
+      },
+      {
+        "hebrew": "עֲוֹנוֹת",
+        "meaning": "iniquities"
+      }
+    ]
+  },
+  "ע-ו-ר": {
+    "meaning": "blind; to awaken; skin",
+    "related": [
+      {
+        "hebrew": "עִוֵּר",
+        "meaning": "blind"
+      },
+      {
+        "hebrew": "הִתְעוֹרְרִי",
+        "meaning": "awaken!"
+      },
+      {
+        "hebrew": "עוֹר",
+        "meaning": "skin"
+      }
+    ]
+  },
   "ע-ז-ז": {
     "meaning": "to be strong",
     "related": [
@@ -1440,6 +1767,19 @@
       {
         "hebrew": "עַז",
         "meaning": "strong, fierce"
+      }
+    ]
+  },
+  "ע-ט-ר": {
+    "meaning": "to crown, surround",
+    "related": [
+      {
+        "hebrew": "עֲטָרָה",
+        "meaning": "crown"
+      },
+      {
+        "hebrew": "מְעֻטָּר",
+        "meaning": "decorated"
       }
     ]
   },
@@ -1555,6 +1895,23 @@
       }
     ]
   },
+  "ע-ר-ם": {
+    "meaning": "naked; cunning; to heap up",
+    "related": [
+      {
+        "hebrew": "עֵירֹם",
+        "meaning": "naked"
+      },
+      {
+        "hebrew": "עָרוּם",
+        "meaning": "cunning"
+      },
+      {
+        "hebrew": "עֲרֵמָה",
+        "meaning": "heap"
+      }
+    ]
+  },
   "ע-ר-ץ": {
     "meaning": "to be in awe, to be mighty",
     "related": [
@@ -1595,6 +1952,23 @@
       {
         "hebrew": "עִתּוֹן",
         "meaning": "newspaper"
+      }
+    ]
+  },
+  "פ-א-ר": {
+    "meaning": "to glorify, beautify",
+    "related": [
+      {
+        "hebrew": "תִּפְאֶרֶת",
+        "meaning": "glory, splendor"
+      },
+      {
+        "hebrew": "פְּאֵר",
+        "meaning": "splendor"
+      },
+      {
+        "hebrew": "מְפֹאָר",
+        "meaning": "magnificent"
       }
     ]
   },
@@ -1641,12 +2015,42 @@
       }
     ]
   },
+  "פ-נ-ה": {
+    "meaning": "to turn; face",
+    "related": [
+      {
+        "hebrew": "פָּנִים",
+        "meaning": "face"
+      },
+      {
+        "hebrew": "יָאֵר יְיָ פָּנָיו אֵלֶיךָ",
+        "meaning": "may the LORD make His face shine upon you"
+      },
+      {
+        "hebrew": "לִפְנֵי",
+        "meaning": "before"
+      }
+    ]
+  },
   "פ-נ-ן": {
     "meaning": "pearl",
     "related": [
       {
         "hebrew": "פְּנִינָה",
         "meaning": "pearl; Peninah"
+      }
+    ]
+  },
+  "פ-ק-ח": {
+    "meaning": "to open (the eyes)",
+    "related": [
+      {
+        "hebrew": "פִּקֵּחַ",
+        "meaning": "clever; sighted"
+      },
+      {
+        "hebrew": "פִּקּוּחַ נֶפֶשׁ",
+        "meaning": "saving a life"
       }
     ]
   },
@@ -1747,6 +2151,32 @@
       {
         "hebrew": "צַמֶּרֶת",
         "meaning": "treetop, top echelon"
+      }
+    ]
+  },
+  "צ-ע-ד": {
+    "meaning": "to step, march",
+    "related": [
+      {
+        "hebrew": "צַעַד",
+        "meaning": "step"
+      },
+      {
+        "hebrew": "מִצְעָד",
+        "meaning": "parade"
+      }
+    ]
+  },
+  "צ-ר-ך": {
+    "meaning": "need",
+    "related": [
+      {
+        "hebrew": "צָרִיךְ",
+        "meaning": "needs, must"
+      },
+      {
+        "hebrew": "צְרָכִים",
+        "meaning": "needs"
       }
     ]
   },
@@ -1870,6 +2300,23 @@
       }
     ]
   },
+  "ר-ג-ל": {
+    "meaning": "foot; to be accustomed",
+    "related": [
+      {
+        "hebrew": "רֶגֶל",
+        "meaning": "foot"
+      },
+      {
+        "hebrew": "רָגִיל",
+        "meaning": "usual"
+      },
+      {
+        "hebrew": "שָׁלֹשׁ רְגָלִים",
+        "meaning": "the three pilgrimage festivals"
+      }
+    ]
+  },
   "ר-ו-ח": {
     "meaning": "wind, spirit, breath",
     "related": [
@@ -1897,6 +2344,23 @@
       {
         "hebrew": "מָרוֹם",
         "meaning": "on high"
+      }
+    ]
+  },
+  "ר-ח-ם": {
+    "meaning": "mercy; womb",
+    "related": [
+      {
+        "hebrew": "רַחוּם",
+        "meaning": "merciful"
+      },
+      {
+        "hebrew": "אָב הָרַחֲמִים",
+        "meaning": "Father of mercy"
+      },
+      {
+        "hebrew": "רֶחֶם",
+        "meaning": "womb"
       }
     ]
   },
@@ -1940,6 +2404,19 @@
       {
         "hebrew": "רָצוֹן",
         "meaning": "will, desire"
+      }
+    ]
+  },
+  "ר-ק-ע": {
+    "meaning": "to spread out, hammer flat",
+    "related": [
+      {
+        "hebrew": "רָקִיעַ",
+        "meaning": "sky, firmament"
+      },
+      {
+        "hebrew": "לְרוֹקַע הָאָרֶץ עַל הַמָּיִם",
+        "meaning": "to Him Who spread out the earth upon the waters"
       }
     ]
   },
@@ -2077,6 +2554,19 @@
       {
         "hebrew": "מִשְׁכָּב",
         "meaning": "bed"
+      }
+    ]
+  },
+  "ש-ל-ט": {
+    "meaning": "to rule, control",
+    "related": [
+      {
+        "hebrew": "שִׁלְטוֹן",
+        "meaning": "government"
+      },
+      {
+        "hebrew": "שַׁלִּיט",
+        "meaning": "ruler"
       }
     ]
   },

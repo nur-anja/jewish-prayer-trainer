@@ -85,7 +85,7 @@
                     },
                     {
                       "hebrew": "כָּל־",
-                      "meaning": "all of",
+                      "meaning": "all of, every",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
@@ -99,7 +99,7 @@
                   "meaning": "evil",
                   "parts": [
                     {
-                      "hebrew": "רָע",
+                      "hebrew": "רַע",
                       "meaning": "evil",
                       "pos": "noun",
                       "gender": "masc",
@@ -137,7 +137,7 @@
                   "meaning": "(marks the direct object)",
                   "parts": [
                     {
-                      "hebrew": "אֶת־",
+                      "hebrew": "אֵת",
                       "meaning": "(marks the direct object)",
                       "pos": "particle"
                     }

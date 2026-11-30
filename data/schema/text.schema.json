@@ -59,7 +59,7 @@
           "minLength": 1
         },
         "translation": {
-          "description": "A blessing's opening formula, written as בא״י אמ״ה in the Hebrew, is written as B.A.A.E.M.H.",
+          "description": "Uses the meanings of the line's words, changed only where natural English needs it, such as in word order or a word added or dropped; a synonym never replaces a word's meaning. Where two or more words together form an idiom, the translation may give the idiom's meaning instead of the words' meanings. A blessing's opening formula, written as בא״י אמ״ה in the Hebrew, is written as B.A.A.E.M.H.",
           "type": "string",
           "minLength": 1
         },
@@ -68,6 +68,10 @@
           "type": "array",
           "minItems": 1,
           "items": { "$ref": "#/$defs/clause" }
+        },
+        "condition": {
+          "description": "When the line is said, given where the siddur says it only under a condition. Left out for a line that is always said.",
+          "$ref": "#/$defs/condition"
         }
       }
     },
@@ -111,7 +115,7 @@
           "minLength": 1
         },
         "meaning": {
-          "description": "Meaning of the word in this context, translated word for word: the context picks the sense, but no English word is added or dropped to fit the sentence. A pronoun with the article, meaning this, that, these or those, is translated without \"the\". The divine name is translated \"the LORD\". A masculine or feminine pronoun or verb subject that refers to a thing is translated \"it\" (its).",
+          "description": "Meaning of the word in this context, translated word for word: the context picks the sense, but no English word is added or dropped to fit the sentence. Where a sense its parts give fits the context, with the same strength and connotation, that sense is the meaning: no synonym replaces it. A pronoun with the article, meaning this, that, these or those, is translated without \"the\". The divine name is translated \"the LORD\". A masculine or feminine pronoun or verb subject that refers to a thing is translated \"it\" (its).",
           "type": "string",
           "minLength": 1
         },
@@ -121,7 +125,7 @@
           "minLength": 1
         },
         "parts": {
-          "description": "Prefixes, base word and suffixes, in order, each with its meaning in context. A single entry if the word is not split. A base word that isn't a word on its own, even once the changes caused by its prefixes and suffixes are undone, is replaced by the whole word: הַלָּלוּ (these) is הַ־ (the) and הַלָּלוּ (these). Keep the ל of an infinitive with its verb: לְאַמֵּץ (to strengthen) is one infinitive-construct part. A preposition with a merged article is one preposition part with \"the\" in its meaning: לַ־ (for the). A plural noun with a pronoun suffix splits into its construct plural and the full plural suffix. The shared letters (if present) appear in both: אֱלֹהֵינוּ (our God) is אֱלֹהֵי (God of) and ־ֵינוּ (our).",
+          "description": "Prefixes, base word and suffixes, in order. A single entry if the word is not split. A base word that isn't a word on its own, even once the changes caused by its prefixes and suffixes are undone, is replaced by the whole word: הַלָּלוּ (these) is הַ־ (the) and הַלָּלוּ (these). Keep the ל of an infinitive with its verb: לְאַמֵּץ (to strengthen) is one infinitive-construct part. A preposition with a merged article is one preposition part with \"the\" in its meaning: לַ־ (for the). A plural noun with a pronoun suffix splits into its construct plural and the full plural suffix. The shared letters (if present) appear in both: אֱלֹהֵינוּ (our God) is אֱלֹהֵי (God of) and ־ֵינוּ (our).",
           "type": "array",
           "minItems": 1,
           "items": { "$ref": "#/$defs/part" }
@@ -139,12 +143,12 @@
       "required": ["hebrew", "meaning", "pos"],
       "properties": {
         "hebrew": {
-          "description": "Prefixes end with a maqaf and suffixes start with one: וְ־ (and), ־ָיו (his). A base word is written as it stands on its own, undoing changes caused by its prefixes and suffixes (dagesh, vowels, endings); a noun or verb that takes a suffix keeps its construct form. E.g. יְהוּדִים in לַיְּהוּדִים, כָּל־ in וּבְכָל־, שֶׁבֶת in בְּשִׁבְתְּךָ, אֶל־ in אֵלָיו. Parts are spelled as in the word's standard spelling when it has one.",
+          "description": "Prefixes end with a maqaf and suffixes start with one: וְ־ (and), ־ָיו (his). A base word is written as it stands on its own, undoing changes caused by its prefixes and suffixes, by the words around it and by its position in the verse (dagesh, vowels, endings). A word in construct, with or without a suffix, keeps its construct form. E.g. יְהוּדִים in לַיְּהוּדִים, כָּל־ in וּבְכָל־, שֶׁבֶת in בְּשִׁבְתְּךָ, אֶל־ in אֵלָיו. Parts are spelled as in the word's standard spelling when it has one.",
           "type": "string",
           "minLength": 1
         },
         "meaning": {
-          "description": "The literal meaning, following the part's grammatical form, even where the word's meaning diverges from it. A base word other than a preposition may give two senses, separated by a comma, where one English word doesn't cover the Hebrew word's meaning, its basic sense first; prefixes and suffixes give one. Each sense follows the part's grammatical form. The article is always \"the\". A masculine or feminine pronoun or verb subject is \"he\" or \"she\" (him, his, her) by its Hebrew gender, even where it refers to a thing. A part in construct ends in \"of\": יוֹם (day of), מַלְכוּת (kingdom of) in מַלְכוּתוֹ. A preposition has one of its dictionary senses; where the context gives it a sense outside them, the part has its basic sense and the word has a literal.",
+          "description": "The literal meaning, following the part's grammatical form, even where the word's meaning diverges from it. A base word other than a preposition may give two senses, separated by a comma, where one English word doesn't cover the Hebrew word's meaning, its basic sense first; prefixes and suffixes give one. Each sense follows the part's grammatical form. The article is always \"the\". A masculine or feminine pronoun or verb subject is \"he\" or \"she\" (him, his, her) by its Hebrew gender, even where it refers to a thing. A part in construct ends in \"of\": יוֹם (day of), מַלְכוּת (kingdom of) in מַלְכוּתוֹ. A preposition has one of its dictionary senses; where the context gives it a sense outside them, the part has its basic sense and the word has a literal. Each sense matches the Hebrew word's strength and connotation, neither stronger nor weaker.",
           "type": "string",
           "minLength": 1
         },
@@ -203,6 +207,12 @@
         "consecutive": {
           "description": "True for a vav that flips the tense of the verb after it (vav consecutive). Only on conjunctions.",
           "const": true
+        },
+        "parts": {
+          "description": "The parts a preposition is built from, given where it is built from a preposition and a noun but stands as one part. Each follows the rules for parts.",
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/part" }
         },
         "language": {
           "description": "Language of the part when it isn't Hebrew; left out for Hebrew. Mark a part only when its form belongs to the other language: prefixes shared by Hebrew and Aramaic (וְ־, בְּ־, לְ־) follow the language of the surrounding text. E.g. רַבָּה (great), דְּ־ (of) and the ending ־ָא (the) are Aramaic.",
@@ -343,6 +353,9 @@
           "then": { "properties": { "gender": false } }
         }
       ]
+    },
+    "condition": {
+      "enum": ["men", "women"]
     },
     "root": {
       "description": "3 or 4 Hebrew letters separated by hyphens, e.g. \"ש-מ-ר\". Only the last letter may be a final form, and it must be one where it exists (\"ל-א-ך\", not \"ל-א-כ\"), so each root has exactly one spelling.",

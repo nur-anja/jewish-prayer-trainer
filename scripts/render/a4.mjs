@@ -10,8 +10,9 @@
 // Table cells:
 //   Hebrew            **word**, with its standard spelling in small type under it when it has one
 //   Meaning           meaning in context, followed by "(lit. ...)" when the word has a literal meaning
-//   Word Breakdown    one "**part** - meaning *(label)*" per part, separated by line breaks;
-//                     the label follows GRAMMAR LABELS in common.mjs and is left out when it is empty
+//   Word Breakdown    one "**part** - meaning *(label)*" line per part; the label follows GRAMMAR LABELS in
+//                     common.mjs and is left out when it is empty; the parts a part is built from follow it,
+//                     indented and smaller
 //   Root              **ר-ו-ט**, empty for words without a root
 //   Root Meaning      meaning from roots.json
 //   Other Root Words  "**word** - meaning" per related word from roots.json, separated by line breaks
@@ -22,7 +23,7 @@
 // value with no readable name in common.mjs (e.g. one newly added to the schema).
 
 import { join } from "node:path";
-import { escape, gloss, htmlPage, lineWords, meaningText, partGloss, ROOT, standardHtml, wordRoot } from "./common.mjs";
+import { escape, gloss, htmlPage, lineWords, meaningText, partsHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
 
 // ---------------------------------------------------------------------------------------------
 // HTML
@@ -87,6 +88,9 @@ td:nth-child(2) { width: 14%; }
 td:nth-child(3) { width: 31%; }
 td:nth-child(4) { width: 9%; }
 td:nth-child(5) { width: 14%; }
+/* Parts a part is built from: indented under it, smaller. */
+td .nested { padding-left: 4mm; font-size: 85%; }
+td .nested strong { font-size: 11pt; }
 `;
 
 const COLUMNS = ["Hebrew", "Meaning", "Word Breakdown", "Root", "Root Meaning", "Other Root Words"];
@@ -97,7 +101,7 @@ function wordRow(word, roots, file) {
   const cells = [
     `<strong>${escape(word.hebrew)}</strong>${standardHtml(word)}`,
     escape(meaningText(word)),
-    word.parts.map(partGloss).join("<br>"),
+    partsHtml(word.parts),
     root ? `<strong>${escape(word.root)}</strong>` : "",
     root ? escape(root.meaning) : "",
     root ? (root.related ?? []).map(gloss).join("<br>") : "",

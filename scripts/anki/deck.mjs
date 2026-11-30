@@ -12,6 +12,7 @@
 //   Clause text id + section number + line number + clause number
 // So fixing a breakdown and re-importing updates the note; renaming a text id or moving lines makes new ones.
 //
+// A part built from smaller parts is followed by their lines, indented and smaller, each with its own links.
 // A part's line in the Parts field ends with links to the grammar notes for its form, e.g. Prefix letters
 // after a וְ־ prefix. The Grammar field holds the links to the notes for the word as a whole, e.g. This and
 // that for הָהֵם (see grammar-notes.mjs).
@@ -26,7 +27,7 @@
 // like the PDFs.
 
 import { createHash } from "node:crypto";
-import { escape, gloss, meaningText, partGloss, wordRoot } from "../render/common.mjs";
+import { escape, gloss, meaningText, partsHtml, wordRoot } from "../render/common.mjs";
 import { grammarNotes, wordGrammarNotes } from "../render/grammar-notes.mjs";
 import { CLAUSE, LINE, WORD } from "./templates.mjs";
 
@@ -47,8 +48,7 @@ function meaningField(word) {
 }
 
 // One line per part: its gloss, then links to the grammar notes that explain its form (grammar-notes.mjs).
-const partLines = (parts) =>
-  parts.map((p, i) => `<div>${partGloss(p)}${noteLinks(grammarNotes(parts, i))}</div>`).join("");
+const partLines = (parts) => partsHtml(parts, (ps, i) => noteLinks(grammarNotes(ps, i)));
 
 // The word's position in its clause: the first occurrence at or after `from`.
 function locate(clause, word, from) {
