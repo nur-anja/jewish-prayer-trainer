@@ -111,7 +111,7 @@
           "minLength": 1
         },
         "meaning": {
-          "description": "Meaning of the word in this context, translated word for word: the context picks the sense, but no English word is added or dropped to fit the sentence. Where the word's literal meaning fits the context, with the same strength and connotation, it is the meaning: no synonym replaces it. A pronoun with the article, meaning this, that, these or those, is translated without \"the\". The divine name is translated \"the LORD\". A masculine or feminine pronoun or verb subject that refers to a thing is translated \"it\" (its).",
+          "description": "Meaning of the word in this context, translated word for word: the context picks the sense, but no English word is added or dropped to fit the sentence. Where a sense its parts give fits the context, with the same strength and connotation, that sense is the meaning: no synonym replaces it. A pronoun with the article, meaning this, that, these or those, is translated without \"the\". The divine name is translated \"the LORD\". A masculine or feminine pronoun or verb subject that refers to a thing is translated \"it\" (its).",
           "type": "string",
           "minLength": 1
         },
