@@ -36,6 +36,7 @@ Number the rows of each table from 1, in a first column named #. Write the decis
 After the report, go through it with the user one part at a time, in the order above, skipping parts with nothing to report:
 
 - For each table, print the table again at the start of its part, then ask whether the user has comments on any of its items. Apply the changes they ask for, and move to the next part only when they say they have no more comments.
+- When a part is done, before moving to the next one, propose changes to the rules (in the schemas, this skill or the conventions) that would have prevented the mistakes found in that part, with the exact wording. Apply the ones the user confirms.
 - For the decisions, take them one at a time. For each, explain in more detail what you did and where, which other answers would also have matched every rule and what each would change, and whether it should become a rule. Then ask the user what to do, apply their decision, and only then move to the next decision.
 - Assume the user's Hebrew is limited. When a change they ask for would make the breakdown wrong, break a rule, or be worse than what is there, say so and explain why before doing it.
 - When the user asks why you made a choice, change nothing. Explain your reasons, then ask whether they want it changed, and change it only after they confirm.
