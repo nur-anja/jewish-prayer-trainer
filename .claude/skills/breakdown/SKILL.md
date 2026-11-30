@@ -37,3 +37,4 @@ After the report, go through it with the user one part at a time, in the order a
 
 - For each table, print the table again at the start of its part, then ask whether the user has comments on any of its items. Apply the changes they ask for, and move to the next part only when they say they have no more comments.
 - For the decisions, take them one at a time. For each, explain in more detail what you did and where, which other answers would also have matched every rule and what each would change, and whether it should become a rule. Then ask the user what to do, apply their decision, and only then move to the next decision.
+- When the user asks why you made a choice, change nothing. Explain your reasons, then ask whether they want it changed, and change it only after they confirm.
