@@ -4,11 +4,11 @@ Status: idea. The data has the field; no output shows it yet.
 
 ## Goal
 
-Show in the PDFs and the Anki deck which wording is said by men and which by women, so a learner can tell the alternatives apart and study only the one they say.
+Show in the PDFs and the Anki deck when a line is said only under a condition (by men or by women today; later perhaps a time of year or a holiday), so a learner can tell alternatives apart and study only what they say.
 
 ## Background
 
-- Some prayers have different wordings for men and for women. The schema marks them with `condition` (`men` or `women`) on a line (see the line's `condition` in data/schema/text.schema.json).
+- Some lines are said only under a condition. The schema marks them with `condition`, today `men` or `women`; more values are added when a text needs them, on a line (see the line's `condition` in data/schema/text.schema.json).
 - First use: Birkot HaShachar, whose fourth blessing has a men's wording (Shelo Asani Isha) and a women's wording (She'asani Kirtzono), each its own section with one line.
 - Only lines have a condition for now; sections, clauses or words get one when a text needs it.
 - Today both PDFs print the two wordings one after the other with nothing marking them, as if both were said, and the deck makes cards for both.
