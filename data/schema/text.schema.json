@@ -59,7 +59,7 @@
           "minLength": 1
         },
         "translation": {
-          "description": "Uses the meanings of the line's words, changed only where natural English needs it, such as in word order or a word added or dropped; a synonym never replaces a word's meaning. A blessing's opening formula, written as בא״י אמ״ה in the Hebrew, is written as B.A.A.E.M.H.",
+          "description": "Uses the meanings of the line's words, changed only where natural English needs it, such as in word order or a word added or dropped; a synonym never replaces a word's meaning. Where two or more words together form an idiom, the translation may give the idiom's meaning instead of the words' meanings. A blessing's opening formula, written as בא״י אמ״ה in the Hebrew, is written as B.A.A.E.M.H.",
           "type": "string",
           "minLength": 1
         },
