@@ -324,6 +324,10 @@
       {
         "hebrew": "בַּעַל תְּשׁוּבָה",
         "meaning": "one who has returned to Judaism"
+      },
+      {
+        "hebrew": "בָּעַל",
+        "meaning": "he married; he ruled over"
       }
     ]
   },
@@ -1360,8 +1364,8 @@
         "meaning": "very"
       },
       {
-        "hebrew": "בִּמְאֹד מְאֹד",
-        "meaning": "exceedingly"
+        "hebrew": "בְּכָל־מְאֹדוֹ",
+        "meaning": "with all his might"
       }
     ]
   },
@@ -2602,8 +2606,8 @@
         "meaning": "I will divide the spoil"
       },
       {
-        "hebrew": "שָׁלָל",
-        "meaning": "spoil, plunder"
+        "hebrew": "שָׁלַל",
+        "meaning": "he plundered"
       }
     ]
   },

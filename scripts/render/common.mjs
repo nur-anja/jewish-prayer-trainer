@@ -154,15 +154,23 @@ export function wordRoot(word, roots, file) {
 }
 
 // The related words of a word's root to show with the word: at most the first 3, leaving out any that
-// is the word itself, its standard spelling or one of its parts (a maqaf at either end is ignored).
+// is, or is a phrase containing, the word itself, its standard spelling or its base word, spelled exactly the
+// same. A phrase is split at spaces and maqafs. The base word is any part, nested parts included, that is
+// neither a prefix (a maqaf at its end, not the last part) nor a suffix (a maqaf at its start, not the first part).
 export function relatedFor(word, root) {
   const bare = (s) => s.replace(/^־|־$/g, "");
-  const forms = new Set();
-  const addParts = (parts = []) => parts.forEach((p) => { forms.add(bare(p.hebrew)); addParts(p.parts); });
-  forms.add(bare(word.hebrew));
+  const forms = new Set([bare(word.hebrew)]);
   if (word.standard) forms.add(bare(word.standard));
-  addParts(word.parts);
-  return (root?.related ?? []).filter((r) => !forms.has(bare(r.hebrew))).slice(0, 3);
+  const addBase = (parts = []) =>
+    parts.forEach((p, i) => {
+      const prefix = p.hebrew.endsWith("־") && i < parts.length - 1;
+      const suffix = p.hebrew.startsWith("־") && i > 0;
+      if (!prefix && !suffix) forms.add(bare(p.hebrew));
+      addBase(p.parts);
+    });
+  addBase(word.parts);
+  const isWord = (r) => r.hebrew.split(/[\s־]+/u).some((w) => forms.has(w));
+  return (root?.related ?? []).filter((r) => !isWord(r)).slice(0, 3);
 }
 
 // A whole HTML document with the Hebrew web font loaded.
