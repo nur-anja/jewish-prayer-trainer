@@ -440,7 +440,7 @@
                   "parts": [
                     {
                       "hebrew": "כָּל",
-                      "meaning": "all of",
+                      "meaning": "all of, every",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
@@ -1065,7 +1065,7 @@
                     },
                     {
                       "hebrew": "כָּל",
-                      "meaning": "all of",
+                      "meaning": "all of, every",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
@@ -1328,11 +1328,10 @@
                 {
                   "hebrew": "כָּל",
                   "meaning": "every",
-                  "literal": "all of",
                   "parts": [
                     {
                       "hebrew": "כָּל",
-                      "meaning": "all of",
+                      "meaning": "all of, every",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",

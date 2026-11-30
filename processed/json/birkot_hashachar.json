@@ -765,7 +765,7 @@
                   "parts": [
                     {
                       "hebrew": "כָּל",
-                      "meaning": "all of",
+                      "meaning": "all of, every",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
@@ -2223,7 +2223,6 @@
                 {
                   "hebrew": "וּבְכָל",
                   "meaning": "and on every",
-                  "literal": "and on all of",
                   "parts": [
                     {
                       "hebrew": "וּ־",
@@ -2237,7 +2236,7 @@
                     },
                     {
                       "hebrew": "כָּל",
-                      "meaning": "all of",
+                      "meaning": "all of, every",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
@@ -2392,7 +2391,7 @@
                   "parts": [
                     {
                       "hebrew": "כָּל",
-                      "meaning": "all of",
+                      "meaning": "all of, every",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
