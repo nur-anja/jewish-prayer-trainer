@@ -1258,7 +1258,22 @@
                     {
                       "hebrew": "לִפְנֵי",
                       "meaning": "before",
-                      "pos": "preposition"
+                      "pos": "preposition",
+                      "parts": [
+                        {
+                          "hebrew": "לְ־",
+                          "meaning": "to",
+                          "pos": "preposition"
+                        },
+                        {
+                          "hebrew": "פְּנֵי",
+                          "meaning": "face of",
+                          "pos": "noun",
+                          "gender": "masc",
+                          "number": "pl",
+                          "construct": true
+                        }
+                      ]
                     },
                     {
                       "hebrew": "־ֶיךָ",
@@ -1543,7 +1558,7 @@
                   "parts": [
                     {
                       "hebrew": "לִ־",
-                      "meaning": "to, into",
+                      "meaning": "into",
                       "pos": "preposition"
                     },
                     {
@@ -1599,7 +1614,7 @@
                   "parts": [
                     {
                       "hebrew": "לִ־",
-                      "meaning": "to, into",
+                      "meaning": "into",
                       "pos": "preposition"
                     },
                     {
@@ -1674,7 +1689,7 @@
                   "parts": [
                     {
                       "hebrew": "לִ־",
-                      "meaning": "to, into",
+                      "meaning": "into",
                       "pos": "preposition"
                     },
                     {
@@ -1730,7 +1745,7 @@
                   "parts": [
                     {
                       "hebrew": "לִ־",
-                      "meaning": "to, into",
+                      "meaning": "into",
                       "pos": "preposition"
                     },
                     {

@@ -208,6 +208,12 @@
           "description": "True for a vav that flips the tense of the verb after it (vav consecutive). Only on conjunctions.",
           "const": true
         },
+        "parts": {
+          "description": "The parts a preposition is built from, given where it is built from a preposition and a noun but stands as one part. Each follows the rules for parts.",
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/part" }
+        },
         "language": {
           "description": "Language of the part when it isn't Hebrew; left out for Hebrew. Mark a part only when its form belongs to the other language: prefixes shared by Hebrew and Aramaic (וְ־, בְּ־, לְ־) follow the language of the surrounding text. E.g. רַבָּה (great), דְּ־ (of) and the ending ־ָא (the) are Aramaic.",
           "enum": ["aramaic", "greek", "latin", "persian"]
