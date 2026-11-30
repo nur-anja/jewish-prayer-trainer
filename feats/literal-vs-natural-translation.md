@@ -221,3 +221,17 @@ Two further limits were considered and left out, because the lines they block ar
 |---|---|---|
 | One fronted phrase | No more than one phrase comes before the subject of a clause. | Maoz Tsur 2: "and there a thanksgiving offering we will sacrifice" |
 | No repeated subject | The subject isn't named twice, as a pronoun and again in full. | Menucha V'simcha 19: "They will merit much good, those who delight in it" |
+
+---
+
+## Decided: square brackets in translations
+
+Status: decided. The rule is in the line's translation description in data/schema/text.schema.json.
+
+### Rule
+
+> Words that add meaning the Hebrew doesn't express, in its words or its grammar, are in [square brackets]. Words English needs to say what the Hebrew already expresses through its grammar have no brackets.
+
+It replaces "words with no Hebrew counterpart in [square brackets]", which the texts applied unevenly: articles and "to be" were bracketed in some texts and not in others, and words like "who", "has" and "there" never were. The test is what a word means, not its part of speech.
+
+Brackets removed: Birkot HaShachar 2, 3, 4, 7, 9, 12, 17 and 18; Chanukah candles 1; Maoz Tsur 1; Menucha V'simcha 7. Birkot HaShachar 6 became "[the eyes of] the blind": the second "the" belongs to a word that is in the Hebrew. Brackets kept: "[the eyes of]", "[with]", "[days]" and "[Say]".
