@@ -215,7 +215,7 @@ Lines changed by it: Birkot HaShachar 15; Eshet Chayil 1 and 8; Havdala 3, 4 and
 
 ### Options, not applied
 
-Two further limits were considered and left out, because the lines they block are still understandable. Add them if translations start to read as hard to follow.
+Two further limits were considered and left out, because the lines they block are still understandable. Add them if translations start to read as hard to follow. Instead of blocking such lines, the breakdown skill's report lists every line whose translation differs from usual English order in any way other than one phrase moved to the start of its clause (the subject may then follow the verb), so they can be reviewed.
 
 | Option | Rule | Lines it would keep in English order |
 |---|---|---|
