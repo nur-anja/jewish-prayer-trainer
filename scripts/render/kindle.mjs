@@ -12,7 +12,7 @@
 //            one "**part** - meaning *(label)*" per part; the label follows GRAMMAR LABELS in common.mjs;
 //            the parts a part is built from follow it, indented and smaller
 //            Root **ר-ו-ט** - root meaning
-//            one "**word** - meaning" per related word from roots.json
+//            one "**word** - meaning" per related word from roots.json, the first 3 that aren't the word itself (relatedFor)
 //
 // Not rendered: id, kind.
 //
@@ -20,7 +20,7 @@
 // value with no readable name in common.mjs (e.g. one newly added to the schema).
 
 import { join } from "node:path";
-import { escape, gloss, htmlPage, lineWords, meaningText, partsHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
+import { escape, gloss, htmlPage, lineWords, meaningText, partsHtml, relatedFor, ROOT, standardHtml, wordRoot } from "./common.mjs";
 
 // ---------------------------------------------------------------------------------------------
 // HTML
@@ -80,7 +80,7 @@ h2 + .verse { margin-top: 0; }
 
 function wordCard(word, roots, file) {
   const root = wordRoot(word, roots, file);
-  const related = root?.related ?? [];
+  const related = relatedFor(word, root);
   return (
     `<div class="word">` +
     `<div class="word-head"><span class="meaning">${escape(meaningText(word))}</span>` +

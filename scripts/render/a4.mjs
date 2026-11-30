@@ -15,7 +15,8 @@
 //                     indented and smaller
 //   Root              **ר-ו-ט**, empty for words without a root
 //   Root Meaning      meaning from roots.json
-//   Other Root Words  "**word** - meaning" per related word from roots.json, separated by line breaks
+//   Other Root Words  "**word** - meaning" per related word from roots.json, separated by line breaks:
+//                     the first 3 that aren't the word itself (relatedFor)
 //
 // Not rendered: id, kind.
 //
@@ -23,7 +24,7 @@
 // value with no readable name in common.mjs (e.g. one newly added to the schema).
 
 import { join } from "node:path";
-import { escape, gloss, htmlPage, lineWords, meaningText, partsHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
+import { escape, gloss, htmlPage, lineWords, meaningText, partsHtml, relatedFor, ROOT, standardHtml, wordRoot } from "./common.mjs";
 
 // ---------------------------------------------------------------------------------------------
 // HTML
@@ -104,7 +105,7 @@ function wordRow(word, roots, file) {
     partsHtml(word.parts),
     root ? `<strong>${escape(word.root)}</strong>` : "",
     root ? escape(root.meaning) : "",
-    root ? (root.related ?? []).map(gloss).join("<br>") : "",
+    relatedFor(word, root).map(gloss).join("<br>"),
   ];
   return `<tr>${cells.map((c) => `<td>${c}</td>`).join("")}</tr>`;
 }

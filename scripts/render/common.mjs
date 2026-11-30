@@ -153,6 +153,18 @@ export function wordRoot(word, roots, file) {
   return root;
 }
 
+// The related words of a word's root to show with the word: at most the first 3, leaving out any that
+// is the word itself, its standard spelling or one of its parts (a maqaf at either end is ignored).
+export function relatedFor(word, root) {
+  const bare = (s) => s.replace(/^־|־$/g, "");
+  const forms = new Set();
+  const addParts = (parts = []) => parts.forEach((p) => { forms.add(bare(p.hebrew)); addParts(p.parts); });
+  forms.add(bare(word.hebrew));
+  if (word.standard) forms.add(bare(word.standard));
+  addParts(word.parts);
+  return (root?.related ?? []).filter((r) => !forms.has(bare(r.hebrew))).slice(0, 3);
+}
+
 // A whole HTML document with the Hebrew web font loaded.
 export function htmlPage(title, css, body) {
   return `<!doctype html>

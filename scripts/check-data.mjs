@@ -8,6 +8,7 @@
 //   - roots.json matches roots.schema.json, every text matches text.schema.json
 //   - every word's root exists in roots.json
 //   - no root lists the same related word twice
+//   - every word with a root has a related word left to show once the word itself is left out (relatedFor)
 //   - a line's clauses, in order, cover the whole line, with only punctuation, spaces and a blessing's abbreviated opening between them
 //   - a clause's words, in order, make up the whole clause, with only punctuation and spaces between them
 
@@ -15,6 +16,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import Ajv from "ajv/dist/2020.js";
+import { relatedFor } from "./render/common.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SCHEMA_DIR = join(ROOT, "data", "schema");
@@ -153,6 +155,7 @@ for (const file of textFiles) {
     for (const line of section.lines ?? []) {
       for (const word of (line.clauses ?? []).flatMap((c) => c.words ?? [])) {
         if (word.root && !(word.root in roots)) report(file, `root ${word.root} of ${word.hebrew} is missing from ${ROOTS_FILE}`);
+        else if (word.root && !relatedFor(word, roots[word.root]).length) report(file, `${word.hebrew} has no related word of ${word.root} to show besides itself`);
         checkStandard(file, word);
       }
       checkClauses(file, line);

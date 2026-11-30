@@ -27,7 +27,7 @@
 // like the PDFs.
 
 import { createHash } from "node:crypto";
-import { escape, gloss, meaningText, partsHtml, wordRoot } from "../render/common.mjs";
+import { escape, gloss, meaningText, partsHtml, relatedFor, wordRoot } from "../render/common.mjs";
 import { grammarNotes, wordGrammarNotes } from "../render/grammar-notes.mjs";
 import { CLAUSE, LINE, WORD } from "./templates.mjs";
 
@@ -105,7 +105,7 @@ export function buildDeck(text, roots, file) {
               partLines(word.parts),
               root ? escape(word.root) : "",
               root ? escape(root.meaning) : "",
-              root ? glosses(root.related) : "",
+              root ? glosses(relatedFor(word, root)) : "",
               context,
               escape(clause.translation),
               escape(text.title),
