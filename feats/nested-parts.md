@@ -1,6 +1,6 @@
 # Nested parts
 
-Status: idea. The data has the field; no output shows it yet.
+Status: shown in the outputs. The article with a personal pronoun is still planned (below).
 
 ## Goal
 
@@ -10,12 +10,10 @@ Show in the PDFs and the Anki deck what a part is built from, where a part that 
 
 - A part can have its own `parts`: the parts it is built from (see the part's `parts` in data/schema/text.schema.json). For now it is given only for a preposition built from a preposition and a noun.
 - First use: Birkot HaShachar, Hama'avir Sheina, line 2. The part for "before" is one preposition part, built from the preposition "to" and the construct plural noun "face of".
-- The outputs ignore the field today: the PDFs and the deck show the part as one part.
+- The outputs show the nested parts like the part itself, indented under it in a smaller font: in both PDFs and on the Anki word cards, where each nested part gets its own grammar links (`partsHtml` in scripts/render/common.mjs).
 
 ## Open questions
 
-- PDFs: how to show the nested parts (a sub-line under the part, in brackets after it)?
-- Anki: on the word card, a sub-row under the part, or a line in the part's row? Does each nested part link to its grammar note, like a top-level part?
 - Which other compound prepositions should get nested parts later?
 
 ## Planned: an article with a personal pronoun

@@ -60,6 +60,8 @@ const CSS = `
 .details { text-align: left; display: inline-block; max-width: 34em; margin-top: 10px; }
 .details strong { font-size: 24px; }
 .parts div, .related div { padding-left: 1em; text-indent: -1em; }
+.parts .nested { padding-left: 1em; text-indent: 0; font-size: 85%; }
+.parts .nested strong { font-size: 20px; }
 .root, .related { margin-top: 6px; }
 .related { font-size: 18px; }
 .heading { font-size: 14px; color: var(--dim); }

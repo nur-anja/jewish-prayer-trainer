@@ -131,6 +131,18 @@ export function partGloss(part) {
   return label ? `${gloss(part)} <em>(${escape(label)})</em>` : gloss(part);
 }
 
+// One <div> per part, "**part** - meaning *(label)*" followed by after(parts, i). A part built from smaller
+// parts is followed by a <div class="nested"> holding their lines the same way, for the layout to indent.
+export function partsHtml(parts, after = () => "") {
+  return parts
+    .map(
+      (p, i) =>
+        `<div>${partGloss(p)}${after(parts, i)}</div>` +
+        (p.parts ? `<div class="nested">${partsHtml(p.parts, after)}</div>` : ""),
+    )
+    .join("");
+}
+
 // All the words of a line, in order, across its clauses.
 export const lineWords = (line) => line.clauses.flatMap((c) => c.words);
 
