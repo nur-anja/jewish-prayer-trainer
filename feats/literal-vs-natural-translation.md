@@ -207,11 +207,17 @@ Status: decided. The rule is in the line's translation description in data/schem
 
 ### Rule
 
-> Uses the meanings of the line's words, in the line's order. The order changes only where English grammar doesn't allow it, or where keeping it would change what a word applies to.
+> Uses the meanings of the line's words, in the line's order. The order changes only where English grammar doesn't allow it, or where keeping it would change the meaning; a shift in emphasis alone doesn't count.
 
 Keeping the Hebrew order makes the Hebrew easier to recall from the English, so a translation may read as poetic or slightly unusual English. It replaces "changed only where natural English needs it, such as in word order".
 
 Lines changed by it: Birkot HaShachar 15; Eshet Chayil 1 and 8; Havdala 3, 4 and 9; Maoz Tsur 2; Menucha V'simcha 12, 16 and 19. Hanerot Halalu 2 keeps "but only to look at them": moving "only" to the end would make it apply to "them" instead of to the looking.
+
+The meaning test replaced "where keeping it would change what a word applies to", which missed orders that change the meaning without moving a word's attachment, such as a subject and object swapping roles or a statement reading as a question.
+
+### On trial: ambiguous English
+
+A stricter test was considered: change the order also where keeping it "would let the English be read as saying something the Hebrew doesn't". It also catches English with two readings, one of them right. To see how often that happens, the breakdown skill's report lists such lines. If they come up and are worth fixing, the stricter test replaces the meaning test; if the list stays empty or its lines are fine, the report item is dropped.
 
 ### Options, not applied
 

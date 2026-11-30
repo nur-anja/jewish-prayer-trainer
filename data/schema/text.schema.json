@@ -59,7 +59,7 @@
           "minLength": 1
         },
         "translation": {
-          "description": "Uses the meanings of the line's words, in the line's order. The order changes only where English grammar doesn't allow it, or where keeping it would change what a word applies to. A word is added or dropped only where English needs it. A synonym never replaces a word's meaning. Words that add meaning the Hebrew doesn't express, in its words or its grammar, are in [square brackets]. Words English needs to say what the Hebrew already expresses through its grammar have no brackets. Where two or more words together form an idiom, the translation may give the idiom's meaning instead of the words' meanings. A blessing's opening formula, written as בא״י אמ״ה in the Hebrew, is written as B.A.A.E.M.H.",
+          "description": "Uses the meanings of the line's words, in the line's order. The order changes only where English grammar doesn't allow it, or where keeping it would change the meaning; a shift in emphasis alone doesn't count. A word is added or dropped only where English needs it. A synonym never replaces a word's meaning. Words that add meaning the Hebrew doesn't express, in its words or its grammar, are in [square brackets]. Words English needs to say what the Hebrew already expresses through its grammar have no brackets. Where two or more words together form an idiom, the translation may give the idiom's meaning instead of the words' meanings. A blessing's opening formula, written as בא״י אמ״ה in the Hebrew, is written as B.A.A.E.M.H.",
           "type": "string",
           "minLength": 1
         },
