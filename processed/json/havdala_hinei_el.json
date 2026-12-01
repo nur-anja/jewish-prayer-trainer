@@ -126,7 +126,7 @@
                   "parts": [
                     {
                       "hebrew": "כִּי",
-                      "meaning": "for",
+                      "meaning": "for, that",
                       "pos": "conjunction"
                     }
                   ]
@@ -708,7 +708,7 @@
                   "parts": [
                     {
                       "hebrew": "אָדָם",
-                      "meaning": "person",
+                      "meaning": "person, man",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg"
@@ -959,7 +959,7 @@
                     },
                     {
                       "hebrew": "שִׂמְחָה",
-                      "meaning": "gladness",
+                      "meaning": "joy, gladness",
                       "pos": "noun",
                       "gender": "fem",
                       "number": "sg"

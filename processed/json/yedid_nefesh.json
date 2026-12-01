@@ -104,7 +104,7 @@
                   "parts": [
                     {
                       "hebrew": "עֶבֶד",
-                      "meaning": "servant of, slave of",
+                      "meaning": "slave of, servant of",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
@@ -191,7 +191,7 @@
                   "parts": [
                     {
                       "hebrew": "עֶבֶד",
-                      "meaning": "servant of, slave of",
+                      "meaning": "slave of, servant of",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
@@ -1099,7 +1099,7 @@
                   "parts": [
                     {
                       "hebrew": "כִּי",
-                      "meaning": "for",
+                      "meaning": "for, that",
                       "pos": "conjunction"
                     }
                   ]
@@ -1713,7 +1713,7 @@
                   "parts": [
                     {
                       "hebrew": "כִּי",
-                      "meaning": "for",
+                      "meaning": "for, that",
                       "pos": "conjunction"
                     }
                   ]

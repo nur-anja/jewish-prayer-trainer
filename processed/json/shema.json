@@ -213,7 +213,7 @@
                     },
                     {
                       "hebrew": "עוֹלָם",
-                      "meaning": "eternity",
+                      "meaning": "world, eternity",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg"
@@ -558,7 +558,7 @@
                   "parts": [
                     {
                       "hebrew": "אֲשֶׁר",
-                      "meaning": "that",
+                      "meaning": "who, that",
                       "pos": "particle"
                     }
                   ]
@@ -827,7 +827,7 @@
                     },
                     {
                       "hebrew": "בֵּית",
-                      "meaning": "house of",
+                      "meaning": "house of, household of",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
@@ -1227,7 +1227,7 @@
                   "parts": [
                     {
                       "hebrew": "בֵּית",
-                      "meaning": "house of",
+                      "meaning": "house of, household of",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
