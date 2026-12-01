@@ -12,7 +12,8 @@
 //            one "**part** - meaning *(label)*" per part; the label follows GRAMMAR LABELS in common.mjs;
 //            the parts a part is built from follow it, indented and smaller
 //            Root **ר-ו-ט** - root meaning
-//            one "**word** - meaning" per related word from roots.json, the first 3 that aren't the word itself (relatedFor)
+//            the first 3 related words from roots.json that aren't the word itself (relatedFor), each as
+//            relatedHtml in common.mjs lays it out
 //
 // Not rendered: id, kind.
 //
@@ -20,7 +21,7 @@
 // value with no readable name in common.mjs (e.g. one newly added to the schema).
 
 import { join } from "node:path";
-import { escape, gloss, htmlPage, lineWords, meaningText, partsHtml, relatedFor, ROOT, standardHtml, wordRoot } from "./common.mjs";
+import { escape, htmlPage, lineWords, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
 
 // ---------------------------------------------------------------------------------------------
 // HTML
@@ -67,7 +68,7 @@ h2 + .verse { margin-top: 0; }
 .word-head .meaning { font-weight: bold; }
 .word-head .standard { display: block; font-size: 11pt; font-weight: normal; color: #444; }
 .parts, .root, .related { margin-top: 0.8mm; }
-.parts div, .related div { padding-left: 3mm; text-indent: -3mm; }
+.parts div, .related .example { padding-left: 3mm; text-indent: -3mm; }
 /* Parts a part is built from: indented under it, smaller. */
 .parts .nested { padding-left: 3mm; text-indent: 0; font-size: 85%; }
 .parts .nested strong { font-size: 10pt; }
@@ -75,6 +76,11 @@ h2 + .verse { margin-top: 0; }
 .word-head strong { font-size: inherit; }
 .related { font-size: 9pt; }
 .related strong { font-size: 11pt; }
+.related .example { margin-top: 0.6mm; }
+.related .sub { font-size: 8pt; color: #333; text-indent: 0; }
+.related .sub strong { font-size: 10pt; }
+.related .src, .related .tag { color: #555; font-style: italic; }
+.related .tag { font-size: 8pt; }
 .label { color: #333; }
 `;
 
@@ -88,7 +94,7 @@ function wordCard(word, roots, file) {
     `<div class="parts">${partsHtml(word.parts)}</div>` +
     (root ? `<div class="root">Root <strong>${escape(word.root)}</strong> - ${escape(root.meaning)}</div>` : "") +
     (related.length
-      ? `<div class="related">${related.map((r) => `<div>${gloss(r)}</div>`).join("")}</div>`
+      ? `<div class="related">${related.map(relatedHtml).join("")}</div>`
       : "") +
     `</div>`
   );

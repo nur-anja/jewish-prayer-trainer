@@ -7,8 +7,9 @@
 //   - no object has the same key twice (JSON parsers silently keep only the last one)
 //   - roots.json matches roots.schema.json, every text matches text.schema.json
 //   - every word's root exists in roots.json
-//   - no root lists the same related word twice
-//   - every word with a root has a related word left to show once the word itself is left out (relatedFor)
+//   - no root lists the same related example twice
+//   - a related example with a phrase is one of the phrase's words
+//   - every word with a root has at least 2 related words left to show once the word itself is left out (relatedFor)
 //   - a line's clauses, in order, cover the whole line, with only punctuation, spaces and a blessing's abbreviated opening between them
 //   - a clause's words, in order, make up the whole clause, with only punctuation and spaces between them
 
@@ -95,9 +96,10 @@ const roots = load(ROOTS_FILE) ?? {};
 validate(ROOTS_FILE, "roots.schema.json", roots);
 for (const [root, { related = [] }] of Object.entries(roots)) {
   const seen = new Set();
-  for (const { hebrew } of related) {
-    if (seen.has(hebrew)) report(ROOTS_FILE, `${root} lists related word ${hebrew} twice`);
-    seen.add(hebrew);
+  for (const { example, phrase } of related) {
+    if (seen.has(example)) report(ROOTS_FILE, `${root} lists related example ${example} twice`);
+    seen.add(example);
+    if (phrase && !phrase.hebrew.split(/[\s־]+/u).includes(example)) report(ROOTS_FILE, `${root}: phrase ${phrase.hebrew} doesn't contain example ${example}`);
   }
 }
 
@@ -155,7 +157,7 @@ for (const file of textFiles) {
     for (const line of section.lines ?? []) {
       for (const word of (line.clauses ?? []).flatMap((c) => c.words ?? [])) {
         if (word.root && !(word.root in roots)) report(file, `root ${word.root} of ${word.hebrew} is missing from ${ROOTS_FILE}`);
-        else if (word.root && !relatedFor(word, roots[word.root]).length) report(file, `${word.hebrew} has no related word of ${word.root} to show besides itself`);
+        else if (word.root && relatedFor(word, roots[word.root]).length < 2) report(file, `${word.hebrew} has fewer than 2 related words of ${word.root} to show besides itself`);
         checkStandard(file, word);
       }
       checkClauses(file, line);

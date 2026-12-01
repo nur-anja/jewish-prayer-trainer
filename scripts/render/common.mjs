@@ -153,24 +153,39 @@ export function wordRoot(word, roots, file) {
   return root;
 }
 
-// The related words of a word's root to show with the word: at most the first 3, leaving out any that
-// is, or is a phrase containing, the word itself, its standard spelling or its base word, spelled exactly the
-// same. A phrase is split at spaces and maqafs. The base word is any part, nested parts included, that is
-// neither a prefix (a maqaf at its end, not the last part) nor a suffix (a maqaf at its start, not the first part).
+// The related words of a word's root to show with the word: at most the first 3, leaving out any whose
+// example is spelled the same as the word, its standard spelling or any of its parts, nested parts included
+// (a maqaf at either end is ignored).
 export function relatedFor(word, root) {
   const bare = (s) => s.replace(/^־|־$/g, "");
   const forms = new Set([bare(word.hebrew)]);
   if (word.standard) forms.add(bare(word.standard));
-  const addBase = (parts = []) =>
-    parts.forEach((p, i) => {
-      const prefix = p.hebrew.endsWith("־") && i < parts.length - 1;
-      const suffix = p.hebrew.startsWith("־") && i > 0;
-      if (!prefix && !suffix) forms.add(bare(p.hebrew));
-      addBase(p.parts);
-    });
-  addBase(word.parts);
-  const isWord = (r) => r.hebrew.split(/[\s־]+/u).some((w) => forms.has(w));
-  return (root?.related ?? []).filter((r) => !isWord(r)).slice(0, 3);
+  const addParts = (parts = []) => parts.forEach((p) => { forms.add(bare(p.hebrew)); addParts(p.parts); });
+  addParts(word.parts);
+  return (root?.related ?? []).filter((r) => !forms.has(r.example)).slice(0, 3);
+}
+
+// One related word: "**example** - meaning" on its first line, then by its type:
+//   jewish   its phrase "**phrase** - meaning" when it has one, then "*transliteration*: explanation"
+//   text     its phrase "**phrase** - meaning (source)" when it has one; otherwise "(source)" ends the first line
+//   modern   "(modern)" ends the first line
+// The lines after the first are in <div class="sub">, the source in <span class="src">, "(modern)" in <span class="tag">.
+export function relatedHtml(r) {
+  const he = (s) => `<strong dir="rtl">${escape(s)}</strong>`;
+  const phrase = r.phrase && `${he(r.phrase.hebrew)} - ${escape(r.phrase.meaning)}`;
+  const source = r.source && `<span class="src">(${escape(r.source)})</span>`;
+  let head = `${he(r.example)} - ${escape(r.meaning)}`;
+  const sub = [];
+  if (r.type === "jewish") {
+    if (phrase) sub.push(phrase);
+    sub.push(`<em>${escape(r.transliteration)}</em>: ${escape(r.explanation)}`);
+  } else if (r.type === "text") {
+    if (phrase) sub.push(`${phrase} ${source}`);
+    else head += ` ${source}`;
+  } else {
+    head += ` <span class="tag">(modern)</span>`;
+  }
+  return `<div class="example">${head}${sub.map((l) => `<div class="sub">${l}</div>`).join("")}</div>`;
 }
 
 // A whole HTML document with the Hebrew web font loaded.

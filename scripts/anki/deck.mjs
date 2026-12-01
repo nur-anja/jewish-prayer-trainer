@@ -27,7 +27,7 @@
 // like the PDFs.
 
 import { createHash } from "node:crypto";
-import { escape, gloss, meaningText, partsHtml, relatedFor, wordRoot } from "../render/common.mjs";
+import { escape, meaningText, partsHtml, relatedFor, relatedHtml, wordRoot } from "../render/common.mjs";
 import { grammarNotes, wordGrammarNotes } from "../render/grammar-notes.mjs";
 import { CLAUSE, LINE, WORD } from "./templates.mjs";
 
@@ -37,7 +37,6 @@ const guid = (...identity) => hash(identity.join("\x1f")).slice(0, 20);
 const deckId = (name) => parseInt(hash(name).slice(0, 12), 16);
 
 const tag = (s) => s.replace(/\s+/g, "_");
-const glosses = (items) => items.map((i) => `<div>${gloss(i)}</div>`).join("");
 
 const noteLinks = (notes) => notes.map((n) => ` <a class="grammar" href="${escape(n.url)}">${escape(n.title)}</a>`).join("");
 
@@ -105,7 +104,7 @@ export function buildDeck(text, roots, file) {
               partLines(word.parts),
               root ? escape(word.root) : "",
               root ? escape(root.meaning) : "",
-              root ? glosses(relatedFor(word, root)) : "",
+              root ? relatedFor(word, root).map(relatedHtml).join("") : "",
               context,
               escape(clause.translation),
               escape(text.title),

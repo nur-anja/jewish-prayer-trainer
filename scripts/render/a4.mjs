@@ -15,8 +15,8 @@
 //                     indented and smaller
 //   Root              **ר-ו-ט**, empty for words without a root
 //   Root Meaning      meaning from roots.json
-//   Other Root Words  "**word** - meaning" per related word from roots.json, separated by line breaks:
-//                     the first 3 that aren't the word itself (relatedFor)
+//   Other Root Words  the first 3 related words from roots.json that aren't the word itself (relatedFor),
+//                     each as relatedHtml in common.mjs lays it out
 //
 // Not rendered: id, kind.
 //
@@ -24,7 +24,7 @@
 // value with no readable name in common.mjs (e.g. one newly added to the schema).
 
 import { join } from "node:path";
-import { escape, gloss, htmlPage, lineWords, meaningText, partsHtml, relatedFor, ROOT, standardHtml, wordRoot } from "./common.mjs";
+import { escape, htmlPage, lineWords, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
 
 // ---------------------------------------------------------------------------------------------
 // HTML
@@ -92,6 +92,11 @@ td:nth-child(5) { width: 14%; }
 /* Parts a part is built from: indented under it, smaller. */
 td .nested { padding-left: 4mm; font-size: 85%; }
 td .nested strong { font-size: 11pt; }
+td .example + .example { margin-top: 3px; }
+td .sub { padding-left: 4mm; font-size: 9pt; color: #333; }
+td .sub strong { font-size: 11pt; }
+td .src, td .tag { color: #555; font-style: italic; }
+td .tag { font-size: 9pt; }
 `;
 
 const COLUMNS = ["Hebrew", "Meaning", "Word Breakdown", "Root", "Root Meaning", "Other Root Words"];
@@ -105,7 +110,7 @@ function wordRow(word, roots, file) {
     partsHtml(word.parts),
     root ? `<strong>${escape(word.root)}</strong>` : "",
     root ? escape(root.meaning) : "",
-    relatedFor(word, root).map(gloss).join("<br>"),
+    relatedFor(word, root).map(relatedHtml).join(""),
   ];
   return `<tr>${cells.map((c) => `<td>${c}</td>`).join("")}</tr>`;
 }
