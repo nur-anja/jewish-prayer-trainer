@@ -157,7 +157,7 @@
         },
         {
           "hebrew": "שׁוֹמְרָיו וְזוֹכְרָיו הֵמָּה מְעִידִים,",
-          "translation": "those who keep it and those who remember it, they testify,",
+          "translation": "those who keep it and those who remember it, they testify",
           "clauses": [
             {
               "hebrew": "שׁוֹמְרָיו וְזוֹכְרָיו הֵמָּה מְעִידִים",
@@ -689,7 +689,7 @@
       "lines": [
         {
           "hebrew": "הוּא אֲשֶׁר דִּבֶּר לְעַם סְגֻלָּתוֹ,",
-          "translation": "It is He who spoke to His treasured people,",
+          "translation": "It is He who spoke to His treasured people:",
           "clauses": [
             {
               "hebrew": "הוּא אֲשֶׁר דִּבֶּר לְעַם סְגֻלָּתוֹ",
@@ -1108,7 +1108,7 @@
       "lines": [
         {
           "hebrew": "בְּמִצְוַת שַׁבָּת אֵל יַחֲלִיצָךְ,",
-          "translation": "By the commandment of Shabbat, God will deliver you,",
+          "translation": "By the commandment of Shabbat, God will deliver you.",
           "clauses": [
             {
               "hebrew": "בְּמִצְוַת שַׁבָּת אֵל יַחֲלִיצָךְ",
@@ -1194,11 +1194,11 @@
         },
         {
           "hebrew": "קוּם קְרָא אֵלָיו יָחִישׁ לְאַמְּצָךְ,",
-          "translation": "arise, call out to Him, He will hasten to strengthen you,",
+          "translation": "Arise, call out to Him; He will hasten to strengthen you.",
           "clauses": [
             {
               "hebrew": "קוּם קְרָא אֵלָיו",
-              "translation": "arise, call out to Him",
+              "translation": "Arise, call out to Him",
               "words": [
                 {
                   "hebrew": "קוּם",
@@ -1304,11 +1304,11 @@
         },
         {
           "hebrew": "נִשְׁמַת כָּל חַי וְגַם נַעֲרִיצָךְ,",
-          "translation": "[say] \"the soul of every living thing,\" and also \"we will revere You\",",
+          "translation": "[Say] \"the soul of every living thing,\" and also \"we will revere You.\"",
           "clauses": [
             {
               "hebrew": "נִשְׁמַת כָּל חַי",
-              "translation": "[say] \"the soul of every living thing\"",
+              "translation": "[Say] \"the soul of every living thing\"",
               "words": [
                 {
                   "hebrew": "נִשְׁמַת",
@@ -1406,11 +1406,11 @@
         },
         {
           "hebrew": "אֱכוֹל בְּשִׂמְחָה כִּי כְבָר רָצָךְ.",
-          "translation": "eat with joy, for already He has favored you.",
+          "translation": "Eat with joy, for already He has favored you.",
           "clauses": [
             {
               "hebrew": "אֱכוֹל בְּשִׂמְחָה",
-              "translation": "eat with joy",
+              "translation": "Eat with joy",
               "words": [
                 {
                   "hebrew": "אֱכוֹל",
