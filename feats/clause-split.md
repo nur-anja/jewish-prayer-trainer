@@ -43,6 +43,64 @@ Pesukim that splitting at the main pause would break:
 
 ---
 
+## Idea: a minimum clause length
+
+Status: idea, not started. The schema rules stand as they are.
+
+### Question
+
+Should a clause of fewer than 3 words join a neighboring clause, so that each Anki card shows enough of the line to give context? The clause rules can leave clauses of 2 words, most recently "Hurry, Beloved | for the appointed time has come" in Yedid Nefesh, split because the second verb has a subject of its own.
+
+### Proposed rule
+
+> A clause of fewer than 3 words joins the neighboring clause it depends on, where the result has at most 7 words. This doesn't apply across the break between a verse's two halves, or where the cantillation of a pasuk divides the two.
+
+It would have to say that it takes priority over the rule that verbs with a comma between them are in separate clauses (see row 1 below).
+
+### Effect on the existing texts
+
+Of 17 clauses with fewer than 3 words, 6 would merge and 11 would stay:
+
+| # | Text | Short clause (words) | Neighbor | Result | Why |
+|---|---|---|---|---|---|
+| 1 | Birkot Hashachar, Vihi Ratzon | that You will accustom us to Your Torah (2) | and attach us to Your commandments (2) | Merges (4) | Prose, not a pasuk; overrides the comma rule |
+| 2 | Birkot Hashachar, Vihi Ratzon | and attach us to Your commandments (2) | (row 1) | Merges with row 1 | Same merge |
+| 3 | Menucha V'simcha, stanza 4, line 2 | He will hasten to strengthen you (2) | Arise, call out to Him (3) | Merges (5) | Poem line with no halves |
+| 4 | Menucha V'simcha, stanza 4, line 3 | and also "we will revere You" (2) | [Say] "the soul of every living thing" (3) | Merges (5) | Poem line with no halves |
+| 5 | Menucha V'simcha, stanza 4, line 4 | Eat with joy (2) | for already He has favored you (3) | Merges (5) | Poem line with no halves |
+| 6 | Yedid Nefesh, stanza 4, line 3 | Hurry, Beloved (2) | for the appointed time has come (3) | Merges (5) | Inside the first half of the verse |
+| 7 | Maoz Tsur, line 3 | of the barking foe (2) | When You prepare a slaughter (3) | Stays | Across the break between halves |
+| 8 | Maoz Tsur, line 4 | the dedication of the altar (2) | then I will complete with a song of psalm (4) | Stays | Across the break between halves |
+| 9 | Eshet Chayil, verse 8 | and strengthens her arms (2) | She girds with strength her loins (3) | Stays | Cantillation |
+| 10 | Havdala | To the LORD belongs salvation (2) | upon Your people be Your blessing, Selah (4) | Stays | Cantillation |
+| 11 | Havdala | LORD of Hosts (2) | happy is the person who trusts in You (4) | Stays | Cantillation |
+| 12 | Havdala | LORD, save! (2) | May the King answer us on the day we call (4) | Stays | Cantillation |
+| 13 | Shema | Hear, Israel (2) | the LORD is our God, the LORD is one (4) | Stays | Cantillation |
+| 14 | Shema, V'ahavta | upon your heart (2) | that I command you today (4) | Stays | Cantillation (the schema's own example) |
+| 15 | Shema, V'ahavta | And you shall teach them to your children (2) | and speak of them (2) | Stays | Cantillation |
+| 16 | Shema, V'ahavta | and speak of them (2) | (row 15) | Stays | Cantillation |
+| 17 | Shema, V'ahavta | when you lie down and when you rise up (2) | when you sit in your house and when you walk on the way (4) | Stays | Cantillation |
+
+### Other options
+
+| Option | For | Against |
+|---|---|---|
+| A minimum only for the split at a verb with its own subject: it splits only where both clauses would have at least 3 words | Changes only the Yedid Nefesh clause | Leaves the other short clauses; other rules can still make new ones |
+| The proposed rule without the cantillation exception | Clauses of 3+ words in pesukim too | Joins what the cantillation divides, such as "LORD, save! May the King answer us…" |
+| Keep a dependent clause (starting with for, that, when, who) with the clause before, where together they have at most 7 words | Goes by grammar, not length | Leaves short clauses that aren't dependent, such as "LORD of Hosts"; contradicts the schema's relative-clause example |
+
+### Open question
+
+The rule that verbs sharing a subject stay in one clause names only verbs joined by ו. Two verbs with the same subject and no ו between them, such as Menucha V'simcha's "Arise, call out to Him", aren't covered. Dropping "joined by ו" would cover them, and no existing text would change.
+
+### If the idea is taken up
+
+1. Word the rule in the clause description of data/schema/text.schema.json.
+2. Check every text against it and re-split the clauses that change.
+3. Rebuild the PDFs and Anki decks; clause notes behave as described above under "If an option is chosen".
+
+---
+
 ## Decided: when a clause is long
 
 Status: decided. The rule is in the clause description of data/schema/text.schema.json.

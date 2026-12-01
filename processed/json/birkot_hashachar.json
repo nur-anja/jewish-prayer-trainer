@@ -177,7 +177,7 @@
                   "parts": [
                     {
                       "hebrew": "עָשָׂה",
-                      "meaning": "He made",
+                      "meaning": "He did, He made",
                       "pos": "verb",
                       "binyan": "paal",
                       "form": "past",
@@ -248,7 +248,7 @@
                   "parts": [
                     {
                       "hebrew": "עָשָׂה",
-                      "meaning": "He made",
+                      "meaning": "He did, He made",
                       "pos": "verb",
                       "binyan": "paal",
                       "form": "past",
@@ -319,7 +319,7 @@
                   "parts": [
                     {
                       "hebrew": "עָשָׂה",
-                      "meaning": "He made",
+                      "meaning": "He did, He made",
                       "pos": "verb",
                       "binyan": "paal",
                       "form": "past",
@@ -381,7 +381,7 @@
                     },
                     {
                       "hebrew": "עָשָׂה",
-                      "meaning": "He made",
+                      "meaning": "He did, He made",
                       "pos": "verb",
                       "binyan": "paal",
                       "form": "past",
@@ -732,7 +732,7 @@
                     },
                     {
                       "hebrew": "עָשָׂה",
-                      "meaning": "He did",
+                      "meaning": "He did, He made",
                       "pos": "verb",
                       "binyan": "paal",
                       "form": "past",
@@ -1913,7 +1913,7 @@
                     },
                     {
                       "hebrew": "אָדָם",
-                      "meaning": "person",
+                      "meaning": "person, man",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg"

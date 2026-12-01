@@ -7,7 +7,7 @@
       "lines": [
         {
           "hebrew": "מָעוֹז צוּר יְשׁוּעָתִי, לְךָ נָאֶה לְשַׁבֵּחַ,",
-          "translation": "Stronghold, Rock of my salvation, to You it is fitting to praise,",
+          "translation": "Stronghold, Rock of my salvation, to You it is fitting to praise.",
           "clauses": [
             {
               "hebrew": "מָעוֹז צוּר יְשׁוּעָתִי",
@@ -96,7 +96,7 @@
                   "parts": [
                     {
                       "hebrew": "נָאֶה",
-                      "meaning": "fitting, becoming",
+                      "meaning": "fitting, beautiful",
                       "pos": "adjective",
                       "gender": "masc",
                       "number": "sg"
@@ -124,11 +124,11 @@
         },
         {
           "hebrew": "תִּכּוֹן בֵּית תְּפִלָּתִי, וְשָׁם תּוֹדָה נְזַבֵּחַ,",
-          "translation": "may there be established the house of my prayer, and there a thanksgiving offering we will sacrifice,",
+          "translation": "May there be established the house of my prayer, and there a thanksgiving offering we will sacrifice.",
           "clauses": [
             {
               "hebrew": "תִּכּוֹן בֵּית תְּפִלָּתִי",
-              "translation": "may there be established the house of my prayer",
+              "translation": "May there be established the house of my prayer",
               "words": [
                 {
                   "hebrew": "תִּכּוֹן",
@@ -154,7 +154,7 @@
                   "parts": [
                     {
                       "hebrew": "בֵּית",
-                      "meaning": "house of",
+                      "meaning": "house of, household of",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
@@ -245,11 +245,11 @@
         },
         {
           "hebrew": "לְעֵת תָּכִין מַטְבֵּחַ, מִצָּר הַמְנַבֵּחַ,",
-          "translation": "when You prepare a slaughter of the barking foe,",
+          "translation": "When You prepare a slaughter of the barking foe,",
           "clauses": [
             {
               "hebrew": "לְעֵת תָּכִין מַטְבֵּחַ",
-              "translation": "when You prepare a slaughter",
+              "translation": "When You prepare a slaughter",
               "words": [
                 {
                   "hebrew": "לְעֵת",

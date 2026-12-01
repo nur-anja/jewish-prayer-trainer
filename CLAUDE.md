@@ -28,3 +28,4 @@
 ## Writing rules
 
 - Write rules (in the schemas, skills and conventions) in clear, generic terms that can't be misread. Try to avoid examples. Add an example only when ambiguity is unavoidable.
+- Before proposing a rule, check that it covers every case of its kind, not only the cases in the texts processed so far. State it by the property that decides the case, not by a list of the cases found so far.

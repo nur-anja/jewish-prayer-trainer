@@ -129,7 +129,7 @@
           "clauses": [
             {
               "hebrew": "בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד",
-              "translation": "Blessed is the name of His glorious kingdom forever and ever.",
+              "translation": "Blessed is the name of His glorious kingdom forever and ever",
               "words": [
                 {
                   "hebrew": "בָּרוּךְ",
@@ -213,7 +213,7 @@
                     },
                     {
                       "hebrew": "עוֹלָם",
-                      "meaning": "eternity",
+                      "meaning": "world, eternity",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg"
@@ -558,7 +558,7 @@
                   "parts": [
                     {
                       "hebrew": "אֲשֶׁר",
-                      "meaning": "that",
+                      "meaning": "who, that",
                       "pos": "particle"
                     }
                   ]
@@ -827,7 +827,7 @@
                     },
                     {
                       "hebrew": "בֵּית",
-                      "meaning": "house of",
+                      "meaning": "house of, household of",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",
@@ -1160,7 +1160,7 @@
           "clauses": [
             {
               "hebrew": "וּכְתַבְתָּם עַל־מְזוּזֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ",
-              "translation": "And you shall write them upon the doorposts of your house and on your gates.",
+              "translation": "And you shall write them upon the doorposts of your house and on your gates",
               "words": [
                 {
                   "hebrew": "וּכְתַבְתָּם",
@@ -1227,7 +1227,7 @@
                   "parts": [
                     {
                       "hebrew": "בֵּית",
-                      "meaning": "house of",
+                      "meaning": "house of, household of",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg",

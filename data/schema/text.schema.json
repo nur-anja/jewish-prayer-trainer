@@ -59,7 +59,7 @@
           "minLength": 1
         },
         "translation": {
-          "description": "Uses the meanings of the line's words, in the line's order. The order changes only where English grammar doesn't allow it, or where keeping it would change the meaning; a shift in emphasis alone doesn't count. A word is added or dropped only where English needs it. A synonym never replaces a word's meaning. Words that add meaning the Hebrew doesn't express, in its words or its grammar, are in [square brackets]. Words English needs to say what the Hebrew already expresses through its grammar have no brackets. Where two or more words together form an idiom, the translation may give the idiom's meaning instead of the words' meanings. A blessing's opening formula, written as בא״י אמ״ה in the Hebrew, is written as B.A.A.E.M.H.",
+          "description": "Uses the meanings of the line's words, in the line's order. The order changes only where English grammar doesn't allow it, or where keeping it would change the meaning; a shift in emphasis alone doesn't count. A word is added or dropped only where English needs it. A synonym never replaces a word's meaning. Words that add meaning the Hebrew doesn't express, in its words or its grammar, are in [square brackets]. Words English needs to say what the Hebrew already expresses through its grammar have no brackets. Where two or more words together form an idiom, the translation may give the idiom's meaning instead of the words' meanings. A blessing's opening formula, written as בא״י אמ״ה in the Hebrew, is written as B.A.A.E.M.H. Punctuated and capitalized by English prose rules, as part of the running translation of the whole text. A question ends with a question mark and an exclamation with an exclamation mark. Any other sentence ends with a semicolon inside a line and with a period at the end of a line.",
           "type": "string",
           "minLength": 1
         },
@@ -76,7 +76,7 @@
       }
     },
     "clause": {
-      "description": "A subsentence of the line, shown on the Anki cards of its words instead of the whole line: a clause with its verb (or, without a verb, what it says about its subject) and everything attached to it, usually ending at a comma. A clause of more than 7 words is cut into clauses of at most 7 words, biggest cut first. In a pasuk, the cuts and their order are the cantillation's. Elsewhere, a clause is cut only between its sentence parts: its subject; its verb or, without a verb, what it says about its subject; the verb's object, including a phrase the verb needs; each phrase the sentence reads whole without; and each item of a list joined by ו. Cuts are ranked by these tests, each deciding only where the earlier ones tie: first, a cut that leaves no one-word part; then, a cut that sets off a phrase the sentence reads whole without; then, the cut that leaves the two parts' word counts closest, the first part being the longer one on a tie. A line that is one clause has a single clause. In a verse of a poem made of two halves, no clause crosses the break between the halves, even where both halves form one sentence. Clauses don't overlap: a relative clause inside another clause splits it into three, וְהָיוּ הַדְּבָרִים הָאֵלֶּה, אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם, עַל־לְבָבֶךָ.",
+      "description": "A subsentence of the line, shown on the Anki cards of its words instead of the whole line: a clause with its verb (or, without a verb, what it says about its subject) and everything attached to it, usually ending at a comma. Verbs joined by ו that share their subject, with no comma between them, are in one clause; a verb with a subject of its own starts a new clause. A clause of more than 7 words is cut into clauses of at most 7 words, biggest cut first. In a pasuk, the cuts and their order are the cantillation's. Elsewhere, a clause is cut only between its sentence parts: its subject; its verb or, without a verb, what it says about its subject; the verb's object, including a phrase the verb needs; each phrase the sentence reads whole without; and each item of a list joined by ו. Cuts are ranked by these tests, each deciding only where the earlier ones tie: first, a cut that leaves no one-word part; then, a cut that sets off a phrase the sentence reads whole without; then, the cut that leaves the two parts' word counts closest, the first part being the longer one on a tie. A line that is one clause has a single clause. In a verse of a poem made of two halves, no clause crosses the break between the halves, even where both halves form one sentence. Clauses don't overlap: a relative clause inside another clause splits it into three, וְהָיוּ הַדְּבָרִים הָאֵלֶּה, אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם, עַל־לְבָבֶךָ.",
       "type": "object",
       "additionalProperties": false,
       "required": ["hebrew", "translation", "words"],
@@ -87,7 +87,7 @@
           "minLength": 1
         },
         "translation": {
-          "description": "The part of the line's translation that translates this clause, following the same rules; a clause that is the whole line has the line's translation.",
+          "description": "The part of the line's translation that translates this clause, following the same rules, but ending without a comma or period; a clause that is the whole line has the line's translation without its final comma or period.",
           "type": "string",
           "minLength": 1
         },
@@ -115,7 +115,7 @@
           "minLength": 1
         },
         "meaning": {
-          "description": "Meaning of the word in this context, translated word for word: the context picks the sense, but no English word is added or dropped to fit the sentence. Where a sense its parts give fits the context, with the same strength and connotation, that sense is the meaning: no synonym replaces it. A pronoun with the article, meaning this, that, these or those, is translated without \"the\". The divine name is translated \"the LORD\". A masculine or feminine pronoun or verb subject that refers to a thing is translated \"it\" (its).",
+          "description": "Meaning of the word in this context, translated word for word: the context picks the sense, but no English word is added or dropped to fit the sentence. Where a sense its parts give fits the context, with the same strength and connotation, that sense is the meaning: no synonym replaces it. A pronoun with the article, meaning this, that, these or those, is translated without \"the\". The divine name is translated \"the LORD\". A masculine or feminine pronoun or verb subject that refers to a thing is translated \"it\" (its). Anything other than a person, God or an angel counts as a thing, even where the text treats it as a person.",
           "type": "string",
           "minLength": 1
         },
@@ -148,7 +148,7 @@
           "minLength": 1
         },
         "meaning": {
-          "description": "The literal meaning, following the part's grammatical form, even where the word's meaning diverges from it. A base word other than a preposition may give two senses, separated by a comma, where one English word doesn't cover the Hebrew word's meaning, its basic sense first; prefixes and suffixes give one. Each sense follows the part's grammatical form. The article is always \"the\". A masculine or feminine pronoun or verb subject is \"he\" or \"she\" (him, his, her) by its Hebrew gender, even where it refers to a thing. A part in construct ends in \"of\": יוֹם (day of), מַלְכוּת (kingdom of) in מַלְכוּתוֹ. A preposition has one of its dictionary senses; where the context gives it a sense outside them, the part has its basic sense and the word has a literal. Each sense matches the Hebrew word's strength and connotation, neither stronger nor weaker.",
+          "description": "The literal meaning, following the part's grammatical form, even where the word's meaning diverges from it. A base word other than a preposition has the same senses in every text, apart from the \"of\" of a construct form. Where a text needs a sense the existing ones lack, the senses change in every text that has the word. A base word other than a preposition may give two senses, separated by a comma, where one English word doesn't cover the Hebrew word's meaning, its basic sense first; prefixes and suffixes give one. Each sense follows the part's grammatical form. The article is always \"the\". A masculine or feminine pronoun or verb subject is \"he\" or \"she\" (him, his, her) by its Hebrew gender, even where it refers to a thing. A part in construct ends in \"of\": יוֹם (day of), מַלְכוּת (kingdom of) in מַלְכוּתוֹ. A preposition has one of its dictionary senses; where the context gives it a sense outside them, the part has its basic sense and the word has a literal. Each sense matches the Hebrew word's strength and connotation, neither stronger nor weaker.",
           "type": "string",
           "minLength": 1
         },

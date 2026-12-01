@@ -7,7 +7,7 @@
       "lines": [
         {
           "hebrew": "הַנֵּרוֹת הַלָּלוּ אָנוּ מַדְלִיקִין, עַל הַנִּסִּים וְעַל הַנִּפְלָאוֹת וְעַל הַתְּשׁוּעוֹת וְעַל הַמִּלְחָמוֹת, שֶׁעָשִׂיתָ לַאֲבוֹתֵינוּ בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה, עַל יְדֵי כֹּהֲנֶיךָ הַקְּדוֹשִׁים.",
-          "translation": "These candles we light for the miracles and for the wonders and for the salvations and for the wars that You performed for our fathers in those days at this time, through Your holy priests.",
+          "translation": "These candles we light for the miracles and for the wonders and for the salvations and for the wars that You did for our fathers in those days at this time, through Your holy priests.",
           "clauses": [
             {
               "hebrew": "הַנֵּרוֹת הַלָּלוּ אָנוּ מַדְלִיקִין",
@@ -241,11 +241,11 @@
             },
             {
               "hebrew": "שֶׁעָשִׂיתָ לַאֲבוֹתֵינוּ בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה",
-              "translation": "that You performed for our fathers in those days at this time",
+              "translation": "that You did for our fathers in those days at this time",
               "words": [
                 {
                   "hebrew": "שֶׁעָשִׂיתָ",
-                  "meaning": "that You performed",
+                  "meaning": "that You did",
                   "parts": [
                     {
                       "hebrew": "שֶׁ־",

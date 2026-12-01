@@ -126,7 +126,7 @@
                   "parts": [
                     {
                       "hebrew": "כִּי",
-                      "meaning": "for",
+                      "meaning": "for, that",
                       "pos": "conjunction"
                     }
                   ]
@@ -278,7 +278,7 @@
           "clauses": [
             {
               "hebrew": "וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָה",
-              "translation": "And you shall draw water with joy from the springs of salvation.",
+              "translation": "And you shall draw water with joy from the springs of salvation",
               "words": [
                 {
                   "hebrew": "וּשְׁאַבְתֶּם",
@@ -708,7 +708,7 @@
                   "parts": [
                     {
                       "hebrew": "אָדָם",
-                      "meaning": "person",
+                      "meaning": "person, man",
                       "pos": "noun",
                       "gender": "masc",
                       "number": "sg"
@@ -895,7 +895,7 @@
           "clauses": [
             {
               "hebrew": "לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה וְשָׂשֹׂן וִיקָר",
-              "translation": "For the Jews there was light and gladness, joy and honor.",
+              "translation": "For the Jews there was light and gladness, joy and honor",
               "words": [
                 {
                   "hebrew": "לַיְּהוּדִים",
@@ -959,7 +959,7 @@
                     },
                     {
                       "hebrew": "שִׂמְחָה",
-                      "meaning": "gladness",
+                      "meaning": "joy, gladness",
                       "pos": "noun",
                       "gender": "fem",
                       "number": "sg"
@@ -1016,7 +1016,7 @@
           "clauses": [
             {
               "hebrew": "כֵּן תִּהְיֶה לָּנוּ",
-              "translation": "So may it be for us.",
+              "translation": "So may it be for us",
               "words": [
                 {
                   "hebrew": "כֵּן",
