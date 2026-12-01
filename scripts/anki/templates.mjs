@@ -59,11 +59,16 @@ const CSS = `
 .standard { font-size: 22px; color: var(--dim); }
 .details { text-align: left; display: inline-block; max-width: 34em; margin-top: 10px; }
 .details strong { font-size: 24px; }
-.parts div, .related div { padding-left: 1em; text-indent: -1em; }
+.parts div, .related .example { padding-left: 1em; text-indent: -1em; }
 .parts .nested { padding-left: 1em; text-indent: 0; font-size: 85%; }
 .parts .nested strong { font-size: 20px; }
 .root, .related { margin-top: 6px; }
 .related { font-size: 18px; }
+.related .example { margin-top: 3px; }
+.related .sub { font-size: 15px; text-indent: 0; }
+.related .sub strong { font-size: 18px; }
+.related .src, .related .tag { color: var(--dim); font-style: italic; }
+.related .tag { font-size: 15px; }
 .heading { font-size: 14px; color: var(--dim); }
 .details .heading { margin-top: 10px; }
 em { color: var(--dim); }

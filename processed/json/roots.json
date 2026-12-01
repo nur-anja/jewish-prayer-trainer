@@ -3,16 +3,32 @@
     "meaning": "father; to be willing",
     "related": [
       {
-        "hebrew": "אָבִינוּ מַלְכֵּנוּ",
-        "meaning": "our Father, our King"
+        "example": "אַבָּא",
+        "meaning": "dad",
+        "type": "jewish",
+        "transliteration": "Abba",
+        "explanation": "what many Jewish families call their father"
       },
       {
-        "hebrew": "אֱלֹהֵי אֲבוֹתֵינוּ",
-        "meaning": "God of our fathers"
+        "example": "אָבִינוּ",
+        "meaning": "our father",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אָבִינוּ מַלְכֵּנוּ",
+          "meaning": "our Father, our King"
+        },
+        "source": "Avinu Malkeinu"
       },
       {
-        "hebrew": "אַבָּא",
-        "meaning": "dad"
+        "example": "אָבוֹת",
+        "meaning": "fathers",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "פִּרְקֵי אָבוֹת",
+          "meaning": "chapters of the fathers"
+        },
+        "transliteration": "Pirkei Avot",
+        "explanation": "the Mishnah's ethical teachings, studied on summer Shabbat afternoons"
       }
     ]
   },
@@ -20,12 +36,26 @@
     "meaning": "red, earth",
     "related": [
       {
-        "hebrew": "אֲדָמָה",
-        "meaning": "ground"
+        "example": "הָאֲדָמָה",
+        "meaning": "the ground",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "פְּרִי הָאֲדָמָה",
+          "meaning": "fruit of the ground"
+        },
+        "transliteration": "pri ha'adamah",
+        "explanation": "the blessing over vegetables and other produce of the ground"
       },
       {
-        "hebrew": "אָדֹם",
-        "meaning": "red"
+        "example": "אָדָם",
+        "meaning": "human being",
+        "type": "text",
+        "source": "Genesis 1:26"
+      },
+      {
+        "example": "אָדֹם",
+        "meaning": "red",
+        "type": "modern"
       }
     ]
   },
@@ -33,12 +63,30 @@
     "meaning": "to love",
     "related": [
       {
-        "hebrew": "אַהֲבָה",
-        "meaning": "love"
+        "example": "אַהֲבָה",
+        "meaning": "love",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אַהֲבָה רַבָּה",
+          "meaning": "great love"
+        },
+        "source": "Ahavah Rabbah"
       },
       {
-        "hebrew": "אוֹהֵב עַמּוֹ יִשְׂרָאֵל",
-        "meaning": "who loves His people Israel"
+        "example": "אַהֲבַת",
+        "meaning": "love of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "אַהֲבַת יִשְׂרָאֵל",
+          "meaning": "love of Israel"
+        },
+        "transliteration": "ahavat Yisrael",
+        "explanation": "love for one's fellow Jews"
+      },
+      {
+        "example": "אָהוּב",
+        "meaning": "beloved",
+        "type": "modern"
       }
     ]
   },
@@ -46,12 +94,30 @@
     "meaning": "to shine, light",
     "related": [
       {
-        "hebrew": "מְאוֹרוֹת",
-        "meaning": "luminaries"
+        "example": "אוֹר",
+        "meaning": "light",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יוֹצֵר אוֹר",
+          "meaning": "who forms light"
+        },
+        "source": "Yotzer Or"
       },
       {
-        "hebrew": "וְהָאֵר",
-        "meaning": "and enlighten"
+        "example": "מְאוֹרֵי",
+        "meaning": "lights of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "מְאוֹרֵי הָאֵשׁ",
+          "meaning": "lights of the fire"
+        },
+        "transliteration": "borei me'orei ha'esh",
+        "explanation": "the Havdalah blessing over the candle"
+      },
+      {
+        "example": "תְּאוּרָה",
+        "meaning": "lighting",
+        "type": "modern"
       }
     ]
   },
@@ -59,12 +125,21 @@
     "meaning": "sign; letter",
     "related": [
       {
-        "hebrew": "אוֹת הִיא לְעוֹלָם",
-        "meaning": "it is a sign forever"
+        "example": "אוֹת",
+        "meaning": "sign",
+        "type": "text",
+        "source": "Exodus 31:17"
       },
       {
-        "hebrew": "אוֹתִיּוֹת",
-        "meaning": "letters"
+        "example": "אוֹתִיּוֹת",
+        "meaning": "letters",
+        "type": "modern"
+      },
+      {
+        "example": "אֹתֹתַי",
+        "meaning": "my signs",
+        "type": "text",
+        "source": "Exodus 10:1"
       }
     ]
   },
@@ -72,12 +147,20 @@
     "meaning": "to gird",
     "related": [
       {
-        "hebrew": "אֵזוֹר",
-        "meaning": "belt"
+        "example": "אֵזוֹר",
+        "meaning": "belt; region",
+        "type": "modern"
       },
       {
-        "hebrew": "עֹז הִתְאַזָּר",
-        "meaning": "He has girded Himself with strength"
+        "example": "הִתְאַזָּר",
+        "meaning": "girded himself",
+        "type": "text",
+        "source": "Psalms 93:1"
+      },
+      {
+        "example": "אֲזוֹרִי",
+        "meaning": "regional",
+        "type": "modern"
       }
     ]
   },
@@ -85,12 +168,31 @@
     "meaning": "one, to unite",
     "related": [
       {
-        "hebrew": "אַחַת",
-        "meaning": "one (fem.)"
+        "example": "אֶחָד",
+        "meaning": "one",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יְיָ אֶחָד",
+          "meaning": "the Lord is one"
+        },
+        "source": "Deuteronomy 6:4"
       },
       {
-        "hebrew": "אַחְדוּת",
-        "meaning": "unity"
+        "example": "אַחְדוּת",
+        "meaning": "unity",
+        "type": "jewish",
+        "transliteration": "achdut",
+        "explanation": "unity among Jews"
+      },
+      {
+        "example": "אַחַת",
+        "meaning": "one (fem.)",
+        "type": "modern"
+      },
+      {
+        "example": "מְאֻחָד",
+        "meaning": "united",
+        "type": "modern"
       }
     ]
   },
@@ -98,12 +200,24 @@
     "meaning": "to eat",
     "related": [
       {
-        "hebrew": "וְאָכַלְתָּ",
-        "meaning": "and you shall eat"
+        "example": "וְאָכַלְתָּ",
+        "meaning": "and you will eat",
+        "type": "text",
+        "phrase": {
+          "hebrew": "וְאָכַלְתָּ וְשָׂבָעְתָּ",
+          "meaning": "you will eat and be satisfied"
+        },
+        "source": "Deuteronomy 8:10"
       },
       {
-        "hebrew": "אֹכֶל",
-        "meaning": "food"
+        "example": "אֹכֶל",
+        "meaning": "food",
+        "type": "modern"
+      },
+      {
+        "example": "מַאֲכָל",
+        "meaning": "dish, food",
+        "type": "modern"
       }
     ]
   },
@@ -111,12 +225,26 @@
     "meaning": "God",
     "related": [
       {
-        "hebrew": "אֱלֹהִים",
-        "meaning": "God"
+        "example": "אֱלֹהִים",
+        "meaning": "God",
+        "type": "text",
+        "phrase": {
+          "hebrew": "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+          "meaning": "in the beginning God created"
+        },
+        "source": "Genesis 1:1"
       },
       {
-        "hebrew": "אֱלֹהֵי אֲבוֹתֵינוּ",
-        "meaning": "God of our fathers"
+        "example": "אֱלוֹקִים",
+        "meaning": "God",
+        "type": "jewish",
+        "transliteration": "Elokim",
+        "explanation": "how the name is said outside prayer and Torah reading"
+      },
+      {
+        "example": "אֱלֹהִי",
+        "meaning": "divine",
+        "type": "modern"
       }
     ]
   },
@@ -124,12 +252,24 @@
     "meaning": "to be strong, brave",
     "related": [
       {
-        "hebrew": "חֲזַק וֶאֱמָץ",
-        "meaning": "be strong and courageous"
+        "example": "וֶאֱמָץ",
+        "meaning": "and be brave",
+        "type": "text",
+        "phrase": {
+          "hebrew": "חֲזַק וֶאֱמָץ",
+          "meaning": "be strong and brave"
+        },
+        "source": "Joshua 1:6"
       },
       {
-        "hebrew": "אֹמֶץ",
-        "meaning": "courage"
+        "example": "אֹמֶץ",
+        "meaning": "courage",
+        "type": "modern"
+      },
+      {
+        "example": "אַמִּיץ",
+        "meaning": "brave",
+        "type": "modern"
       }
     ]
   },
@@ -137,12 +277,21 @@
     "meaning": "ship",
     "related": [
       {
-        "hebrew": "אֳנִיָּה",
-        "meaning": "ship"
+        "example": "אֳנִיָּה",
+        "meaning": "ship",
+        "type": "modern"
       },
       {
-        "hebrew": "אֳנִי",
-        "meaning": "fleet"
+        "example": "אֳנִי",
+        "meaning": "fleet",
+        "type": "text",
+        "source": "1 Kings 9:26"
+      },
+      {
+        "example": "בָּאֳנִיּוֹת",
+        "meaning": "in ships",
+        "type": "text",
+        "source": "Psalms 107:23"
       }
     ]
   },
@@ -150,16 +299,31 @@
     "meaning": "person, mankind",
     "related": [
       {
-        "hebrew": "אִשָּׁה",
-        "meaning": "woman"
+        "example": "אֵשֶׁת",
+        "meaning": "woman of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "אֵשֶׁת חַיִל",
+          "meaning": "woman of valor"
+        },
+        "transliteration": "eshet chayil",
+        "explanation": "a woman of valor; the poem sung to the wife on Friday night"
       },
       {
-        "hebrew": "וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה",
-        "meaning": "and teaches understanding to mankind"
+        "example": "אֲנָשִׁים",
+        "meaning": "people",
+        "type": "modern"
       },
       {
-        "hebrew": "אֲנָשִׁים",
-        "meaning": "men"
+        "example": "לֶאֱנוֹשׁ",
+        "meaning": "to mankind",
+        "type": "text",
+        "source": "Amidah, Da'at"
+      },
+      {
+        "example": "אֱנוֹשִׁי",
+        "meaning": "human",
+        "type": "modern"
       }
     ]
   },
@@ -167,12 +331,34 @@
     "meaning": "to bind, imprison; to forbid",
     "related": [
       {
-        "hebrew": "אָסוּר",
-        "meaning": "forbidden"
+        "example": "אָסוּר",
+        "meaning": "forbidden",
+        "type": "jewish",
+        "transliteration": "assur",
+        "explanation": "forbidden by Jewish law"
       },
       {
-        "hebrew": "אִסּוּר",
-        "meaning": "prohibition"
+        "example": "אִסּוּר",
+        "meaning": "prohibition",
+        "type": "jewish",
+        "transliteration": "issur",
+        "explanation": "a prohibition of Jewish law"
+      },
+      {
+        "example": "אִסְרוּ",
+        "meaning": "bind",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "אִסְרוּ חַג",
+          "meaning": "bind the festival"
+        },
+        "transliteration": "isru chag",
+        "explanation": "the day after a festival"
+      },
+      {
+        "example": "אָסִיר",
+        "meaning": "prisoner",
+        "type": "modern"
       }
     ]
   },
@@ -180,12 +366,31 @@
     "meaning": "land, earth",
     "related": [
       {
-        "hebrew": "הָאָרֶץ",
-        "meaning": "the earth"
+        "example": "אֶרֶץ",
+        "meaning": "land",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "אֶרֶץ יִשְׂרָאֵל",
+          "meaning": "the Land of Israel"
+        },
+        "transliteration": "Eretz Yisrael",
+        "explanation": "the Land of Israel"
       },
       {
-        "hebrew": "אַרְצֵנוּ",
-        "meaning": "our land"
+        "example": "לְאַרְצֵנוּ",
+        "meaning": "to our land",
+        "type": "text",
+        "source": "Ahavah Rabbah"
+      },
+      {
+        "example": "אֲרָצוֹת",
+        "meaning": "countries",
+        "type": "modern"
+      },
+      {
+        "example": "אַרְצִי",
+        "meaning": "national",
+        "type": "modern"
       }
     ]
   },
@@ -193,12 +398,26 @@
     "meaning": "happiness, fortune",
     "related": [
       {
-        "hebrew": "אַשְׁרֵי",
-        "meaning": "happy is (the Ashrei prayer)"
+        "example": "אַשְׁרֵי",
+        "meaning": "happy are",
+        "type": "jewish",
+        "transliteration": "Ashrei",
+        "explanation": "Psalm 145 with the verses before it, said three times a day"
       },
       {
-        "hebrew": "אֹשֶׁר",
-        "meaning": "happiness"
+        "example": "אֹשֶׁר",
+        "meaning": "happiness",
+        "type": "modern"
+      },
+      {
+        "example": "מְאֻשָּׁר",
+        "meaning": "happy",
+        "type": "modern"
+      },
+      {
+        "example": "אִשּׁוּר",
+        "meaning": "approval",
+        "type": "modern"
       }
     ]
   },
@@ -206,12 +425,30 @@
     "meaning": "alone, separate",
     "related": [
       {
-        "hebrew": "לְבַדּוֹ",
-        "meaning": "He alone"
+        "example": "לְבַדּוֹ",
+        "meaning": "alone (he)",
+        "type": "text",
+        "source": "Adon Olam"
       },
       {
-        "hebrew": "בָּדָד",
-        "meaning": "in solitude"
+        "example": "בּוֹדֵד",
+        "meaning": "lonely, single",
+        "type": "modern"
+      },
+      {
+        "example": "בָדָד",
+        "meaning": "alone",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אֵיכָה יָשְׁבָה בָדָד",
+          "meaning": "how she sits alone"
+        },
+        "source": "Lamentations 1:1"
+      },
+      {
+        "example": "בְּדִידוּת",
+        "meaning": "loneliness",
+        "type": "modern"
       }
     ]
   },
@@ -219,12 +456,35 @@
     "meaning": "to come",
     "related": [
       {
-        "hebrew": "בּוֹאִי",
-        "meaning": "come"
+        "example": "הַבָּא",
+        "meaning": "the coming",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "עוֹלָם הַבָּא",
+          "meaning": "the world to come"
+        },
+        "transliteration": "olam haba",
+        "explanation": "the world to come"
       },
       {
-        "hebrew": "וּבָא",
-        "meaning": "and will come"
+        "example": "בּוֹאִי",
+        "meaning": "come (fem.)",
+        "type": "text",
+        "phrase": {
+          "hebrew": "בּוֹאִי כַלָּה",
+          "meaning": "come, bride"
+        },
+        "source": "Lecha Dodi"
+      },
+      {
+        "example": "מָבוֹא",
+        "meaning": "entrance; introduction",
+        "type": "modern"
+      },
+      {
+        "example": "תְּבוּאָה",
+        "meaning": "crop",
+        "type": "modern"
       }
     ]
   },
@@ -232,12 +492,21 @@
     "meaning": "to despise, scorn",
     "related": [
       {
-        "hebrew": "וַיִּבֶז עֵשָׂו אֶת הַבְּכֹרָה",
-        "meaning": "and Esau despised the birthright"
+        "example": "וַיִּבֶז",
+        "meaning": "and he despised",
+        "type": "text",
+        "source": "Genesis 25:34"
       },
       {
-        "hebrew": "נִבְזֶה",
-        "meaning": "despicable"
+        "example": "נִבְזֶה",
+        "meaning": "despised",
+        "type": "text",
+        "source": "Isaiah 53:3"
+      },
+      {
+        "example": "בָּזוּי",
+        "meaning": "despicable",
+        "type": "modern"
       }
     ]
   },
@@ -245,12 +514,19 @@
     "meaning": "to test, examine; to distinguish",
     "related": [
       {
-        "hebrew": "מִבְחָן",
-        "meaning": "test"
+        "example": "מִבְחָן",
+        "meaning": "test, exam",
+        "type": "modern"
       },
       {
-        "hebrew": "בְּחִינָה",
-        "meaning": "exam; aspect"
+        "example": "בְּחִינָה",
+        "meaning": "examination; aspect",
+        "type": "modern"
+      },
+      {
+        "example": "הַבְחָנָה",
+        "meaning": "distinction",
+        "type": "modern"
       }
     ]
   },
@@ -258,12 +534,27 @@
     "meaning": "to trust",
     "related": [
       {
-        "hebrew": "בִּטָּחוֹן",
-        "meaning": "trust, security"
+        "example": "בִּטָּחוֹן",
+        "meaning": "trust",
+        "type": "jewish",
+        "transliteration": "bitachon",
+        "explanation": "trust in God"
       },
       {
-        "hebrew": "בָּטוּחַ",
-        "meaning": "safe, sure"
+        "example": "בָּטוּחַ",
+        "meaning": "sure, safe",
+        "type": "modern"
+      },
+      {
+        "example": "יִבְטַח",
+        "meaning": "will trust",
+        "type": "text",
+        "source": "Jeremiah 17:7"
+      },
+      {
+        "example": "אַבְטָחָה",
+        "meaning": "security",
+        "type": "modern"
       }
     ]
   },
@@ -271,12 +562,19 @@
     "meaning": "between; to understand",
     "related": [
       {
-        "hebrew": "בִּינָה",
-        "meaning": "understanding"
+        "example": "הֲבָנָה",
+        "meaning": "understanding",
+        "type": "modern"
       },
       {
-        "hebrew": "הֲבִינֵנוּ",
-        "meaning": "give us understanding"
+        "example": "נָבוֹן",
+        "meaning": "wise",
+        "type": "modern"
+      },
+      {
+        "example": "תְּבוּנָה",
+        "meaning": "insight",
+        "type": "modern"
       }
     ]
   },
@@ -284,16 +582,25 @@
     "meaning": "house",
     "related": [
       {
-        "hebrew": "בַּיִת",
-        "meaning": "house"
+        "example": "בַּיִת",
+        "meaning": "house",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "שְׁלוֹם בַּיִת",
+          "meaning": "peace of the home"
+        },
+        "transliteration": "shalom bayit",
+        "explanation": "peace and harmony in the home"
       },
       {
-        "hebrew": "בֵּית כְּנֶסֶת",
-        "meaning": "synagogue"
+        "example": "בָּתִּים",
+        "meaning": "houses",
+        "type": "modern"
       },
       {
-        "hebrew": "בֵּית הַמִּקְדָּשׁ",
-        "meaning": "the Temple"
+        "example": "בַּיְתָה",
+        "meaning": "home (to)",
+        "type": "modern"
       }
     ]
   },
@@ -301,16 +608,35 @@
     "meaning": "to build; son",
     "related": [
       {
-        "hebrew": "בֵּן",
-        "meaning": "son"
+        "example": "בְּנֵי",
+        "meaning": "children of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "בְּנֵי יִשְׂרָאֵל",
+          "meaning": "children of Israel"
+        },
+        "transliteration": "Bnei Yisrael",
+        "explanation": "the Children of Israel"
       },
       {
-        "hebrew": "בְּנֵי יִשְׂרָאֵל",
-        "meaning": "children of Israel"
+        "example": "בֵּן",
+        "meaning": "son",
+        "type": "modern"
       },
       {
-        "hebrew": "בּוֹנֵה יְרוּשָׁלָיִם",
-        "meaning": "who builds Jerusalem"
+        "example": "בּוֹנֵה",
+        "meaning": "builder of",
+        "type": "text",
+        "phrase": {
+          "hebrew": "בּוֹנֵה יְרוּשָׁלָיִם",
+          "meaning": "builder of Jerusalem"
+        },
+        "source": "Birkat Hamazon"
+      },
+      {
+        "example": "בִּנְיָן",
+        "meaning": "building",
+        "type": "modern"
       }
     ]
   },
@@ -318,12 +644,25 @@
     "meaning": "to own, master; husband",
     "related": [
       {
-        "hebrew": "בַּעַל",
-        "meaning": "husband, owner"
+        "example": "בַּעַל",
+        "meaning": "owner, husband",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "בַּעַל תְּשׁוּבָה",
+          "meaning": "master of return"
+        },
+        "transliteration": "baal teshuvah",
+        "explanation": "a Jew who became observant"
       },
       {
-        "hebrew": "בַּעַל תְּשׁוּבָה",
-        "meaning": "one who has returned to Judaism"
+        "example": "בַּעֲלוּת",
+        "meaning": "ownership",
+        "type": "modern"
+      },
+      {
+        "example": "בְּעָלִים",
+        "meaning": "owners",
+        "type": "modern"
       }
     ]
   },
@@ -331,12 +670,30 @@
     "meaning": "to create",
     "related": [
       {
-        "hebrew": "בָּרָא",
-        "meaning": "He created"
+        "example": "בּוֹרֵא",
+        "meaning": "creator of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "בּוֹרֵא פְּרִי הַגָּפֶן",
+          "meaning": "creator of the fruit of the vine"
+        },
+        "transliteration": "borei pri hagafen",
+        "explanation": "the blessing over wine"
       },
       {
-        "hebrew": "בּוֹרֵא",
-        "meaning": "Creator"
+        "example": "בָּרָא",
+        "meaning": "created",
+        "type": "text",
+        "phrase": {
+          "hebrew": "בְּרֵאשִׁית בָּרָא",
+          "meaning": "in the beginning created"
+        },
+        "source": "Genesis 1:1"
+      },
+      {
+        "example": "בְּרִיאָה",
+        "meaning": "creation",
+        "type": "modern"
       }
     ]
   },
@@ -344,16 +701,33 @@
     "meaning": "to bless; knee",
     "related": [
       {
-        "hebrew": "בְּרָכָה",
-        "meaning": "blessing"
+        "example": "בְּרָכָה",
+        "meaning": "blessing",
+        "type": "jewish",
+        "transliteration": "bracha",
+        "explanation": "a blessing said over food, a mitzvah or an occasion"
       },
       {
-        "hebrew": "בָּרְכוּ",
-        "meaning": "bless!"
+        "example": "בָּרוּךְ",
+        "meaning": "blessed",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "בָּרוּךְ הַשֵּׁם",
+          "meaning": "blessed is the Name"
+        },
+        "transliteration": "baruch Hashem",
+        "explanation": "thank God; said in reply to \"how are you?\" and at good news"
       },
       {
-        "hebrew": "בָּרוּךְ אַתָּה",
-        "meaning": "blessed are You"
+        "example": "בָּרְכוּ",
+        "meaning": "bless!",
+        "type": "text",
+        "source": "Barchu"
+      },
+      {
+        "example": "בְּרֵכָה",
+        "meaning": "pool",
+        "type": "modern"
       }
     ]
   },
@@ -361,12 +735,31 @@
     "meaning": "to redeem",
     "related": [
       {
-        "hebrew": "גָּאַל יִשְׂרָאֵל",
-        "meaning": "Who redeemed Israel"
+        "example": "גְּאֻלָּה",
+        "meaning": "redemption",
+        "type": "jewish",
+        "transliteration": "geulah",
+        "explanation": "the final redemption of the Jewish people"
       },
       {
-        "hebrew": "גְּאֻלָּה",
-        "meaning": "redemption"
+        "example": "גּוֹאֵל",
+        "meaning": "redeemer",
+        "type": "text",
+        "phrase": {
+          "hebrew": "גּוֹאֵל יִשְׂרָאֵל",
+          "meaning": "Redeemer of Israel"
+        },
+        "source": "Amidah, Ge'ulah"
+      },
+      {
+        "example": "גָּאַל",
+        "meaning": "redeemed",
+        "type": "text",
+        "phrase": {
+          "hebrew": "גָּאַל יִשְׂרָאֵל",
+          "meaning": "who redeemed Israel"
+        },
+        "source": "Ga'al Yisrael"
       }
     ]
   },
@@ -374,12 +767,21 @@
     "meaning": "to be high",
     "related": [
       {
-        "hebrew": "גָּבוֹהַּ",
-        "meaning": "high"
+        "example": "הַגְבָּהָה",
+        "meaning": "lifting",
+        "type": "jewish",
+        "transliteration": "hagbah",
+        "explanation": "lifting the Torah scroll after the reading"
       },
       {
-        "hebrew": "גֹּבַהּ",
-        "meaning": "height"
+        "example": "גָּבוֹהַּ",
+        "meaning": "high, tall",
+        "type": "modern"
+      },
+      {
+        "example": "גֹּבַהּ",
+        "meaning": "height",
+        "type": "modern"
       }
     ]
   },
@@ -387,16 +789,31 @@
     "meaning": "to be strong, prevail",
     "related": [
       {
-        "hebrew": "אַתָּה גִּבּוֹר לְעוֹלָם",
-        "meaning": "You are mighty forever"
+        "example": "גִּבּוֹר",
+        "meaning": "mighty",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אַתָּה גִּבּוֹר",
+          "meaning": "You are mighty"
+        },
+        "source": "Amidah, Gevurot"
       },
       {
-        "hebrew": "גְּבוּרָה",
-        "meaning": "might"
+        "example": "גְּבוּרָה",
+        "meaning": "strength",
+        "type": "jewish",
+        "transliteration": "gevurah",
+        "explanation": "strength; in Kabbalah, the attribute of judgment and restraint"
       },
       {
-        "hebrew": "גֶּבֶר",
-        "meaning": "man"
+        "example": "גֶּבֶר",
+        "meaning": "man",
+        "type": "modern"
+      },
+      {
+        "example": "הִתְגַּבְּרוּת",
+        "meaning": "overcoming",
+        "type": "modern"
       }
     ]
   },
@@ -404,16 +821,29 @@
     "meaning": "great, to grow",
     "related": [
       {
-        "hebrew": "יִתְגַּדַּל",
-        "meaning": "may it be magnified (Kaddish)"
+        "example": "יִתְגַּדַּל",
+        "meaning": "may it be magnified",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יִתְגַּדַּל וְיִתְקַדַּשׁ",
+          "meaning": "magnified and sanctified"
+        },
+        "source": "Kaddish"
       },
       {
-        "hebrew": "גְּדֻלָּה",
-        "meaning": "greatness"
+        "example": "גָּדוֹל",
+        "meaning": "big, great",
+        "type": "modern"
       },
       {
-        "hebrew": "מִגְדָּל",
-        "meaning": "tower"
+        "example": "מִגְדָּל",
+        "meaning": "tower",
+        "type": "modern"
+      },
+      {
+        "example": "גְּדֻלָּה",
+        "meaning": "greatness",
+        "type": "modern"
       }
     ]
   },
@@ -421,12 +851,22 @@
     "meaning": "nation; body",
     "related": [
       {
-        "hebrew": "גּוֹיִם",
-        "meaning": "nations"
+        "example": "גּוֹי",
+        "meaning": "nation",
+        "type": "jewish",
+        "transliteration": "goy",
+        "explanation": "a non-Jew"
       },
       {
-        "hebrew": "גְּוִיָּה",
-        "meaning": "body"
+        "example": "גּוֹיִם",
+        "meaning": "nations",
+        "type": "text",
+        "source": "Psalms 117:1"
+      },
+      {
+        "example": "גְּוִיָּה",
+        "meaning": "corpse",
+        "type": "modern"
       }
     ]
   },
@@ -434,16 +874,41 @@
     "meaning": "to render, deal out; to wean",
     "related": [
       {
-        "hebrew": "גּוֹמֵל חֲסָדִים טוֹבִים",
-        "meaning": "Who bestows good kindnesses"
+        "example": "גְּמִילוּת",
+        "meaning": "bestowing",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "גְּמִילוּת חֲסָדִים",
+          "meaning": "bestowing of kindnesses"
+        },
+        "transliteration": "gemilut chasadim",
+        "explanation": "acts of loving-kindness"
       },
       {
-        "hebrew": "גְּמִילוּת חֲסָדִים",
-        "meaning": "acts of kindness"
+        "example": "הַגּוֹמֵל",
+        "meaning": "who bestows",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "בִּרְכַּת הַגּוֹמֵל",
+          "meaning": "blessing of the one who bestows"
+        },
+        "transliteration": "birkat hagomel",
+        "explanation": "the blessing said after coming through danger"
       },
       {
-        "hebrew": "בִּרְכַּת הַגּוֹמֵל",
-        "meaning": "the blessing of thanksgiving"
+        "example": "גּוֹמֵל",
+        "meaning": "bestows",
+        "type": "text",
+        "phrase": {
+          "hebrew": "גּוֹמֵל חֲסָדִים",
+          "meaning": "bestows kindnesses"
+        },
+        "source": "Amidah, Avot"
+      },
+      {
+        "example": "תַּגְמוּל",
+        "meaning": "reward",
+        "type": "modern"
       }
     ]
   },
@@ -451,12 +916,27 @@
     "meaning": "to finish, to complete",
     "related": [
       {
-        "hebrew": "גָּמַר",
-        "meaning": "he finished"
+        "example": "גְּמָרָא",
+        "meaning": "completion (Aramaic)",
+        "type": "jewish",
+        "transliteration": "Gemara",
+        "explanation": "the Talmud's discussion of the Mishnah"
       },
       {
-        "hebrew": "גְּמַר חֲתִימָה טוֹבָה",
-        "meaning": "a good final sealing"
+        "example": "גְּמַר",
+        "meaning": "completion of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "גְּמַר חֲתִימָה טוֹבָה",
+          "meaning": "a good final sealing"
+        },
+        "transliteration": "g'mar chatimah tovah",
+        "explanation": "the greeting on Yom Kippur: may you be sealed for good"
+      },
+      {
+        "example": "גָּמוּר",
+        "meaning": "complete",
+        "type": "modern"
       }
     ]
   },
@@ -464,12 +944,22 @@
     "meaning": "to cling, attach",
     "related": [
       {
-        "hebrew": "דְּבֵקוּת",
-        "meaning": "cleaving to God"
+        "example": "דְּבֵקוּת",
+        "meaning": "clinging",
+        "type": "jewish",
+        "transliteration": "deveikut",
+        "explanation": "closeness to God"
       },
       {
-        "hebrew": "וְאַתֶּם הַדְּבֵקִים בַּיְיָ",
-        "meaning": "and you who cling to the LORD"
+        "example": "הַדְּבֵקִים",
+        "meaning": "who cling",
+        "type": "text",
+        "source": "Deuteronomy 4:4"
+      },
+      {
+        "example": "דֶּבֶק",
+        "meaning": "glue",
+        "type": "modern"
       }
     ]
   },
@@ -477,12 +967,36 @@
     "meaning": "to speak",
     "related": [
       {
-        "hebrew": "בִּדְבָרוֹ",
-        "meaning": "by His word"
+        "example": "דְּבַר",
+        "meaning": "word of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "דְּבַר תּוֹרָה",
+          "meaning": "word of Torah"
+        },
+        "transliteration": "dvar Torah",
+        "explanation": "a short talk on the Torah"
       },
       {
-        "hebrew": "הַדִּבְּרוֹת",
-        "meaning": "the Commandments"
+        "example": "הַדִּבְּרוֹת",
+        "meaning": "the commandments",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "עֲשֶׂרֶת הַדִּבְּרוֹת",
+          "meaning": "the ten commandments"
+        },
+        "transliteration": "Aseret Hadibrot",
+        "explanation": "the Ten Commandments"
+      },
+      {
+        "example": "מִדְבָּר",
+        "meaning": "desert",
+        "type": "modern"
+      },
+      {
+        "example": "דִּבּוּר",
+        "meaning": "speech",
+        "type": "modern"
       }
     ]
   },
@@ -490,12 +1004,20 @@
     "meaning": "fish; to multiply like fish",
     "related": [
       {
-        "hebrew": "דָּג",
-        "meaning": "fish"
+        "example": "דָּג",
+        "meaning": "fish",
+        "type": "modern"
       },
       {
-        "hebrew": "דְּגַת הַיָּם",
-        "meaning": "the fish of the sea"
+        "example": "דָּגִים",
+        "meaning": "fish (pl.)",
+        "type": "modern"
+      },
+      {
+        "example": "בִדְגַת",
+        "meaning": "over the fish of",
+        "type": "text",
+        "source": "Genesis 1:26"
       }
     ]
   },
@@ -503,12 +1025,21 @@
     "meaning": "enough",
     "related": [
       {
-        "hebrew": "דַּיֵּנוּ",
-        "meaning": "it would have been enough for us"
+        "example": "דַּיֵּנוּ",
+        "meaning": "it would have been enough for us",
+        "type": "jewish",
+        "transliteration": "Dayenu",
+        "explanation": "the Passover Seder song of thanks"
       },
       {
-        "hebrew": "דַּי",
-        "meaning": "enough"
+        "example": "דַּי",
+        "meaning": "enough",
+        "type": "modern"
+      },
+      {
+        "example": "מִדַּי",
+        "meaning": "too (much)",
+        "type": "modern"
       }
     ]
   },
@@ -516,12 +1047,25 @@
     "meaning": "to burn, to light",
     "related": [
       {
-        "hebrew": "הַדְלָקַת נֵרוֹת",
-        "meaning": "candle lighting"
+        "example": "הַדְלָקַת",
+        "meaning": "lighting of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "הַדְלָקַת נֵרוֹת",
+          "meaning": "lighting of candles"
+        },
+        "transliteration": "hadlakat nerot",
+        "explanation": "lighting the Shabbat or festival candles"
       },
       {
-        "hebrew": "דֶּלֶק",
-        "meaning": "fuel"
+        "example": "דֶּלֶק",
+        "meaning": "fuel",
+        "type": "modern"
+      },
+      {
+        "example": "דָּלוּק",
+        "meaning": "lit, switched on",
+        "type": "modern"
       }
     ]
   },
@@ -529,12 +1073,36 @@
     "meaning": "way, path; to tread",
     "related": [
       {
-        "hebrew": "דֶּרֶךְ אֶרֶץ",
-        "meaning": "proper conduct"
+        "example": "דֶּרֶךְ",
+        "meaning": "way",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "דֶּרֶךְ אֶרֶץ",
+          "meaning": "way of the land"
+        },
+        "transliteration": "derech eretz",
+        "explanation": "good manners and respect for others"
       },
       {
-        "hebrew": "תְּפִלַּת הַדֶּרֶךְ",
-        "meaning": "the traveler's prayer"
+        "example": "הַדֶּרֶךְ",
+        "meaning": "the way",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "תְּפִלַּת הַדֶּרֶךְ",
+          "meaning": "prayer of the way"
+        },
+        "transliteration": "tefillat haderech",
+        "explanation": "the prayer said when setting out on a journey"
+      },
+      {
+        "example": "דְּרָכִים",
+        "meaning": "ways, roads",
+        "type": "modern"
+      },
+      {
+        "example": "הַדְרָכָה",
+        "meaning": "guidance",
+        "type": "modern"
       }
     ]
   },
@@ -542,16 +1110,28 @@
     "meaning": "to seek, inquire, expound",
     "related": [
       {
-        "hebrew": "מִדְרָשׁ",
-        "meaning": "midrash"
+        "example": "דְּרָשָׁה",
+        "meaning": "sermon",
+        "type": "jewish",
+        "transliteration": "drasha",
+        "explanation": "a sermon or Torah talk"
       },
       {
-        "hebrew": "דְּרָשָׁה",
-        "meaning": "sermon"
+        "example": "מִדְרָשׁ",
+        "meaning": "exposition",
+        "type": "jewish",
+        "transliteration": "Midrash",
+        "explanation": "the rabbis' interpretations and stories on the Bible"
       },
       {
-        "hebrew": "בֵּית מִדְרָשׁ",
-        "meaning": "house of study"
+        "example": "דָּרוּשׁ",
+        "meaning": "needed, wanted",
+        "type": "modern"
+      },
+      {
+        "example": "דְּרִישָׁה",
+        "meaning": "demand",
+        "type": "modern"
       }
     ]
   },
@@ -559,12 +1139,25 @@
     "meaning": "to be",
     "related": [
       {
-        "hebrew": "הָיָה",
-        "meaning": "was"
+        "example": "אֶהְיֶה",
+        "meaning": "I will be",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אֶהְיֶה אֲשֶׁר אֶהְיֶה",
+          "meaning": "I will be what I will be"
+        },
+        "source": "Exodus 3:14"
       },
       {
-        "hebrew": "יִהְיֶה",
-        "meaning": "will be"
+        "example": "הָיָה",
+        "meaning": "was",
+        "type": "text",
+        "source": "Adon Olam"
+      },
+      {
+        "example": "הֲוָיָה",
+        "meaning": "existence",
+        "type": "modern"
       }
     ]
   },
@@ -572,12 +1165,21 @@
     "meaning": "to walk, to go",
     "related": [
       {
-        "hebrew": "הֲלָכָה",
-        "meaning": "Jewish law"
+        "example": "הֲלָכָה",
+        "meaning": "walking",
+        "type": "jewish",
+        "transliteration": "halacha",
+        "explanation": "Jewish law"
       },
       {
-        "hebrew": "הוֹלֵךְ",
-        "meaning": "walks, goes"
+        "example": "הוֹלֵךְ",
+        "meaning": "goes, walks",
+        "type": "modern"
+      },
+      {
+        "example": "מַהֲלָךְ",
+        "meaning": "course, move",
+        "type": "modern"
       }
     ]
   },
@@ -585,16 +1187,35 @@
     "meaning": "to praise",
     "related": [
       {
-        "hebrew": "הַלֵּל",
-        "meaning": "Hallel"
+        "example": "הַלֵּל",
+        "meaning": "praise",
+        "type": "jewish",
+        "transliteration": "Hallel",
+        "explanation": "the psalms of praise said on festivals and Rosh Chodesh"
       },
       {
-        "hebrew": "הַלְלוּיָהּ",
-        "meaning": "Halleluyah"
+        "example": "תְּהִלִּים",
+        "meaning": "praises",
+        "type": "jewish",
+        "transliteration": "Tehillim",
+        "explanation": "the book of Psalms; often said for someone in need"
       },
       {
-        "hebrew": "תְּהִלָּה",
-        "meaning": "praise"
+        "example": "הַלְלוּיָהּ",
+        "meaning": "praise God",
+        "type": "jewish",
+        "transliteration": "halleluyah",
+        "explanation": "praise God"
+      },
+      {
+        "example": "תְּהִלָּה",
+        "meaning": "praise",
+        "type": "text",
+        "phrase": {
+          "hebrew": "תְּהִלָּה לְדָוִד",
+          "meaning": "a praise of David"
+        },
+        "source": "Psalms 145:1"
       }
     ]
   },
@@ -602,12 +1223,26 @@
     "meaning": "to sacrifice",
     "related": [
       {
-        "hebrew": "מִזְבֵּחַ",
-        "meaning": "altar"
+        "example": "מִזְבֵּחַ",
+        "meaning": "altar",
+        "type": "text",
+        "source": "Genesis 8:20"
       },
       {
-        "hebrew": "זֶבַח",
-        "meaning": "sacrifice"
+        "example": "זֶבַח",
+        "meaning": "sacrifice",
+        "type": "text",
+        "phrase": {
+          "hebrew": "זֶבַח פֶּסַח",
+          "meaning": "a Passover sacrifice"
+        },
+        "source": "Exodus 12:27"
+      },
+      {
+        "example": "זִבְחֵי",
+        "meaning": "sacrifices of",
+        "type": "text",
+        "source": "Psalms 51:19"
       }
     ]
   },
@@ -615,16 +1250,21 @@
     "meaning": "to move",
     "related": [
       {
-        "hebrew": "מְזוּזָה",
-        "meaning": "mezuzah"
+        "example": "מְזוּזָה",
+        "meaning": "doorpost",
+        "type": "jewish",
+        "transliteration": "mezuzah",
+        "explanation": "the scroll fixed to a doorpost"
       },
       {
-        "hebrew": "תְּזוּזָה",
-        "meaning": "movement"
+        "example": "זָז",
+        "meaning": "moves",
+        "type": "modern"
       },
       {
-        "hebrew": "זָז",
-        "meaning": "moved"
+        "example": "תְּזוּזָה",
+        "meaning": "movement",
+        "type": "modern"
       }
     ]
   },
@@ -632,12 +1272,21 @@
     "meaning": "to merit, to be pure",
     "related": [
       {
-        "hebrew": "זָכוּ",
-        "meaning": "they merited"
+        "example": "זְכוּת",
+        "meaning": "merit",
+        "type": "jewish",
+        "transliteration": "zechut",
+        "explanation": "merit; a privilege"
       },
       {
-        "hebrew": "זְכוּת אָבוֹת",
-        "meaning": "merit of the forefathers"
+        "example": "זָכָה",
+        "meaning": "won, merited",
+        "type": "modern"
+      },
+      {
+        "example": "זַכַּאי",
+        "meaning": "entitled; innocent",
+        "type": "modern"
       }
     ]
   },
@@ -645,12 +1294,33 @@
     "meaning": "to remember",
     "related": [
       {
-        "hebrew": "זָכוֹר",
-        "meaning": "remember"
+        "example": "יִזְכֹּר",
+        "meaning": "may he remember",
+        "type": "jewish",
+        "transliteration": "Yizkor",
+        "explanation": "the memorial prayer for the dead, said on festivals"
       },
       {
-        "hebrew": "זִכָּרוֹן",
-        "meaning": "remembrance"
+        "example": "זִכְרוֹנוֹ",
+        "meaning": "his memory",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "זִכְרוֹנוֹ לִבְרָכָה",
+          "meaning": "his memory for a blessing"
+        },
+        "transliteration": "zichrono livracha",
+        "explanation": "of blessed memory; said after the name of someone who died"
+      },
+      {
+        "example": "זָכוֹר",
+        "meaning": "remember",
+        "type": "text",
+        "source": "Exodus 20:8"
+      },
+      {
+        "example": "זִכָּרוֹן",
+        "meaning": "memory",
+        "type": "modern"
       }
     ]
   },
@@ -658,12 +1328,21 @@
     "meaning": "to plan, scheme",
     "related": [
       {
-        "hebrew": "מְזִמָּה",
-        "meaning": "scheme, plot"
+        "example": "מְזִמָּה",
+        "meaning": "plot, scheme",
+        "type": "modern"
       },
       {
-        "hebrew": "כַּאֲשֶׁר זָמַם",
-        "meaning": "as he schemed"
+        "example": "זָמַם",
+        "meaning": "plotted",
+        "type": "text",
+        "source": "Deuteronomy 19:19"
+      },
+      {
+        "example": "זֹמֵם",
+        "meaning": "plots",
+        "type": "text",
+        "source": "Psalms 37:12"
       }
     ]
   },
@@ -671,16 +1350,32 @@
     "meaning": "time; to invite, appoint",
     "related": [
       {
-        "hebrew": "וְהִגִּיעָנוּ לַזְּמַן הַזֶּה",
-        "meaning": "and brought us to this season"
+        "example": "זְמַן",
+        "meaning": "time",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "זְמַן שִׂמְחָתֵנוּ",
+          "meaning": "time of our joy"
+        },
+        "transliteration": "zman simchateinu",
+        "explanation": "the time of our joy: Sukkot, as the festival prayers call it"
       },
       {
-        "hebrew": "זִמּוּן",
-        "meaning": "invitation to say Grace after Meals together"
+        "example": "זִמּוּן",
+        "meaning": "invitation",
+        "type": "jewish",
+        "transliteration": "zimun",
+        "explanation": "the call to say Grace after Meals together, when three or more ate"
       },
       {
-        "hebrew": "הַזְמָנָה",
-        "meaning": "invitation"
+        "example": "הַזְמָנָה",
+        "meaning": "invitation; order",
+        "type": "modern"
+      },
+      {
+        "example": "זְמַנִּי",
+        "meaning": "temporary",
+        "type": "modern"
       }
     ]
   },
@@ -688,16 +1383,37 @@
     "meaning": "to sing, make music",
     "related": [
       {
-        "hebrew": "מִזְמוֹר",
-        "meaning": "psalm"
+        "example": "זְמִירוֹת",
+        "meaning": "songs",
+        "type": "jewish",
+        "transliteration": "zemirot",
+        "explanation": "the songs sung at the Shabbat table"
       },
       {
-        "hebrew": "פְּסוּקֵי דְזִמְרָה",
-        "meaning": "Verses of Song"
+        "example": "דְזִמְרָה",
+        "meaning": "of song (Aramaic)",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "פְּסוּקֵי דְזִמְרָה",
+          "meaning": "verses of song"
+        },
+        "transliteration": "Pesukei Dezimra",
+        "explanation": "the psalms and songs of the morning prayer before Barchu"
       },
       {
-        "hebrew": "זֶמֶר",
-        "meaning": "song"
+        "example": "מִזְמוֹר",
+        "meaning": "psalm",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מִזְמוֹר לְדָוִד",
+          "meaning": "a psalm of David"
+        },
+        "source": "Psalms 23:1"
+      },
+      {
+        "example": "זַמָּר",
+        "meaning": "singer",
+        "type": "modern"
       }
     ]
   },
@@ -705,12 +1421,24 @@
     "meaning": "to raise upright",
     "related": [
       {
-        "hebrew": "וְזוֹקֵף לְכָל הַכְּפוּפִים",
-        "meaning": "and straightens all who are bent"
+        "example": "זוֹקֵף",
+        "meaning": "raises upright",
+        "type": "text",
+        "phrase": {
+          "hebrew": "זוֹקֵף כְּפוּפִים",
+          "meaning": "raises the bowed"
+        },
+        "source": "Birkot HaShachar"
       },
       {
-        "hebrew": "זָקוּף",
-        "meaning": "upright"
+        "example": "זָקוּף",
+        "meaning": "upright",
+        "type": "modern"
+      },
+      {
+        "example": "זְקִיפוּת",
+        "meaning": "uprightness",
+        "type": "modern"
       }
     ]
   },
@@ -718,16 +1446,26 @@
     "meaning": "to sow, seed; arm",
     "related": [
       {
-        "hebrew": "זוֹרֵעַ צְדָקוֹת",
-        "meaning": "Who sows righteousness"
+        "example": "זְרוֹעַ",
+        "meaning": "arm",
+        "type": "jewish",
+        "transliteration": "zeroa",
+        "explanation": "the roasted bone on the Seder plate"
       },
       {
-        "hebrew": "בִּזְרֹעַ נְטוּיָה",
-        "meaning": "with an outstretched arm"
+        "example": "בִּזְרֹעַ",
+        "meaning": "with an arm",
+        "type": "text",
+        "phrase": {
+          "hebrew": "בִּזְרֹעַ נְטוּיָה",
+          "meaning": "with an outstretched arm"
+        },
+        "source": "Deuteronomy 26:8"
       },
       {
-        "hebrew": "זֶרַע",
-        "meaning": "seed, offspring"
+        "example": "זֶרַע",
+        "meaning": "seed",
+        "type": "modern"
       }
     ]
   },
@@ -735,16 +1473,32 @@
     "meaning": "to join, connect",
     "related": [
       {
-        "hebrew": "חָבֵר",
-        "meaning": "friend"
+        "example": "חַבְרוּתָא",
+        "meaning": "companionship (Aramaic)",
+        "type": "jewish",
+        "transliteration": "chavruta",
+        "explanation": "a Torah study partner"
       },
       {
-        "hebrew": "חֲבֵרִים כָּל יִשְׂרָאֵל",
-        "meaning": "all Israel are comrades"
+        "example": "חֶבְרָה",
+        "meaning": "society",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "חֶבְרָה קַדִּישָׁא",
+          "meaning": "holy society"
+        },
+        "transliteration": "chevra kadisha",
+        "explanation": "the burial society"
       },
       {
-        "hebrew": "חֶבְרָה",
-        "meaning": "society"
+        "example": "חָבֵר",
+        "meaning": "friend",
+        "type": "modern"
+      },
+      {
+        "example": "חִבּוּר",
+        "meaning": "connection",
+        "type": "modern"
       }
     ]
   },
@@ -752,12 +1506,20 @@
     "meaning": "to gird",
     "related": [
       {
-        "hebrew": "חֲגוֹרָה",
-        "meaning": "belt"
+        "example": "חֲגוֹרָה",
+        "meaning": "belt",
+        "type": "modern"
       },
       {
-        "hebrew": "מָתְנֵיכֶם חֲגֻרִים",
-        "meaning": "your loins girded"
+        "example": "חֲגֻרִים",
+        "meaning": "girded",
+        "type": "text",
+        "source": "Exodus 12:11"
+      },
+      {
+        "example": "חָגוּר",
+        "meaning": "girded",
+        "type": "modern"
       }
     ]
   },
@@ -765,12 +1527,20 @@
     "meaning": "to hurry",
     "related": [
       {
-        "hebrew": "וְחָשׁ",
-        "meaning": "and hastens"
+        "example": "חִישׁ",
+        "meaning": "quickly",
+        "type": "modern"
       },
       {
-        "hebrew": "חִישׁ",
-        "meaning": "quickly"
+        "example": "חוּשָׁה",
+        "meaning": "hurry",
+        "type": "text",
+        "source": "Psalms 70:2"
+      },
+      {
+        "example": "הַחָשָׁה",
+        "meaning": "acceleration",
+        "type": "modern"
       }
     ]
   },
@@ -778,16 +1548,35 @@
     "meaning": "to sin, miss",
     "related": [
       {
-        "hebrew": "עַל חֵטְא",
-        "meaning": "for the sin"
+        "example": "חֵטְא",
+        "meaning": "sin",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "עַל חֵטְא",
+          "meaning": "for the sin"
+        },
+        "transliteration": "Al Chet",
+        "explanation": "the confession of sins on Yom Kippur"
       },
       {
-        "hebrew": "חָטָאנוּ לְפָנֶיךָ",
-        "meaning": "we have sinned before You"
+        "example": "חָטָאנוּ",
+        "meaning": "we have sinned",
+        "type": "text",
+        "phrase": {
+          "hebrew": "חָטָאנוּ לְפָנֶיךָ",
+          "meaning": "we have sinned before you"
+        },
+        "source": "Avinu Malkeinu"
       },
       {
-        "hebrew": "חַטָּאת",
-        "meaning": "sin offering"
+        "example": "חוֹטֵא",
+        "meaning": "sinner",
+        "type": "modern"
+      },
+      {
+        "example": "חֲטָאִים",
+        "meaning": "sins",
+        "type": "modern"
       }
     ]
   },
@@ -795,12 +1584,39 @@
     "meaning": "to live",
     "related": [
       {
-        "hebrew": "חַיִּים",
-        "meaning": "life"
+        "example": "לְחַיִּים",
+        "meaning": "to life",
+        "type": "jewish",
+        "transliteration": "l'chaim",
+        "explanation": "the toast over a drink"
       },
       {
-        "hebrew": "מְחַיֵּה",
-        "meaning": "revives"
+        "example": "שֶׁהֶחֱיָנוּ",
+        "meaning": "who has kept us alive",
+        "type": "jewish",
+        "transliteration": "Shehecheyanu",
+        "explanation": "the blessing said on new things and on the first night of a festival"
+      },
+      {
+        "example": "חַי",
+        "meaning": "alive",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "עַם יִשְׂרָאֵל חַי",
+          "meaning": "the people of Israel lives"
+        },
+        "transliteration": "am Yisrael chai",
+        "explanation": "the people of Israel lives; a song and slogan"
+      },
+      {
+        "example": "מְחַיֵּה",
+        "meaning": "revives",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מְחַיֵּה מֵתִים",
+          "meaning": "revives the dead"
+        },
+        "source": "Amidah, Gevurot"
       }
     ]
   },
@@ -808,12 +1624,20 @@
     "meaning": "strength, valor, army",
     "related": [
       {
-        "hebrew": "חַיָּל",
-        "meaning": "soldier"
+        "example": "חַיָּל",
+        "meaning": "soldier",
+        "type": "modern"
       },
       {
-        "hebrew": "מֵחַיִל אֶל חָיִל",
-        "meaning": "from strength to strength"
+        "example": "מֵחַיִל",
+        "meaning": "from strength",
+        "type": "text",
+        "source": "Psalms 84:8"
+      },
+      {
+        "example": "חֲיָלִים",
+        "meaning": "soldiers",
+        "type": "modern"
       }
     ]
   },
@@ -821,12 +1645,22 @@
     "meaning": "to draw out, to rescue; to strengthen",
     "related": [
       {
-        "hebrew": "וְהַחֲלִיצֵנוּ",
-        "meaning": "and strengthen us"
+        "example": "חָלוּץ",
+        "meaning": "pioneer",
+        "type": "jewish",
+        "transliteration": "chalutz",
+        "explanation": "a pioneer who settled the Land of Israel"
       },
       {
-        "hebrew": "חֲלוּצִים",
-        "meaning": "vanguard"
+        "example": "וְהַחֲלִיצֵנוּ",
+        "meaning": "and strengthen us",
+        "type": "text",
+        "source": "Birkat Hamazon"
+      },
+      {
+        "example": "חִלּוּץ",
+        "meaning": "rescue",
+        "type": "modern"
       }
     ]
   },
@@ -834,12 +1668,29 @@
     "meaning": "to desire, to delight in",
     "related": [
       {
-        "hebrew": "חֶמְדַּת יָמִים",
-        "meaning": "most desirable of days"
+        "example": "תַחְמֹד",
+        "meaning": "you shall covet",
+        "type": "text",
+        "phrase": {
+          "hebrew": "לֹא תַחְמֹד",
+          "meaning": "you shall not covet"
+        },
+        "source": "Exodus 20:14"
       },
       {
-        "hebrew": "נֶחְמָד",
-        "meaning": "pleasant"
+        "example": "נֶחְמָד",
+        "meaning": "nice",
+        "type": "modern"
+      },
+      {
+        "example": "חֶמְדַּת",
+        "meaning": "most desirable of",
+        "type": "text",
+        "phrase": {
+          "hebrew": "חֶמְדַּת יָמִים",
+          "meaning": "most desirable of days"
+        },
+        "source": "Yismechu"
       }
     ]
   },
@@ -847,12 +1698,34 @@
     "meaning": "to dedicate; to educate",
     "related": [
       {
-        "hebrew": "חֲנֻכַּת הַבַּיִת",
-        "meaning": "dedication of the House"
+        "example": "חֲנֻכָּה",
+        "meaning": "dedication",
+        "type": "jewish",
+        "transliteration": "Chanukah",
+        "explanation": "the eight-day festival of lights"
       },
       {
-        "hebrew": "חִנּוּךְ",
-        "meaning": "education"
+        "example": "חֲנֻכִּיָּה",
+        "meaning": "Chanukah lamp",
+        "type": "jewish",
+        "transliteration": "chanukiyah",
+        "explanation": "the eight-branched Chanukah menorah"
+      },
+      {
+        "example": "חִנּוּךְ",
+        "meaning": "education",
+        "type": "modern"
+      },
+      {
+        "example": "חֲנֻכַּת",
+        "meaning": "dedication of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "חֲנֻכַּת הַבַּיִת",
+          "meaning": "dedication of the house"
+        },
+        "transliteration": "chanukat habayit",
+        "explanation": "a housewarming, when the mezuzah is put up"
       }
     ]
   },
@@ -860,16 +1733,38 @@
     "meaning": "to be gracious, favor",
     "related": [
       {
-        "hebrew": "חָנֵּנוּ וַעֲנֵנוּ",
-        "meaning": "be gracious to us and answer us"
+        "example": "חֵן",
+        "meaning": "charm, grace",
+        "type": "jewish",
+        "transliteration": "chein",
+        "explanation": "charm, likeability"
       },
       {
-        "hebrew": "חַנּוּן",
-        "meaning": "gracious"
+        "example": "תַּחֲנוּן",
+        "meaning": "supplication",
+        "type": "jewish",
+        "transliteration": "Tachanun",
+        "explanation": "the supplication prayer after the weekday Amidah"
       },
       {
-        "hebrew": "תְּחִנָּה",
-        "meaning": "supplication"
+        "example": "חָנֵּנוּ",
+        "meaning": "be gracious to us",
+        "type": "text",
+        "phrase": {
+          "hebrew": "חָנֵּנוּ וַעֲנֵנוּ",
+          "meaning": "be gracious to us and answer us"
+        },
+        "source": "Avinu Malkeinu"
+      },
+      {
+        "example": "וְחַנּוּן",
+        "meaning": "and gracious",
+        "type": "text",
+        "phrase": {
+          "hebrew": "רַחוּם וְחַנּוּן",
+          "meaning": "merciful and gracious"
+        },
+        "source": "Exodus 34:6"
       }
     ]
   },
@@ -877,12 +1772,35 @@
     "meaning": "kindness, loyalty",
     "related": [
       {
-        "hebrew": "כִּי לְעוֹלָם חַסְדּוֹ",
-        "meaning": "for His kindness endures forever"
+        "example": "חֶסֶד",
+        "meaning": "kindness",
+        "type": "jewish",
+        "transliteration": "chesed",
+        "explanation": "kindness; acts of kindness"
       },
       {
-        "hebrew": "חָסִיד",
-        "meaning": "pious"
+        "example": "חָסִיד",
+        "meaning": "pious one",
+        "type": "jewish",
+        "transliteration": "Chassid",
+        "explanation": "a follower of a Chassidic rebbe"
+      },
+      {
+        "example": "חַסְדּוֹ",
+        "meaning": "his kindness",
+        "type": "text",
+        "phrase": {
+          "hebrew": "לְעוֹלָם חַסְדּוֹ",
+          "meaning": "his kindness is forever"
+        },
+        "source": "Psalms 136:1"
+      },
+      {
+        "example": "חֲסִידוּת",
+        "meaning": "piety",
+        "type": "jewish",
+        "transliteration": "Chassidut",
+        "explanation": "the Chassidic movement and its teachings"
       }
     ]
   },
@@ -890,12 +1808,24 @@
     "meaning": "to lack",
     "related": [
       {
-        "hebrew": "יְיָ רֹעִי לֹא אֶחְסָר",
-        "meaning": "the LORD is my shepherd, I shall not lack"
+        "example": "אֶחְסָר",
+        "meaning": "I will lack",
+        "type": "text",
+        "phrase": {
+          "hebrew": "לֹא אֶחְסָר",
+          "meaning": "I will not lack"
+        },
+        "source": "Psalms 23:1"
       },
       {
-        "hebrew": "חָסֵר",
-        "meaning": "lacking"
+        "example": "חָסֵר",
+        "meaning": "missing, lacking",
+        "type": "modern"
+      },
+      {
+        "example": "מַחְסוֹר",
+        "meaning": "shortage",
+        "type": "modern"
       }
     ]
   },
@@ -903,12 +1833,24 @@
     "meaning": "to desire, delight in",
     "related": [
       {
-        "hebrew": "מֶלֶךְ חָפֵץ בַּחַיִּים",
-        "meaning": "King Who desires life"
+        "example": "חָפֵץ",
+        "meaning": "desires",
+        "type": "text",
+        "phrase": {
+          "hebrew": "חָפֵץ בַּחַיִּים",
+          "meaning": "desires life"
+        },
+        "source": "Amidah, Avot"
       },
       {
-        "hebrew": "חֵפֶץ",
-        "meaning": "desire; object"
+        "example": "חֵפֶץ",
+        "meaning": "object",
+        "type": "modern"
+      },
+      {
+        "example": "חֲפָצִים",
+        "meaning": "things, belongings",
+        "type": "modern"
       }
     ]
   },
@@ -916,12 +1858,26 @@
     "meaning": "to engrave, decree",
     "related": [
       {
-        "hebrew": "חֻקֵּי רְצוֹנֶךָ",
-        "meaning": "the statutes of Your will"
+        "example": "חֻקָּה",
+        "meaning": "statute",
+        "type": "jewish",
+        "transliteration": "chukah",
+        "explanation": "a commandment with no stated reason"
       },
       {
-        "hebrew": "חֻקָּה",
-        "meaning": "statute"
+        "example": "חֹק",
+        "meaning": "law",
+        "type": "modern"
+      },
+      {
+        "example": "חוּקָה",
+        "meaning": "constitution",
+        "type": "modern"
+      },
+      {
+        "example": "חָקוּק",
+        "meaning": "engraved",
+        "type": "modern"
       }
     ]
   },
@@ -929,16 +1885,19 @@
     "meaning": "to slaughter; to cook",
     "related": [
       {
-        "hebrew": "טֶבַח",
-        "meaning": "slaughter"
+        "example": "מִטְבָּח",
+        "meaning": "kitchen",
+        "type": "modern"
       },
       {
-        "hebrew": "מִטְבָּח",
-        "meaning": "kitchen"
+        "example": "טַבָּח",
+        "meaning": "cook",
+        "type": "modern"
       },
       {
-        "hebrew": "טַבָּח",
-        "meaning": "cook"
+        "example": "טֶבַח",
+        "meaning": "massacre",
+        "type": "modern"
       }
     ]
   },
@@ -946,12 +1905,41 @@
     "meaning": "good",
     "related": [
       {
-        "hebrew": "הַטּוֹב",
-        "meaning": "the Good One"
+        "example": "טוֹב",
+        "meaning": "good",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "מַזָּל טוֹב",
+          "meaning": "good luck"
+        },
+        "transliteration": "mazel tov",
+        "explanation": "congratulations"
       },
       {
-        "hebrew": "הַמֵּטִיב",
-        "meaning": "Who does good"
+        "example": "טוֹבָה",
+        "meaning": "good (fem.)",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "שָׁנָה טוֹבָה",
+          "meaning": "a good year"
+        },
+        "transliteration": "shanah tovah",
+        "explanation": "the Rosh Hashanah greeting: a good year"
+      },
+      {
+        "example": "וְהַמֵּטִיב",
+        "meaning": "and who does good",
+        "type": "text",
+        "phrase": {
+          "hebrew": "הַטּוֹב וְהַמֵּטִיב",
+          "meaning": "who is good and does good"
+        },
+        "source": "Birkat Hamazon"
+      },
+      {
+        "example": "מֵיטָב",
+        "meaning": "the best",
+        "type": "modern"
       }
     ]
   },
@@ -959,12 +1947,20 @@
     "meaning": "to taste",
     "related": [
       {
-        "hebrew": "טוֹעֲמֶיהָ",
-        "meaning": "those who taste it"
+        "example": "טַעַם",
+        "meaning": "taste; reason",
+        "type": "modern"
       },
       {
-        "hebrew": "טַעַם",
-        "meaning": "taste"
+        "example": "טָעִים",
+        "meaning": "tasty",
+        "type": "modern"
+      },
+      {
+        "example": "טוֹעֲמֶיהָ",
+        "meaning": "those who taste it",
+        "type": "text",
+        "source": "Shabbat Musaf"
       }
     ]
   },
@@ -972,12 +1968,22 @@
     "meaning": "to tear; prey",
     "related": [
       {
-        "hebrew": "טְרֵפָה",
-        "meaning": "non-kosher (torn) meat"
+        "example": "טְרֵפָה",
+        "meaning": "torn animal",
+        "type": "jewish",
+        "transliteration": "treif",
+        "explanation": "not kosher"
       },
       {
-        "hebrew": "טֶרֶף",
-        "meaning": "prey"
+        "example": "טָרוּף",
+        "meaning": "crazy; scrambled",
+        "type": "modern"
+      },
+      {
+        "example": "טֶרֶף",
+        "meaning": "food, prey",
+        "type": "text",
+        "source": "Psalms 111:5"
       }
     ]
   },
@@ -985,12 +1991,37 @@
     "meaning": "to thank, to acknowledge",
     "related": [
       {
-        "hebrew": "מוֹדִים",
-        "meaning": "we give thanks"
+        "example": "תּוֹדָה",
+        "meaning": "thanks",
+        "type": "jewish",
+        "transliteration": "todah",
+        "explanation": "thank you"
       },
       {
-        "hebrew": "הוֹדוּ",
-        "meaning": "give thanks"
+        "example": "מוֹדֶה",
+        "meaning": "thank",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "מוֹדֶה אֲנִי",
+          "meaning": "I thank"
+        },
+        "transliteration": "Modeh Ani",
+        "explanation": "the short prayer of thanks said on waking"
+      },
+      {
+        "example": "הוֹדוּ",
+        "meaning": "give thanks",
+        "type": "text",
+        "phrase": {
+          "hebrew": "הוֹדוּ לַיְיָ",
+          "meaning": "give thanks to the Lord"
+        },
+        "source": "Psalms 136:1"
+      },
+      {
+        "example": "יְהוּדִי",
+        "meaning": "Jew",
+        "type": "modern"
       }
     ]
   },
@@ -998,12 +2029,26 @@
     "meaning": "hand",
     "related": [
       {
-        "hebrew": "בְּיָד חֲזָקָה",
-        "meaning": "with a mighty hand"
+        "example": "יָד",
+        "meaning": "hand",
+        "type": "jewish",
+        "transliteration": "yad",
+        "explanation": "the pointer used for reading the Torah"
       },
       {
-        "hebrew": "יָדִית",
-        "meaning": "handle"
+        "example": "בְּיָד",
+        "meaning": "with a hand",
+        "type": "text",
+        "phrase": {
+          "hebrew": "בְּיָד חֲזָקָה",
+          "meaning": "with a strong hand"
+        },
+        "source": "Deuteronomy 26:8"
+      },
+      {
+        "example": "יָדִית",
+        "meaning": "handle",
+        "type": "modern"
       }
     ]
   },
@@ -1011,12 +2056,41 @@
     "meaning": "day",
     "related": [
       {
-        "hebrew": "הַיּוֹם",
-        "meaning": "today"
+        "example": "יוֹם",
+        "meaning": "day",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "יוֹם טוֹב",
+          "meaning": "good day"
+        },
+        "transliteration": "yom tov",
+        "explanation": "a festival day"
       },
       {
-        "hebrew": "יוֹמָם",
-        "meaning": "by day"
+        "example": "יוֹמִי",
+        "meaning": "daily",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "דַּף יוֹמִי",
+          "meaning": "daily page"
+        },
+        "transliteration": "daf yomi",
+        "explanation": "the daily page of Talmud, studied worldwide"
+      },
+      {
+        "example": "יוֹמָם",
+        "meaning": "by day",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יוֹמָם וָלַיְלָה",
+          "meaning": "day and night"
+        },
+        "source": "Joshua 1:8"
+      },
+      {
+        "example": "יוֹמָן",
+        "meaning": "diary",
+        "type": "modern"
       }
     ]
   },
@@ -1024,12 +2098,31 @@
     "meaning": "sea; west",
     "related": [
       {
-        "hebrew": "הַיָּם",
-        "meaning": "the sea"
+        "example": "יַם",
+        "meaning": "sea of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "יַם סוּף",
+          "meaning": "Sea of Reeds"
+        },
+        "transliteration": "Yam Suf",
+        "explanation": "the Sea of Reeds, split at the Exodus"
       },
       {
-        "hebrew": "יָמָּה וָקֵדְמָה",
-        "meaning": "westward and eastward"
+        "example": "יָם",
+        "meaning": "sea",
+        "type": "modern"
+      },
+      {
+        "example": "יָמָּה",
+        "meaning": "westward",
+        "type": "text",
+        "source": "Genesis 28:14"
+      },
+      {
+        "example": "יַמִּי",
+        "meaning": "maritime",
+        "type": "modern"
       }
     ]
   },
@@ -1037,8 +2130,22 @@
     "meaning": "to be weary",
     "related": [
       {
-        "hebrew": "וְלֹא יִיעָפוּ",
-        "meaning": "and they will not grow weary"
+        "example": "יִיעָפוּ",
+        "meaning": "they will grow weary",
+        "type": "text",
+        "source": "Isaiah 40:31"
+      },
+      {
+        "example": "יִיעַף",
+        "meaning": "grows weary",
+        "type": "text",
+        "source": "Isaiah 40:28"
+      },
+      {
+        "example": "לַיָּעֵף",
+        "meaning": "to the weary",
+        "type": "text",
+        "source": "Birkot HaShachar"
       }
     ]
   },
@@ -1046,12 +2153,38 @@
     "meaning": "to go out",
     "related": [
       {
-        "hebrew": "יְצִיאַת מִצְרַיִם",
-        "meaning": "the Exodus from Egypt"
+        "example": "הַמּוֹצִיא",
+        "meaning": "who brings out",
+        "type": "jewish",
+        "transliteration": "Hamotzi",
+        "explanation": "the blessing over bread"
       },
       {
-        "hebrew": "הַמּוֹצִיא",
-        "meaning": "Who brings forth"
+        "example": "מוֹצָאֵי",
+        "meaning": "the going out of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "מוֹצָאֵי שַׁבָּת",
+          "meaning": "the going out of Shabbat"
+        },
+        "transliteration": "Motzei Shabbat",
+        "explanation": "Saturday night, after Shabbat ends"
+      },
+      {
+        "example": "יְצִיאַת",
+        "meaning": "exodus of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "יְצִיאַת מִצְרַיִם",
+          "meaning": "exodus from Egypt"
+        },
+        "transliteration": "yetziat Mitzrayim",
+        "explanation": "the Exodus from Egypt"
+      },
+      {
+        "example": "יְצִיאָה",
+        "meaning": "exit",
+        "type": "modern"
       }
     ]
   },
@@ -1059,16 +2192,35 @@
     "meaning": "to form, create",
     "related": [
       {
-        "hebrew": "יוֹצֵר אוֹר",
-        "meaning": "Who forms light"
+        "example": "יֵצֶר",
+        "meaning": "inclination",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "יֵצֶר הָרָע",
+          "meaning": "the evil inclination"
+        },
+        "transliteration": "yetzer hara",
+        "explanation": "the evil inclination"
       },
       {
-        "hebrew": "יְצִירָה",
-        "meaning": "creation"
+        "example": "יוֹצֵר",
+        "meaning": "who forms",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יוֹצֵר אוֹר",
+          "meaning": "who forms light"
+        },
+        "source": "Yotzer Or"
       },
       {
-        "hebrew": "יֵצֶר הָרָע",
-        "meaning": "the evil inclination"
+        "example": "יְצִירָה",
+        "meaning": "creation; work of art",
+        "type": "modern"
+      },
+      {
+        "example": "יִצּוּר",
+        "meaning": "production",
+        "type": "modern"
       }
     ]
   },
@@ -1076,12 +2228,25 @@
     "meaning": "precious, honor",
     "related": [
       {
-        "hebrew": "יָקָר",
-        "meaning": "precious, dear"
+        "example": "יָקָר",
+        "meaning": "dear, expensive",
+        "type": "modern"
       },
       {
-        "hebrew": "יְקָר",
-        "meaning": "honor"
+        "example": "וִיקָר",
+        "meaning": "and honor",
+        "type": "text",
+        "source": "Esther 8:16"
+      },
+      {
+        "example": "יֹקֶר",
+        "meaning": "high cost",
+        "type": "modern"
+      },
+      {
+        "example": "יַקִּיר",
+        "meaning": "beloved",
+        "type": "modern"
       }
     ]
   },
@@ -1089,16 +2254,26 @@
     "meaning": "to teach; to throw, shoot",
     "related": [
       {
-        "hebrew": "תּוֹרָה",
-        "meaning": "Torah, teaching"
+        "example": "תּוֹרָה",
+        "meaning": "teaching",
+        "type": "jewish",
+        "transliteration": "Torah",
+        "explanation": "the Five Books of Moses; all Jewish teaching"
       },
       {
-        "hebrew": "מוֹרֶה",
-        "meaning": "teacher"
+        "example": "מוֹרֶה",
+        "meaning": "teacher",
+        "type": "modern"
       },
       {
-        "hebrew": "הוֹרָאָה",
-        "meaning": "instruction"
+        "example": "הוֹרִים",
+        "meaning": "parents",
+        "type": "modern"
+      },
+      {
+        "example": "הוֹרָאָה",
+        "meaning": "instruction",
+        "type": "modern"
       }
     ]
   },
@@ -1106,12 +2281,31 @@
     "meaning": "to sit, to dwell",
     "related": [
       {
-        "hebrew": "יוֹשְׁבֵי בֵיתֶךָ",
-        "meaning": "those who dwell in Your house"
+        "example": "יְשִׁיבָה",
+        "meaning": "sitting",
+        "type": "jewish",
+        "transliteration": "yeshiva",
+        "explanation": "a school for Torah study"
       },
       {
-        "hebrew": "יְשִׁיבָה",
-        "meaning": "yeshiva"
+        "example": "יוֹשְׁבֵי",
+        "meaning": "those who dwell in",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יוֹשְׁבֵי בֵיתֶךָ",
+          "meaning": "those who dwell in your house"
+        },
+        "source": "Ashrei"
+      },
+      {
+        "example": "יִשּׁוּב",
+        "meaning": "settlement",
+        "type": "modern"
+      },
+      {
+        "example": "מוֹשָׁב",
+        "meaning": "seat; cooperative village",
+        "type": "modern"
       }
     ]
   },
@@ -1119,12 +2313,20 @@
     "meaning": "to sleep; old",
     "related": [
       {
-        "hebrew": "יָשֵׁן",
-        "meaning": "asleep"
+        "example": "יָשֵׁן",
+        "meaning": "asleep, sleeps",
+        "type": "modern"
       },
       {
-        "hebrew": "יָשָׁן",
-        "meaning": "old"
+        "example": "יָשָׁן",
+        "meaning": "old",
+        "type": "modern"
+      },
+      {
+        "example": "יִישָׁן",
+        "meaning": "will sleep",
+        "type": "text",
+        "source": "Psalms 121:4"
       }
     ]
   },
@@ -1132,16 +2334,38 @@
     "meaning": "to save",
     "related": [
       {
-        "hebrew": "יְשׁוּעָה",
-        "meaning": "salvation"
+        "example": "יְשׁוּעָה",
+        "meaning": "salvation",
+        "type": "jewish",
+        "transliteration": "yeshuah",
+        "explanation": "salvation; help in a time of need"
       },
       {
-        "hebrew": "הוֹשִׁיעָה",
-        "meaning": "save!"
+        "example": "הוֹשַׁעְנָא",
+        "meaning": "save, please",
+        "type": "jewish",
+        "transliteration": "Hoshana",
+        "explanation": "the Sukkot prayers, and the willows beaten on Hoshana Rabbah"
       },
       {
-        "hebrew": "מוֹשִׁיעַ",
-        "meaning": "savior"
+        "example": "וּמוֹשִׁיעַ",
+        "meaning": "and savior",
+        "type": "text",
+        "phrase": {
+          "hebrew": "עוֹזֵר וּמוֹשִׁיעַ",
+          "meaning": "helper and savior"
+        },
+        "source": "Amidah, Avot"
+      },
+      {
+        "example": "הוֹשִׁיעָה",
+        "meaning": "save",
+        "type": "text",
+        "phrase": {
+          "hebrew": "הוֹשִׁיעָה נָּא",
+          "meaning": "save, please"
+        },
+        "source": "Psalms 118:25"
       }
     ]
   },
@@ -1149,12 +2373,33 @@
     "meaning": "heavy; honor, glory",
     "related": [
       {
-        "hebrew": "כָּבוֹד",
-        "meaning": "honor, glory"
+        "example": "כָּבוֹד",
+        "meaning": "honor",
+        "type": "jewish",
+        "transliteration": "kavod",
+        "explanation": "honor, respect"
       },
       {
-        "hebrew": "כַּבֵּד אֶת אָבִיךָ",
-        "meaning": "honor your father"
+        "example": "כַּבֵּד",
+        "meaning": "honor",
+        "type": "text",
+        "phrase": {
+          "hebrew": "כַּבֵּד אֶת אָבִיךָ",
+          "meaning": "honor your father"
+        },
+        "source": "Exodus 20:12"
+      },
+      {
+        "example": "כִּבּוּד",
+        "meaning": "honoring",
+        "type": "jewish",
+        "transliteration": "kibbud",
+        "explanation": "honoring someone; also the refreshments served to guests"
+      },
+      {
+        "example": "כָּבֵד",
+        "meaning": "heavy",
+        "type": "modern"
       }
     ]
   },
@@ -1162,12 +2407,20 @@
     "meaning": "much, length; already",
     "related": [
       {
-        "hebrew": "כִּבְרַת אֶרֶץ",
-        "meaning": "a stretch of land"
+        "example": "כַּבִּיר",
+        "meaning": "mighty, great",
+        "type": "modern"
       },
       {
-        "hebrew": "כַּבִּיר",
-        "meaning": "mighty"
+        "example": "כִּבְרַת",
+        "meaning": "a stretch of",
+        "type": "text",
+        "source": "Genesis 35:16"
+      },
+      {
+        "example": "כְּבָרָה",
+        "meaning": "sieve",
+        "type": "modern"
       }
     ]
   },
@@ -1175,16 +2428,27 @@
     "meaning": "priest, to serve as priest",
     "related": [
       {
-        "hebrew": "כֹּהֵן גָּדוֹל",
-        "meaning": "high priest"
+        "example": "כֹּהֵן",
+        "meaning": "priest",
+        "type": "jewish",
+        "transliteration": "kohen",
+        "explanation": "a descendant of Aaron the priest"
       },
       {
-        "hebrew": "בִּרְכַּת כֹּהֲנִים",
-        "meaning": "the Priestly Blessing"
+        "example": "כֹּהֲנִים",
+        "meaning": "priests",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "בִּרְכַּת כֹּהֲנִים",
+          "meaning": "blessing of the priests"
+        },
+        "transliteration": "Birkat Kohanim",
+        "explanation": "the priestly blessing"
       },
       {
-        "hebrew": "כְּהֻנָּה",
-        "meaning": "priesthood"
+        "example": "כְּהֻנָּה",
+        "meaning": "term of office",
+        "type": "modern"
       }
     ]
   },
@@ -1192,16 +2456,26 @@
     "meaning": "to establish, prepare; right",
     "related": [
       {
-        "hebrew": "כַּוָּנָה",
-        "meaning": "intention, focus in prayer"
+        "example": "כַּוָּנָה",
+        "meaning": "intention",
+        "type": "jewish",
+        "transliteration": "kavanah",
+        "explanation": "focus and intention in prayer and mitzvot"
       },
       {
-        "hebrew": "נָכוֹן",
-        "meaning": "correct"
+        "example": "נָכוֹן",
+        "meaning": "correct",
+        "type": "modern"
       },
       {
-        "hebrew": "הָכֵן",
-        "meaning": "to prepare"
+        "example": "מָכוֹן",
+        "meaning": "institute",
+        "type": "modern"
+      },
+      {
+        "example": "הֲכָנָה",
+        "meaning": "preparation",
+        "type": "modern"
       }
     ]
   },
@@ -1209,12 +2483,35 @@
     "meaning": "cup",
     "related": [
       {
-        "hebrew": "כּוֹסִי רְוָיָה",
-        "meaning": "my cup overflows"
+        "example": "כּוֹס",
+        "meaning": "cup",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "כּוֹס שֶׁל אֵלִיָּהוּ",
+          "meaning": "cup of Elijah"
+        },
+        "transliteration": "kos shel Eliyahu",
+        "explanation": "Elijah's cup at the Seder"
       },
       {
-        "hebrew": "כּוֹסִית",
-        "meaning": "small glass"
+        "example": "כּוֹסִי",
+        "meaning": "my cup",
+        "type": "text",
+        "phrase": {
+          "hebrew": "כּוֹסִי רְוָיָה",
+          "meaning": "my cup overflows"
+        },
+        "source": "Psalms 23:5"
+      },
+      {
+        "example": "כּוֹסוֹת",
+        "meaning": "cups",
+        "type": "modern"
+      },
+      {
+        "example": "כּוֹסִית",
+        "meaning": "small glass",
+        "type": "modern"
       }
     ]
   },
@@ -1222,12 +2519,34 @@
     "meaning": "whole, all, to include",
     "related": [
       {
-        "hebrew": "הַכֹּל",
-        "meaning": "everything"
+        "example": "שֶׁהַכֹּל",
+        "meaning": "that everything",
+        "type": "jewish",
+        "transliteration": "shehakol",
+        "explanation": "the blessing over drinks and foods that have no blessing of their own"
       },
       {
-        "hebrew": "כָּלִיל",
-        "meaning": "complete"
+        "example": "כְּלַל",
+        "meaning": "whole of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "כְּלַל יִשְׂרָאֵל",
+          "meaning": "the whole of Israel"
+        },
+        "transliteration": "Klal Yisrael",
+        "explanation": "the Jewish people as a whole"
+      },
+      {
+        "example": "כּוֹלֵל",
+        "meaning": "includes",
+        "type": "jewish",
+        "transliteration": "kollel",
+        "explanation": "a Torah study institute for married men"
+      },
+      {
+        "example": "כְּלָלִי",
+        "meaning": "general",
+        "type": "modern"
       }
     ]
   },
@@ -1235,12 +2554,25 @@
     "meaning": "palm, to bend",
     "related": [
       {
-        "hebrew": "כַּף",
-        "meaning": "palm, spoon"
+        "example": "כַּפַּיִם",
+        "meaning": "palms",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "נְשִׂיאַת כַּפַּיִם",
+          "meaning": "raising of the palms"
+        },
+        "transliteration": "nesiat kapayim",
+        "explanation": "the priestly blessing"
       },
       {
-        "hebrew": "נְשִׂיאַת כַּפַּיִם",
-        "meaning": "raising of the hands (the Priestly Blessing)"
+        "example": "כַּף",
+        "meaning": "palm; spoon",
+        "type": "modern"
+      },
+      {
+        "example": "כָּפוּף",
+        "meaning": "bent",
+        "type": "modern"
       }
     ]
   },
@@ -1248,12 +2580,20 @@
     "meaning": "vineyard",
     "related": [
       {
-        "hebrew": "כּוֹרֵם",
-        "meaning": "vintner"
+        "example": "כֶּרֶם",
+        "meaning": "vineyard",
+        "type": "modern"
       },
       {
-        "hebrew": "כַּרְמִי",
-        "meaning": "Carmi"
+        "example": "כּוֹרֵם",
+        "meaning": "vintner",
+        "type": "modern"
+      },
+      {
+        "example": "כַּרְמִי",
+        "meaning": "my vineyard",
+        "type": "text",
+        "source": "Song of Songs 1:6"
       }
     ]
   },
@@ -1261,12 +2601,33 @@
     "meaning": "to write",
     "related": [
       {
-        "hebrew": "כְּתוּבָּה",
-        "meaning": "marriage contract"
+        "example": "כְּתֻבָּה",
+        "meaning": "written document",
+        "type": "jewish",
+        "transliteration": "ketubah",
+        "explanation": "the Jewish marriage contract"
       },
       {
-        "hebrew": "וְכָתְבֵנוּ בְּסֵפֶר הַחַיִּים",
-        "meaning": "inscribe us in the book of life"
+        "example": "כְּתִיבָה",
+        "meaning": "writing",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "כְּתִיבָה וַחֲתִימָה טוֹבָה",
+          "meaning": "a good writing and sealing"
+        },
+        "transliteration": "ketivah vachatimah tovah",
+        "explanation": "the Rosh Hashanah greeting: a good writing and sealing"
+      },
+      {
+        "example": "מִכְתָּב",
+        "meaning": "letter",
+        "type": "modern"
+      },
+      {
+        "example": "כָּתְבֵנוּ",
+        "meaning": "write us",
+        "type": "text",
+        "source": "Avinu Malkeinu"
       }
     ]
   },
@@ -1274,12 +2635,31 @@
     "meaning": "to send, to do work",
     "related": [
       {
-        "hebrew": "מַלְאֲכֵי הַשָּׁרֵת",
-        "meaning": "ministering angels"
+        "example": "מְלָאכָה",
+        "meaning": "work",
+        "type": "jewish",
+        "transliteration": "melacha",
+        "explanation": "the kinds of creative work forbidden on Shabbat"
       },
       {
-        "hebrew": "מְלָאכָה",
-        "meaning": "work"
+        "example": "מַלְאֲכֵי",
+        "meaning": "angels of",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מַלְאֲכֵי הַשָּׁרֵת",
+          "meaning": "ministering angels"
+        },
+        "source": "Shalom Aleichem"
+      },
+      {
+        "example": "מַלְאָךְ",
+        "meaning": "angel",
+        "type": "modern"
+      },
+      {
+        "example": "מְלָאכוּתִי",
+        "meaning": "artificial",
+        "type": "modern"
       }
     ]
   },
@@ -1287,12 +2667,29 @@
     "meaning": "heart",
     "related": [
       {
-        "hebrew": "לֵב",
-        "meaning": "heart"
+        "example": "לֵב",
+        "meaning": "heart",
+        "type": "modern"
       },
       {
-        "hebrew": "לִבֵּנוּ",
-        "meaning": "our heart"
+        "example": "לִבֵּנוּ",
+        "meaning": "our heart",
+        "type": "text",
+        "phrase": {
+          "hebrew": "וְטַהֵר לִבֵּנוּ",
+          "meaning": "and purify our heart"
+        },
+        "source": "Shabbat Amidah"
+      },
+      {
+        "example": "לְבָבִי",
+        "meaning": "cordial",
+        "type": "modern"
+      },
+      {
+        "example": "לִבָּה",
+        "meaning": "heart, core",
+        "type": "modern"
       }
     ]
   },
@@ -1300,12 +2697,24 @@
     "meaning": "to wear, dress",
     "related": [
       {
-        "hebrew": "לְבוּשׁ",
-        "meaning": "garment"
+        "example": "לְבוּשׁ",
+        "meaning": "clothing",
+        "type": "modern"
       },
       {
-        "hebrew": "גֵּאוּת לָבֵשׁ",
-        "meaning": "He is robed in majesty"
+        "example": "לָבֵשׁ",
+        "meaning": "is robed",
+        "type": "text",
+        "phrase": {
+          "hebrew": "גֵּאוּת לָבֵשׁ",
+          "meaning": "is robed in majesty"
+        },
+        "source": "Psalms 93:1"
+      },
+      {
+        "example": "לָבוּשׁ",
+        "meaning": "dressed",
+        "type": "modern"
       }
     ]
   },
@@ -1313,12 +2722,35 @@
     "meaning": "bread; to fight",
     "related": [
       {
-        "hebrew": "מִלְחָמָה",
-        "meaning": "war"
+        "example": "לֶחֶם",
+        "meaning": "bread",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "לֶחֶם מִשְׁנֶה",
+          "meaning": "double bread"
+        },
+        "transliteration": "lechem mishneh",
+        "explanation": "the two loaves on the Shabbat table"
       },
       {
-        "hebrew": "לֶחֶם",
-        "meaning": "bread"
+        "example": "לַחְמָא",
+        "meaning": "bread (Aramaic)",
+        "type": "text",
+        "phrase": {
+          "hebrew": "הָא לַחְמָא עַנְיָא",
+          "meaning": "this is the bread of affliction"
+        },
+        "source": "Passover Haggadah"
+      },
+      {
+        "example": "מִלְחָמָה",
+        "meaning": "war",
+        "type": "modern"
+      },
+      {
+        "example": "לוֹחֵם",
+        "meaning": "fighter",
+        "type": "modern"
       }
     ]
   },
@@ -1326,12 +2758,30 @@
     "meaning": "night",
     "related": [
       {
-        "hebrew": "לֵיל שַׁבָּת",
-        "meaning": "Friday night"
+        "example": "הַלַּיְלָה",
+        "meaning": "the night",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מַה נִּשְׁתַּנָּה הַלַּיְלָה",
+          "meaning": "how is this night different"
+        },
+        "source": "Passover Haggadah"
       },
       {
-        "hebrew": "מַה נִּשְׁתַּנָּה הַלַּיְלָה הַזֶּה",
-        "meaning": "why is this night different"
+        "example": "לֵיל",
+        "meaning": "night of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "תִּקּוּן לֵיל שָׁבוּעוֹת",
+          "meaning": "repair of the night of Shavuot"
+        },
+        "transliteration": "Tikkun Leil Shavuot",
+        "explanation": "the all-night Torah study on Shavuot"
+      },
+      {
+        "example": "לֵילִי",
+        "meaning": "nightly",
+        "type": "modern"
       }
     ]
   },
@@ -1339,12 +2789,24 @@
     "meaning": "to take",
     "related": [
       {
-        "hebrew": "כִּי לֶקַח טוֹב נָתַתִּי לָכֶם",
-        "meaning": "for I have given you good teaching"
+        "example": "לֶקַח",
+        "meaning": "teaching",
+        "type": "text",
+        "phrase": {
+          "hebrew": "לֶקַח טוֹב",
+          "meaning": "good teaching"
+        },
+        "source": "Proverbs 4:2"
       },
       {
-        "hebrew": "לָקַח",
-        "meaning": "he took"
+        "example": "לָקַח",
+        "meaning": "took",
+        "type": "modern"
+      },
+      {
+        "example": "לָקוֹחַ",
+        "meaning": "customer",
+        "type": "modern"
       }
     ]
   },
@@ -1352,8 +2814,26 @@
     "meaning": "very, might",
     "related": [
       {
-        "hebrew": "מְאֹד",
-        "meaning": "very"
+        "example": "מְאֹד",
+        "meaning": "very",
+        "type": "text",
+        "phrase": {
+          "hebrew": "טוֹב מְאֹד",
+          "meaning": "very good"
+        },
+        "source": "Genesis 1:31"
+      },
+      {
+        "example": "בִּמְאֹד",
+        "meaning": "exceedingly",
+        "type": "text",
+        "source": "Genesis 17:2"
+      },
+      {
+        "example": "מְאֹדוֹ",
+        "meaning": "his might",
+        "type": "text",
+        "source": "2 Kings 23:25"
       }
     ]
   },
@@ -1361,12 +2841,35 @@
     "meaning": "water",
     "related": [
       {
-        "hebrew": "מֵימִיָּה",
-        "meaning": "water bottle"
+        "example": "מַיִם",
+        "meaning": "water",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "מַיִם אַחֲרוֹנִים",
+          "meaning": "last water"
+        },
+        "transliteration": "mayim acharonim",
+        "explanation": "washing the fingertips before Grace after Meals"
       },
       {
-        "hebrew": "מֵימִי",
-        "meaning": "watery"
+        "example": "מֵי",
+        "meaning": "waters of",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מֵי מְנֻחוֹת",
+          "meaning": "still waters"
+        },
+        "source": "Psalms 23:2"
+      },
+      {
+        "example": "מֵימִיָּה",
+        "meaning": "canteen",
+        "type": "modern"
+      },
+      {
+        "example": "מֵימִי",
+        "meaning": "watery",
+        "type": "modern"
       }
     ]
   },
@@ -1374,12 +2877,31 @@
     "meaning": "to sell",
     "related": [
       {
-        "hebrew": "מְכִירָה",
-        "meaning": "sale"
+        "example": "מְכִירַת",
+        "meaning": "sale of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "מְכִירַת חָמֵץ",
+          "meaning": "sale of chametz"
+        },
+        "transliteration": "mechirat chametz",
+        "explanation": "selling one's chametz to a non-Jew before Passover"
       },
       {
-        "hebrew": "מוֹכֵר",
-        "meaning": "seller"
+        "example": "מוֹכֵר",
+        "meaning": "seller",
+        "type": "modern"
+      },
+      {
+        "example": "מְכִירָה",
+        "meaning": "sale",
+        "type": "modern"
+      },
+      {
+        "example": "וַיִּמְכְּרוּ",
+        "meaning": "and they sold",
+        "type": "text",
+        "source": "Genesis 37:28"
       }
     ]
   },
@@ -1387,16 +2909,37 @@
     "meaning": "to reign, king",
     "related": [
       {
-        "hebrew": "מֶלֶךְ",
-        "meaning": "king"
+        "example": "מַלְכֵּנוּ",
+        "meaning": "our King",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אָבִינוּ מַלְכֵּנוּ",
+          "meaning": "our Father, our King"
+        },
+        "source": "Avinu Malkeinu"
       },
       {
-        "hebrew": "מַלְכוּת",
-        "meaning": "kingdom"
+        "example": "מֶלֶךְ",
+        "meaning": "king",
+        "type": "modern"
       },
       {
-        "hebrew": "אָבִינוּ מַלְכֵּנוּ",
-        "meaning": "our Father, our King"
+        "example": "מַלְכוּת",
+        "meaning": "kingship",
+        "type": "jewish",
+        "transliteration": "malchut",
+        "explanation": "God's kingship; in Kabbalah, the last of the sefirot"
+      },
+      {
+        "example": "מַלְכָּה",
+        "meaning": "queen",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "מְלַוֵּה מַלְכָּה",
+          "meaning": "escorting the queen"
+        },
+        "transliteration": "melaveh malkah",
+        "explanation": "the meal after Shabbat ends"
       }
     ]
   },
@@ -1404,12 +2947,21 @@
     "meaning": "to find",
     "related": [
       {
-        "hebrew": "מָצָא",
-        "meaning": "he found"
+        "example": "מְצִיאָה",
+        "meaning": "find",
+        "type": "jewish",
+        "transliteration": "metziah",
+        "explanation": "a bargain; a lucky find"
       },
       {
-        "hebrew": "מְצִיאָה",
-        "meaning": "a find, bargain"
+        "example": "מְצִיאוּת",
+        "meaning": "reality",
+        "type": "modern"
+      },
+      {
+        "example": "מָצָא",
+        "meaning": "found",
+        "type": "modern"
       }
     ]
   },
@@ -1417,12 +2969,25 @@
     "meaning": "loins; to wait",
     "related": [
       {
-        "hebrew": "מֹתֶן",
-        "meaning": "waist, hip"
+        "example": "מָתוּן",
+        "meaning": "moderate",
+        "type": "modern"
       },
       {
-        "hebrew": "הַמְתָּנָה",
-        "meaning": "waiting"
+        "example": "הַמְתָּנָה",
+        "meaning": "waiting",
+        "type": "modern"
+      },
+      {
+        "example": "מָתְנַיִם",
+        "meaning": "hips, loins",
+        "type": "modern"
+      },
+      {
+        "example": "מָתְנֵיכֶם",
+        "meaning": "your loins",
+        "type": "text",
+        "source": "Exodus 12:11"
       }
     ]
   },
@@ -1430,12 +2995,26 @@
     "meaning": "to be fitting, beautiful",
     "related": [
       {
-        "hebrew": "נָאֶה",
-        "meaning": "fitting, beautiful"
+        "example": "נָאֶה",
+        "meaning": "fitting",
+        "type": "text",
+        "phrase": {
+          "hebrew": "כִּי לוֹ נָאֶה",
+          "meaning": "for to Him it is fitting"
+        },
+        "source": "Passover Haggadah"
       },
       {
-        "hebrew": "נָאוָה",
-        "meaning": "lovely"
+        "example": "וְנָאוָה",
+        "meaning": "and beautiful",
+        "type": "text",
+        "source": "Song of Songs 1:5"
+      },
+      {
+        "example": "נַאֲוָה",
+        "meaning": "is fitting",
+        "type": "text",
+        "source": "Psalms 93:5"
       }
     ]
   },
@@ -1443,12 +3022,20 @@
     "meaning": "to bark",
     "related": [
       {
-        "hebrew": "נָבַח",
-        "meaning": "he barked"
+        "example": "נְבִיחָה",
+        "meaning": "barking",
+        "type": "modern"
       },
       {
-        "hebrew": "נְבִיחָה",
-        "meaning": "barking"
+        "example": "נָבַח",
+        "meaning": "barked",
+        "type": "modern"
+      },
+      {
+        "example": "לִנְבֹּחַ",
+        "meaning": "to bark",
+        "type": "text",
+        "source": "Isaiah 56:10"
       }
     ]
   },
@@ -1456,12 +3043,24 @@
     "meaning": "to touch; to reach",
     "related": [
       {
-        "hebrew": "הִגִּיעַ",
-        "meaning": "arrived"
+        "example": "הִגִּיעַ",
+        "meaning": "arrived",
+        "type": "modern"
       },
       {
-        "hebrew": "נֶגַע",
-        "meaning": "plague, affliction"
+        "example": "מַגָּע",
+        "meaning": "contact",
+        "type": "modern"
+      },
+      {
+        "example": "נֶגַע",
+        "meaning": "lesion; plague",
+        "type": "modern"
+      },
+      {
+        "example": "נוֹגֵעַ",
+        "meaning": "touching; relevant",
+        "type": "modern"
       }
     ]
   },
@@ -1469,12 +3068,27 @@
     "meaning": "to give freely, to volunteer",
     "related": [
       {
-        "hebrew": "נְדִיבִים",
-        "meaning": "nobles"
+        "example": "נְדָבָה",
+        "meaning": "donation",
+        "type": "jewish",
+        "transliteration": "nedavah",
+        "explanation": "a donation to charity"
       },
       {
-        "hebrew": "נְדָבָה",
-        "meaning": "freewill offering"
+        "example": "נָדִיב",
+        "meaning": "generous",
+        "type": "modern"
+      },
+      {
+        "example": "הִתְנַדְּבוּת",
+        "meaning": "volunteering",
+        "type": "modern"
+      },
+      {
+        "example": "נְדִיבִים",
+        "meaning": "nobles",
+        "type": "text",
+        "source": "Psalms 113:8"
       }
     ]
   },
@@ -1482,12 +3096,28 @@
     "meaning": "to rest",
     "related": [
       {
-        "hebrew": "וַיָּנַח",
-        "meaning": "and He rested"
+        "example": "נַחַת",
+        "meaning": "contentment",
+        "type": "jewish",
+        "transliteration": "nachas",
+        "explanation": "pride and joy, especially from one's children"
       },
       {
-        "hebrew": "מָנוֹחַ",
-        "meaning": "resting place"
+        "example": "נוֹחַ",
+        "meaning": "comfortable",
+        "type": "modern"
+      },
+      {
+        "example": "וַיָּנַח",
+        "meaning": "and rested",
+        "type": "text",
+        "source": "Exodus 20:11"
+      },
+      {
+        "example": "מְנוּחָה",
+        "meaning": "rest",
+        "type": "text",
+        "source": "Menucha V'simcha"
       }
     ]
   },
@@ -1495,12 +3125,20 @@
     "meaning": "to slumber",
     "related": [
       {
-        "hebrew": "הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן",
-        "meaning": "behold, He neither slumbers nor sleeps"
+        "example": "יָנוּם",
+        "meaning": "will slumber",
+        "type": "text",
+        "source": "Psalms 121:4"
       },
       {
-        "hebrew": "נִמְנוּם",
-        "meaning": "nap"
+        "example": "נִמְנוּם",
+        "meaning": "nap",
+        "type": "modern"
+      },
+      {
+        "example": "נִמְנֵם",
+        "meaning": "dozed",
+        "type": "modern"
       }
     ]
   },
@@ -1508,16 +3146,27 @@
     "meaning": "light, lamp; fire",
     "related": [
       {
-        "hebrew": "נֵר שֶׁל חֲנֻכָּה",
-        "meaning": "Chanukah candle"
+        "example": "נֵר",
+        "meaning": "lamp, candle",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "נֵר תָּמִיד",
+          "meaning": "eternal lamp"
+        },
+        "transliteration": "ner tamid",
+        "explanation": "the eternal light above the ark"
       },
       {
-        "hebrew": "מְנוֹרָה",
-        "meaning": "menorah, lamp"
+        "example": "מְנוֹרָה",
+        "meaning": "lamp",
+        "type": "jewish",
+        "transliteration": "menorah",
+        "explanation": "the Temple's seven-branched lamp; also the Chanukah lamp"
       },
       {
-        "hebrew": "נוּרָה",
-        "meaning": "light bulb"
+        "example": "נוּרָה",
+        "meaning": "light bulb",
+        "type": "modern"
       }
     ]
   },
@@ -1525,12 +3174,20 @@
     "meaning": "to plant",
     "related": [
       {
-        "hebrew": "וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ",
-        "meaning": "and planted eternal life within us"
+        "example": "נָטַע",
+        "meaning": "planted",
+        "type": "text",
+        "source": "Blessing after the Torah reading"
       },
       {
-        "hebrew": "נְטִיעָה",
-        "meaning": "planting"
+        "example": "נְטִיעָה",
+        "meaning": "planting",
+        "type": "modern"
+      },
+      {
+        "example": "מַטָּע",
+        "meaning": "orchard",
+        "type": "modern"
       }
     ]
   },
@@ -1538,12 +3195,27 @@
     "meaning": "to test, try",
     "related": [
       {
-        "hebrew": "וְהָאֱלֹהִים נִסָּה אֶת אַבְרָהָם",
-        "meaning": "and God tested Abraham"
+        "example": "נִסָּיוֹן",
+        "meaning": "test",
+        "type": "jewish",
+        "transliteration": "nisayon",
+        "explanation": "a test of faith from God"
       },
       {
-        "hebrew": "לְנַסּוֹת",
-        "meaning": "to try"
+        "example": "נִסָּה",
+        "meaning": "tested",
+        "type": "text",
+        "source": "Genesis 22:1"
+      },
+      {
+        "example": "לְנַסּוֹת",
+        "meaning": "to try",
+        "type": "modern"
+      },
+      {
+        "example": "נִסּוּי",
+        "meaning": "experiment",
+        "type": "modern"
       }
     ]
   },
@@ -1551,12 +3223,27 @@
     "meaning": "banner, sign; miracle",
     "related": [
       {
-        "hebrew": "נֵס גָּדוֹל הָיָה שָׁם",
-        "meaning": "a great miracle happened there"
+        "example": "נֵס",
+        "meaning": "miracle",
+        "type": "jewish",
+        "transliteration": "nes",
+        "explanation": "a miracle; on the dreidel, the first letter of 'a great miracle happened there'"
       },
       {
-        "hebrew": "נִסִּים",
-        "meaning": "miracles"
+        "example": "הַנִּסִּים",
+        "meaning": "the miracles",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "עַל הַנִּסִּים",
+          "meaning": "for the miracles"
+        },
+        "transliteration": "Al Hanissim",
+        "explanation": "the thanksgiving prayer added on Chanukah and Purim"
+      },
+      {
+        "example": "מִתְנוֹסֵס",
+        "meaning": "flying (of a flag)",
+        "type": "modern"
       }
     ]
   },
@@ -1564,16 +3251,24 @@
     "meaning": "youth",
     "related": [
       {
-        "hebrew": "נַעַר הָיִיתִי גַּם זָקַנְתִּי",
-        "meaning": "I was young and have also grown old"
+        "example": "נַעַר",
+        "meaning": "young man",
+        "type": "text",
+        "phrase": {
+          "hebrew": "נַעַר הָיִיתִי",
+          "meaning": "I was young"
+        },
+        "source": "Psalms 37:25"
       },
       {
-        "hebrew": "נַעַר",
-        "meaning": "boy, youth"
+        "example": "נְעוּרִים",
+        "meaning": "youth",
+        "type": "modern"
       },
       {
-        "hebrew": "נְעוּרִים",
-        "meaning": "youth"
+        "example": "נַעֲרָה",
+        "meaning": "girl",
+        "type": "modern"
       }
     ]
   },
@@ -1581,12 +3276,27 @@
     "meaning": "soul, life; to rest",
     "related": [
       {
-        "hebrew": "נֶפֶשׁ",
-        "meaning": "soul, life"
+        "example": "נֶפֶשׁ",
+        "meaning": "soul",
+        "type": "jewish",
+        "transliteration": "nefesh",
+        "explanation": "the soul; also a person"
       },
       {
-        "hebrew": "וַיִּנָּפַשׁ",
-        "meaning": "and He was refreshed"
+        "example": "וַיִּנָּפַשׁ",
+        "meaning": "and was refreshed",
+        "type": "text",
+        "source": "Exodus 31:17"
+      },
+      {
+        "example": "נֹפֶשׁ",
+        "meaning": "vacation",
+        "type": "modern"
+      },
+      {
+        "example": "נַפְשִׁי",
+        "meaning": "mental, emotional",
+        "type": "modern"
       }
     ]
   },
@@ -1594,16 +3304,29 @@
     "meaning": "to lift, carry",
     "related": [
       {
-        "hebrew": "נָשִׂיא",
-        "meaning": "prince, leader"
+        "example": "יִשָּׂא",
+        "meaning": "may he lift",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יִשָּׂא יְיָ פָּנָיו",
+          "meaning": "may the Lord lift his face"
+        },
+        "source": "Numbers 6:26"
       },
       {
-        "hebrew": "יִשָּׂא יְיָ פָּנָיו",
-        "meaning": "may the LORD lift His face"
+        "example": "נָשִׂיא",
+        "meaning": "president",
+        "type": "modern"
       },
       {
-        "hebrew": "נוֹשֵׂא",
-        "meaning": "subject; carrying"
+        "example": "נִשּׂוּאִים",
+        "meaning": "marriage",
+        "type": "modern"
+      },
+      {
+        "example": "נוֹשֵׂא",
+        "meaning": "subject, topic",
+        "type": "modern"
       }
     ]
   },
@@ -1611,12 +3334,31 @@
     "meaning": "to breathe",
     "related": [
       {
-        "hebrew": "נְשָׁמָה",
-        "meaning": "soul"
+        "example": "נְשָׁמָה",
+        "meaning": "soul",
+        "type": "jewish",
+        "transliteration": "neshamah",
+        "explanation": "the soul"
       },
       {
-        "hebrew": "נְשִׁימָה",
-        "meaning": "breathing"
+        "example": "נִשְׁמַת",
+        "meaning": "the soul of",
+        "type": "text",
+        "phrase": {
+          "hebrew": "נִשְׁמַת כָּל חַי",
+          "meaning": "the soul of every living being"
+        },
+        "source": "Nishmat"
+      },
+      {
+        "example": "נְשִׁימָה",
+        "meaning": "breath",
+        "type": "modern"
+      },
+      {
+        "example": "נָשַׁם",
+        "meaning": "breathed",
+        "type": "modern"
       }
     ]
   },
@@ -1624,16 +3366,41 @@
     "meaning": "to give",
     "related": [
       {
-        "hebrew": "נוֹתֵן הַתּוֹרָה",
-        "meaning": "Giver of the Torah"
+        "example": "מַתַּן",
+        "meaning": "giving of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "מַתַּן תּוֹרָה",
+          "meaning": "giving of the Torah"
+        },
+        "transliteration": "Matan Torah",
+        "explanation": "the giving of the Torah at Sinai"
       },
       {
-        "hebrew": "מַתָּנָה",
-        "meaning": "gift"
+        "example": "מַתְּנוֹת",
+        "meaning": "gifts of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "מַתְּנוֹת לָאֶבְיוֹנִים",
+          "meaning": "gifts to the poor"
+        },
+        "transliteration": "matanot la'evyonim",
+        "explanation": "gifts to the poor on Purim"
       },
       {
-        "hebrew": "מַתַּן תּוֹרָה",
-        "meaning": "the giving of the Torah"
+        "example": "נוֹתֵן",
+        "meaning": "giver of",
+        "type": "text",
+        "phrase": {
+          "hebrew": "נוֹתֵן הַתּוֹרָה",
+          "meaning": "giver of the Torah"
+        },
+        "source": "Blessing over the Torah"
+      },
+      {
+        "example": "מַתָּנָה",
+        "meaning": "gift",
+        "type": "modern"
       }
     ]
   },
@@ -1641,12 +3408,28 @@
     "meaning": "to release, permit; to leap",
     "related": [
       {
-        "hebrew": "מֻתָּר",
-        "meaning": "permitted"
+        "example": "מֻתָּר",
+        "meaning": "permitted",
+        "type": "jewish",
+        "transliteration": "mutar",
+        "explanation": "permitted by Jewish law"
       },
       {
-        "hebrew": "הֶתֵּר",
-        "meaning": "permission"
+        "example": "הֶתֵּר",
+        "meaning": "permission",
+        "type": "jewish",
+        "transliteration": "heter",
+        "explanation": "a rabbinic permission or leniency"
+      },
+      {
+        "example": "מַתִּיר",
+        "meaning": "frees",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מַתִּיר אֲסוּרִים",
+          "meaning": "frees the bound"
+        },
+        "source": "Amidah, Gevurot"
       }
     ]
   },
@@ -1654,8 +3437,21 @@
     "meaning": "treasure, special quality",
     "related": [
       {
-        "hebrew": "עַם סְגֻלָּה",
-        "meaning": "treasured people"
+        "example": "סְגֻלָּה",
+        "meaning": "treasure; special quality",
+        "type": "jewish",
+        "transliteration": "segulah",
+        "explanation": "a charm or practice believed to bring blessing"
+      },
+      {
+        "example": "מְסֻגָּל",
+        "meaning": "capable",
+        "type": "modern"
+      },
+      {
+        "example": "הִסְתַּגְּלוּת",
+        "meaning": "adaptation",
+        "type": "modern"
       }
     ]
   },
@@ -1663,12 +3459,19 @@
     "meaning": "to trade, go around",
     "related": [
       {
-        "hebrew": "סְחוֹרָה",
-        "meaning": "merchandise"
+        "example": "סְחוֹרָה",
+        "meaning": "merchandise",
+        "type": "modern"
       },
       {
-        "hebrew": "מִסְחָר",
-        "meaning": "commerce"
+        "example": "מִסְחָר",
+        "meaning": "commerce",
+        "type": "modern"
+      },
+      {
+        "example": "מִסְחָרִי",
+        "meaning": "commercial",
+        "type": "modern"
       }
     ]
   },
@@ -1676,16 +3479,31 @@
     "meaning": "to work, serve",
     "related": [
       {
-        "hebrew": "עֲבוֹדָה",
-        "meaning": "service, worship"
+        "example": "עֲבָדִים",
+        "meaning": "slaves",
+        "type": "text",
+        "phrase": {
+          "hebrew": "עֲבָדִים הָיִינוּ",
+          "meaning": "we were slaves"
+        },
+        "source": "Passover Haggadah"
       },
       {
-        "hebrew": "עֲבָדִים הָיִינוּ",
-        "meaning": "we were slaves"
+        "example": "עֲבוֹדָה",
+        "meaning": "service",
+        "type": "jewish",
+        "transliteration": "avodah",
+        "explanation": "the Temple service; the service of God in prayer and in life"
       },
       {
-        "hebrew": "עֶבֶד",
-        "meaning": "slave, servant"
+        "example": "עֶבֶד",
+        "meaning": "slave",
+        "type": "modern"
+      },
+      {
+        "example": "עוֹבֵד",
+        "meaning": "worker",
+        "type": "modern"
       }
     ]
   },
@@ -1693,16 +3511,26 @@
     "meaning": "to pass, cross; to transgress",
     "related": [
       {
-        "hebrew": "עֲבֵרָה",
-        "meaning": "transgression"
+        "example": "עֲבֵרָה",
+        "meaning": "transgression",
+        "type": "jewish",
+        "transliteration": "aveirah",
+        "explanation": "a sin"
       },
       {
-        "hebrew": "וּמַעֲבִיר יוֹם וּמֵבִיא לָיְלָה",
-        "meaning": "and makes day pass and brings night"
+        "example": "עִבְרִית",
+        "meaning": "Hebrew",
+        "type": "modern"
       },
       {
-        "hebrew": "עִבְרִי",
-        "meaning": "Hebrew"
+        "example": "עָבָר",
+        "meaning": "past",
+        "type": "modern"
+      },
+      {
+        "example": "מַעֲבָר",
+        "meaning": "passage",
+        "type": "modern"
       }
     ]
   },
@@ -1710,16 +3538,25 @@
     "meaning": "to testify; still, again; until, ever",
     "related": [
       {
-        "hebrew": "עֵדֹתֶיךָ",
-        "meaning": "Your testimonies"
+        "example": "עֵדוּת",
+        "meaning": "testimony",
+        "type": "text",
+        "source": "Psalms 19:8"
       },
       {
-        "hebrew": "עֵד",
-        "meaning": "witness"
+        "example": "עֵד",
+        "meaning": "witness",
+        "type": "modern"
       },
       {
-        "hebrew": "עוֹד",
-        "meaning": "still, again, more"
+        "example": "עוֹד",
+        "meaning": "more, still",
+        "type": "modern"
+      },
+      {
+        "example": "תְּעוּדָה",
+        "meaning": "certificate",
+        "type": "modern"
       }
     ]
   },
@@ -1727,12 +3564,30 @@
     "meaning": "to twist, do wrong",
     "related": [
       {
-        "hebrew": "וְהוּא רַחוּם יְכַפֵּר עָוֹן",
-        "meaning": "and He, being merciful, forgives iniquity"
+        "example": "עָוֹן",
+        "meaning": "iniquity",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יְכַפֵּר עָוֹן",
+          "meaning": "forgives iniquity"
+        },
+        "source": "Psalms 78:38"
       },
       {
-        "hebrew": "עֲוֹנוֹת",
-        "meaning": "iniquities"
+        "example": "הֶעֱוִינוּ",
+        "meaning": "we have done wrong",
+        "type": "text",
+        "source": "Ashamnu"
+      },
+      {
+        "example": "עִוּוּת",
+        "meaning": "distortion",
+        "type": "modern"
+      },
+      {
+        "example": "מְעֻוָּת",
+        "meaning": "distorted",
+        "type": "modern"
       }
     ]
   },
@@ -1740,16 +3595,25 @@
     "meaning": "blind; to awaken; skin",
     "related": [
       {
-        "hebrew": "עִוֵּר",
-        "meaning": "blind"
+        "example": "הִתְעוֹרְרִי",
+        "meaning": "wake up",
+        "type": "text",
+        "source": "Lecha Dodi"
       },
       {
-        "hebrew": "הִתְעוֹרְרִי",
-        "meaning": "awaken!"
+        "example": "עִוֵּר",
+        "meaning": "blind",
+        "type": "modern"
       },
       {
-        "hebrew": "עוֹר",
-        "meaning": "skin"
+        "example": "עוֹר",
+        "meaning": "skin",
+        "type": "modern"
+      },
+      {
+        "example": "הִתְעוֹרְרוּת",
+        "meaning": "awakening",
+        "type": "modern"
       }
     ]
   },
@@ -1757,16 +3621,30 @@
     "meaning": "to be strong",
     "related": [
       {
-        "hebrew": "עֹז",
-        "meaning": "strength"
+        "example": "עֹז",
+        "meaning": "strength",
+        "type": "text",
+        "source": "Psalms 29:11"
       },
       {
-        "hebrew": "יְיָ עֹז לְעַמּוֹ יִתֵּן",
-        "meaning": "the LORD will give strength to His people"
+        "example": "מָעוֹז",
+        "meaning": "stronghold",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מָעוֹז צוּר",
+          "meaning": "stronghold, rock"
+        },
+        "source": "Maoz Tsur"
       },
       {
-        "hebrew": "עַז",
-        "meaning": "strong, fierce"
+        "example": "עַז",
+        "meaning": "strong, fierce",
+        "type": "modern"
+      },
+      {
+        "example": "עִזּוּז",
+        "meaning": "might",
+        "type": "modern"
       }
     ]
   },
@@ -1774,12 +3652,21 @@
     "meaning": "to crown, surround",
     "related": [
       {
-        "hebrew": "עֲטָרָה",
-        "meaning": "crown"
+        "example": "עֲטָרָה",
+        "meaning": "crown",
+        "type": "jewish",
+        "transliteration": "atarah",
+        "explanation": "the decorated neckband of a tallit"
       },
       {
-        "hebrew": "מְעֻטָּר",
-        "meaning": "decorated"
+        "example": "מְעֻטָּר",
+        "meaning": "decorated",
+        "type": "modern"
+      },
+      {
+        "example": "עִטּוּר",
+        "meaning": "decoration",
+        "type": "modern"
       }
     ]
   },
@@ -1787,16 +3674,35 @@
     "meaning": "eye; spring",
     "related": [
       {
-        "hebrew": "עַיִן",
-        "meaning": "eye"
+        "example": "עַיִן",
+        "meaning": "eye",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "עַיִן הָרָע",
+          "meaning": "the evil eye"
+        },
+        "transliteration": "ayin hara",
+        "explanation": "the evil eye"
       },
       {
-        "hebrew": "וְתֶחֱזֶינָה עֵינֵינוּ",
-        "meaning": "may our eyes behold"
+        "example": "עֵינֵינוּ",
+        "meaning": "our eyes",
+        "type": "text",
+        "phrase": {
+          "hebrew": "וְתֶחֱזֶינָה עֵינֵינוּ",
+          "meaning": "may our eyes behold"
+        },
+        "source": "Amidah, Avodah"
       },
       {
-        "hebrew": "מַעְיָן",
-        "meaning": "spring"
+        "example": "מַעְיָן",
+        "meaning": "spring",
+        "type": "modern"
+      },
+      {
+        "example": "עִיּוּן",
+        "meaning": "study, contemplation",
+        "type": "modern"
       }
     ]
   },
@@ -1804,16 +3710,36 @@
     "meaning": "to go up",
     "related": [
       {
-        "hebrew": "אֵל עֶלְיוֹן",
-        "meaning": "God Most High"
+        "example": "עֲלִיָּה",
+        "meaning": "going up",
+        "type": "jewish",
+        "transliteration": "aliyah",
+        "explanation": "being called up to the Torah; also moving to Israel"
       },
       {
-        "hebrew": "עֲלִיָּה",
-        "meaning": "going up; being called to the Torah"
+        "example": "עָלֵינוּ",
+        "meaning": "upon us",
+        "type": "text",
+        "phrase": {
+          "hebrew": "עָלֵינוּ לְשַׁבֵּחַ",
+          "meaning": "it is upon us to praise"
+        },
+        "source": "Aleinu"
       },
       {
-        "hebrew": "לְמַעְלָה",
-        "meaning": "above"
+        "example": "עֶלְיוֹן",
+        "meaning": "Most High",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אֵל עֶלְיוֹן",
+          "meaning": "God Most High"
+        },
+        "source": "Amidah, Avot"
+      },
+      {
+        "example": "לְמַעְלָה",
+        "meaning": "up, above",
+        "type": "modern"
       }
     ]
   },
@@ -1821,12 +3747,30 @@
     "meaning": "eternity; to be hidden",
     "related": [
       {
-        "hebrew": "מֶלֶךְ הָעוֹלָם",
-        "meaning": "King of the universe"
+        "example": "עוֹלָם",
+        "meaning": "world",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "רִבּוֹנוֹ שֶׁל עוֹלָם",
+          "meaning": "Master of the world"
+        },
+        "transliteration": "Ribbono shel Olam",
+        "explanation": "Master of the World: an address to God"
       },
       {
-        "hebrew": "לְעוֹלָם",
-        "meaning": "forever"
+        "example": "עוֹלָמִי",
+        "meaning": "worldwide",
+        "type": "modern"
+      },
+      {
+        "example": "נֶעְלָם",
+        "meaning": "hidden, vanished",
+        "type": "modern"
+      },
+      {
+        "example": "תַּעֲלוּמָה",
+        "meaning": "mystery",
+        "type": "modern"
       }
     ]
   },
@@ -1834,12 +3778,28 @@
     "meaning": "to stand",
     "related": [
       {
-        "hebrew": "עֲמִידָה",
-        "meaning": "the Amidah prayer"
+        "example": "עֲמִידָה",
+        "meaning": "standing",
+        "type": "jewish",
+        "transliteration": "Amidah",
+        "explanation": "the standing prayer at the heart of each service"
       },
       {
-        "hebrew": "עוֹמֵד",
-        "meaning": "standing"
+        "example": "עַמּוּד",
+        "meaning": "pillar",
+        "type": "jewish",
+        "transliteration": "amud",
+        "explanation": "the prayer leader's stand; also a page of Talmud"
+      },
+      {
+        "example": "עוֹמֵד",
+        "meaning": "stands",
+        "type": "modern"
+      },
+      {
+        "example": "מַעֲמָד",
+        "meaning": "status; occasion",
+        "type": "modern"
       }
     ]
   },
@@ -1847,12 +3807,35 @@
     "meaning": "people, nation; with",
     "related": [
       {
-        "hebrew": "עַמְּךָ יִשְׂרָאֵל",
-        "meaning": "Your people Israel"
+        "example": "עַם",
+        "meaning": "people",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "עַם יִשְׂרָאֵל",
+          "meaning": "the people of Israel"
+        },
+        "transliteration": "Am Yisrael",
+        "explanation": "the Jewish people"
       },
       {
-        "hebrew": "עַמִּים",
-        "meaning": "nations"
+        "example": "עַמְּךָ",
+        "meaning": "your people",
+        "type": "text",
+        "phrase": {
+          "hebrew": "עַמְּךָ יִשְׂרָאֵל",
+          "meaning": "your people Israel"
+        },
+        "source": "Amidah, Shalom"
+      },
+      {
+        "example": "עַמִּים",
+        "meaning": "peoples",
+        "type": "modern"
+      },
+      {
+        "example": "עֲמָמִי",
+        "meaning": "folk, popular",
+        "type": "modern"
       }
     ]
   },
@@ -1860,25 +3843,60 @@
     "meaning": "pleasure, delight",
     "related": [
       {
-        "hebrew": "מְעַנְּגֶיהָ",
-        "meaning": "those who delight in it"
+        "example": "עֹנֶג",
+        "meaning": "delight",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "עֹנֶג שַׁבָּת",
+          "meaning": "delight of Shabbat"
+        },
+        "transliteration": "Oneg Shabbat",
+        "explanation": "the delight of Shabbat; a Friday night gathering with refreshments"
       },
       {
-        "hebrew": "עֹנֶג",
-        "meaning": "delight"
+        "example": "תַּעֲנוּג",
+        "meaning": "pleasure",
+        "type": "modern"
+      },
+      {
+        "example": "מְעַנְּגֶיהָ",
+        "meaning": "those who delight in it",
+        "type": "text",
+        "source": "Shabbat Musaf"
+      },
+      {
+        "example": "מְעֻנָּג",
+        "meaning": "pampered",
+        "type": "modern"
       }
     ]
   },
   "ע-נ-ה": {
-    "meaning": "to answer",
+    "meaning": "to answer; to afflict",
     "related": [
       {
-        "hebrew": "עֲנֵנוּ",
-        "meaning": "answer us"
+        "example": "עֲנֵנוּ",
+        "meaning": "answer us",
+        "type": "jewish",
+        "transliteration": "Aneinu",
+        "explanation": "the prayer added on fast days"
       },
       {
-        "hebrew": "תַּעֲנִית",
-        "meaning": "fast day"
+        "example": "תַּעֲנִית",
+        "meaning": "fast",
+        "type": "jewish",
+        "transliteration": "taanit",
+        "explanation": "a fast day"
+      },
+      {
+        "example": "מַעֲנֶה",
+        "meaning": "response",
+        "type": "modern"
+      },
+      {
+        "example": "עוֹנֶה",
+        "meaning": "answers",
+        "type": "modern"
       }
     ]
   },
@@ -1886,12 +3904,25 @@
     "meaning": "heel; to follow",
     "related": [
       {
-        "hebrew": "עָקֵב",
-        "meaning": "heel"
+        "example": "עָקֵב",
+        "meaning": "heel",
+        "type": "modern"
       },
       {
-        "hebrew": "עֵקֶב",
-        "meaning": "because (the Torah portion Eikev)"
+        "example": "עִקְבוֹת",
+        "meaning": "footsteps, tracks",
+        "type": "modern"
+      },
+      {
+        "example": "עֵקֶב",
+        "meaning": "because",
+        "type": "text",
+        "source": "Deuteronomy 7:12"
+      },
+      {
+        "example": "מַעֲקָב",
+        "meaning": "follow-up",
+        "type": "modern"
       }
     ]
   },
@@ -1899,16 +3930,19 @@
     "meaning": "naked; cunning; to heap up",
     "related": [
       {
-        "hebrew": "עֵירֹם",
-        "meaning": "naked"
+        "example": "עֲרֵמָה",
+        "meaning": "heap",
+        "type": "modern"
       },
       {
-        "hebrew": "עָרוּם",
-        "meaning": "cunning"
+        "example": "עָרוּם",
+        "meaning": "cunning",
+        "type": "modern"
       },
       {
-        "hebrew": "עֲרֵמָה",
-        "meaning": "heap"
+        "example": "עֵירֹם",
+        "meaning": "naked",
+        "type": "modern"
       }
     ]
   },
@@ -1916,12 +3950,20 @@
     "meaning": "to be in awe, to be mighty",
     "related": [
       {
-        "hebrew": "נַעֲרָץ",
-        "meaning": "revered"
+        "example": "הַעֲרָצָה",
+        "meaning": "admiration",
+        "type": "modern"
       },
       {
-        "hebrew": "עָרִיץ",
-        "meaning": "tyrant"
+        "example": "עָרִיץ",
+        "meaning": "tyrant",
+        "type": "modern"
+      },
+      {
+        "example": "נַעֲרָץ",
+        "meaning": "revered",
+        "type": "text",
+        "source": "Psalms 89:8"
       }
     ]
   },
@@ -1929,16 +3971,42 @@
     "meaning": "to do, make",
     "related": [
       {
-        "hebrew": "עֹשֶׂה שָׁלוֹם",
-        "meaning": "Who makes peace"
+        "example": "עֹשֶׂה",
+        "meaning": "makes",
+        "type": "text",
+        "phrase": {
+          "hebrew": "עֹשֶׂה שָׁלוֹם",
+          "meaning": "who makes peace"
+        },
+        "source": "Kaddish"
       },
       {
-        "hebrew": "מַעֲשֶׂה",
-        "meaning": "deed"
+        "example": "נַעֲשֶׂה",
+        "meaning": "we will do",
+        "type": "text",
+        "phrase": {
+          "hebrew": "נַעֲשֶׂה וְנִשְׁמָע",
+          "meaning": "we will do and we will listen"
+        },
+        "source": "Exodus 24:7"
       },
       {
-        "hebrew": "מַעֲשֵׂה בְרֵאשִׁית",
-        "meaning": "the work of creation"
+        "example": "מַעֲשֶׂה",
+        "meaning": "deed; story",
+        "type": "jewish",
+        "transliteration": "maaseh",
+        "explanation": "a story, often with a moral"
+      },
+      {
+        "example": "עֲשֵׂה",
+        "meaning": "do",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "מִצְוַת עֲשֵׂה",
+          "meaning": "commandment of 'do'"
+        },
+        "transliteration": "mitzvat aseh",
+        "explanation": "a positive commandment"
       }
     ]
   },
@@ -1946,12 +4014,25 @@
     "meaning": "time",
     "related": [
       {
-        "hebrew": "עֵת",
-        "meaning": "time"
+        "example": "עַתָּה",
+        "meaning": "now",
+        "type": "modern"
       },
       {
-        "hebrew": "עִתּוֹן",
-        "meaning": "newspaper"
+        "example": "עִתּוֹן",
+        "meaning": "newspaper",
+        "type": "modern"
+      },
+      {
+        "example": "עֵת",
+        "meaning": "time",
+        "type": "text",
+        "source": "Ecclesiastes 3:1"
+      },
+      {
+        "example": "עִתִּי",
+        "meaning": "periodic",
+        "type": "modern"
       }
     ]
   },
@@ -1959,16 +4040,31 @@
     "meaning": "to glorify, beautify",
     "related": [
       {
-        "hebrew": "תִּפְאֶרֶת",
-        "meaning": "glory, splendor"
+        "example": "וְיִתְפָּאַר",
+        "meaning": "and may it be glorified",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר",
+          "meaning": "blessed, praised and glorified"
+        },
+        "source": "Kaddish"
       },
       {
-        "hebrew": "פְּאֵר",
-        "meaning": "splendor"
+        "example": "תִּפְאֶרֶת",
+        "meaning": "beauty",
+        "type": "jewish",
+        "transliteration": "tiferet",
+        "explanation": "beauty; in Kabbalah, the sefirah of harmony"
       },
       {
-        "hebrew": "מְפֹאָר",
-        "meaning": "magnificent"
+        "example": "מְפֹאָר",
+        "meaning": "magnificent",
+        "type": "modern"
+      },
+      {
+        "example": "פְּאֵר",
+        "meaning": "glory",
+        "type": "modern"
       }
     ]
   },
@@ -1976,12 +4072,25 @@
     "meaning": "to fear",
     "related": [
       {
-        "hebrew": "פַּחַד",
-        "meaning": "fear"
+        "example": "פַּחַד",
+        "meaning": "fear",
+        "type": "modern"
       },
       {
-        "hebrew": "פַּחַד יִצְחָק",
-        "meaning": "the Fear of Isaac"
+        "example": "מַפְחִיד",
+        "meaning": "scary",
+        "type": "modern"
+      },
+      {
+        "example": "פַּחְדָן",
+        "meaning": "coward",
+        "type": "modern"
+      },
+      {
+        "example": "מִפַּחַד",
+        "meaning": "of the terror",
+        "type": "text",
+        "source": "Psalms 91:5"
       }
     ]
   },
@@ -1989,16 +4098,24 @@
     "meaning": "wonder, to be wondrous",
     "related": [
       {
-        "hebrew": "פֶּלֶא",
-        "meaning": "wonder"
+        "example": "וּמַפְלִיא",
+        "meaning": "and acts wondrously",
+        "type": "text",
+        "phrase": {
+          "hebrew": "וּמַפְלִיא לַעֲשׂוֹת",
+          "meaning": "and acts wondrously"
+        },
+        "source": "Asher Yatzar"
       },
       {
-        "hebrew": "מַפְלִיא לַעֲשׂוֹת",
-        "meaning": "Who acts wondrously"
+        "example": "נִפְלָא",
+        "meaning": "wonderful",
+        "type": "modern"
       },
       {
-        "hebrew": "נִפְלָא",
-        "meaning": "wonderful"
+        "example": "פֶּלֶא",
+        "meaning": "wonder",
+        "type": "modern"
       }
     ]
   },
@@ -2006,12 +4123,28 @@
     "meaning": "to pray; to judge",
     "related": [
       {
-        "hebrew": "תְּפִלָּה",
-        "meaning": "prayer"
+        "example": "תְּפִלִּין",
+        "meaning": "phylacteries",
+        "type": "jewish",
+        "transliteration": "tefillin",
+        "explanation": "the leather boxes with Torah passages bound on the arm and head for morning prayer"
       },
       {
-        "hebrew": "לְהִתְפַּלֵּל",
-        "meaning": "to pray"
+        "example": "תְּפִלָּה",
+        "meaning": "prayer",
+        "type": "jewish",
+        "transliteration": "tefillah",
+        "explanation": "prayer"
+      },
+      {
+        "example": "לְהִתְפַּלֵּל",
+        "meaning": "to pray",
+        "type": "modern"
+      },
+      {
+        "example": "פְּלִילִי",
+        "meaning": "criminal",
+        "type": "modern"
       }
     ]
   },
@@ -2019,16 +4152,35 @@
     "meaning": "to turn; face",
     "related": [
       {
-        "hebrew": "פָּנִים",
-        "meaning": "face"
+        "example": "פָּנִים",
+        "meaning": "face",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "קַבָּלַת פָּנִים",
+          "meaning": "receiving of faces"
+        },
+        "transliteration": "kabbalat panim",
+        "explanation": "the reception for the bride and groom before the wedding ceremony"
       },
       {
-        "hebrew": "יָאֵר יְיָ פָּנָיו אֵלֶיךָ",
-        "meaning": "may the LORD make His face shine upon you"
+        "example": "פָּנָיו",
+        "meaning": "his face",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יָאֵר יְיָ פָּנָיו",
+          "meaning": "may the Lord shine his face"
+        },
+        "source": "Numbers 6:25"
       },
       {
-        "hebrew": "לִפְנֵי",
-        "meaning": "before"
+        "example": "פְּנִיָּה",
+        "meaning": "turn; appeal",
+        "type": "modern"
+      },
+      {
+        "example": "פְּנִימִי",
+        "meaning": "inner",
+        "type": "modern"
       }
     ]
   },
@@ -2036,8 +4188,20 @@
     "meaning": "pearl",
     "related": [
       {
-        "hebrew": "פְּנִינָה",
-        "meaning": "pearl; Peninah"
+        "example": "פְּנִינָה",
+        "meaning": "pearl",
+        "type": "modern"
+      },
+      {
+        "example": "פְּנִנָּה",
+        "meaning": "Peninnah (a name)",
+        "type": "text",
+        "source": "1 Samuel 1:2"
+      },
+      {
+        "example": "פְּנִינִים",
+        "meaning": "pearls",
+        "type": "modern"
       }
     ]
   },
@@ -2045,12 +4209,35 @@
     "meaning": "to open (the eyes)",
     "related": [
       {
-        "hebrew": "פִּקֵּחַ",
-        "meaning": "clever; sighted"
+        "example": "פִּקּוּחַ",
+        "meaning": "saving",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "פִּקּוּחַ נֶפֶשׁ",
+          "meaning": "saving of a life"
+        },
+        "transliteration": "pikuach nefesh",
+        "explanation": "saving a life, which overrides almost every commandment"
       },
       {
-        "hebrew": "פִּקּוּחַ נֶפֶשׁ",
-        "meaning": "saving a life"
+        "example": "פִּקֵּחַ",
+        "meaning": "clever",
+        "type": "modern"
+      },
+      {
+        "example": "פַּקָּח",
+        "meaning": "inspector",
+        "type": "modern"
+      },
+      {
+        "example": "פּוֹקֵחַ",
+        "meaning": "opens (the eyes)",
+        "type": "text",
+        "phrase": {
+          "hebrew": "פּוֹקֵחַ עִוְרִים",
+          "meaning": "opens the eyes of the blind"
+        },
+        "source": "Birkot HaShachar"
       }
     ]
   },
@@ -2058,12 +4245,35 @@
     "meaning": "to bear fruit",
     "related": [
       {
-        "hebrew": "בּוֹרֵא פְּרִי הַגָּפֶן",
-        "meaning": "Who creates the fruit of the vine"
+        "example": "פְּרִי",
+        "meaning": "fruit",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "פְּרִי הָעֵץ",
+          "meaning": "fruit of the tree"
+        },
+        "transliteration": "borei pri ha'etz",
+        "explanation": "the blessing over fruit of trees"
       },
       {
-        "hebrew": "פְּרוּ וּרְבוּ",
-        "meaning": "be fruitful and multiply"
+        "example": "פְּרוּ",
+        "meaning": "be fruitful",
+        "type": "text",
+        "phrase": {
+          "hebrew": "פְּרוּ וּרְבוּ",
+          "meaning": "be fruitful and multiply"
+        },
+        "source": "Genesis 1:28"
+      },
+      {
+        "example": "פֵּרוֹת",
+        "meaning": "fruits",
+        "type": "modern"
+      },
+      {
+        "example": "פּוֹרֶה",
+        "meaning": "fertile, productive",
+        "type": "modern"
       }
     ]
   },
@@ -2071,12 +4281,25 @@
     "meaning": "to break off, take apart; to rescue",
     "related": [
       {
-        "hebrew": "פִּרְקֵי אָבוֹת",
-        "meaning": "Chapters of the Fathers"
+        "example": "פִּרְקֵי",
+        "meaning": "chapters of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "פִּרְקֵי אָבוֹת",
+          "meaning": "chapters of the fathers"
+        },
+        "transliteration": "Pirkei Avot",
+        "explanation": "the Mishnah's ethical teachings, studied on summer Shabbat afternoons"
       },
       {
-        "hebrew": "פֶּרֶק",
-        "meaning": "chapter"
+        "example": "פֶּרֶק",
+        "meaning": "chapter",
+        "type": "modern"
+      },
+      {
+        "example": "פֵּרוּק",
+        "meaning": "dismantling",
+        "type": "modern"
       }
     ]
   },
@@ -2084,8 +4307,21 @@
     "meaning": "flax",
     "related": [
       {
-        "hebrew": "פִּשְׁתָּן",
-        "meaning": "flax, linen"
+        "example": "פִּשְׁתָּן",
+        "meaning": "flax, linen",
+        "type": "modern"
+      },
+      {
+        "example": "פִּשְׁתָּה",
+        "meaning": "flax; wick",
+        "type": "text",
+        "source": "Isaiah 42:3"
+      },
+      {
+        "example": "בְּפִשְׁתֵּי",
+        "meaning": "in stalks of flax",
+        "type": "text",
+        "source": "Joshua 2:6"
       }
     ]
   },
@@ -2093,12 +4329,24 @@
     "meaning": "army, host",
     "related": [
       {
-        "hebrew": "צְבָאוֹת",
-        "meaning": "hosts"
+        "example": "צְבָאוֹת",
+        "meaning": "hosts",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יְיָ צְבָאוֹת",
+          "meaning": "Lord of hosts"
+        },
+        "source": "Isaiah 6:3"
       },
       {
-        "hebrew": "צָבָא",
-        "meaning": "army"
+        "example": "צָבָא",
+        "meaning": "army",
+        "type": "modern"
+      },
+      {
+        "example": "צְבָאִי",
+        "meaning": "military",
+        "type": "modern"
       }
     ]
   },
@@ -2106,12 +4354,32 @@
     "meaning": "to command",
     "related": [
       {
-        "hebrew": "בְּמִצְוֹתָיו",
-        "meaning": "with His commandments"
+        "example": "מִצְוָה",
+        "meaning": "commandment",
+        "type": "jewish",
+        "transliteration": "mitzvah",
+        "explanation": "a commandment; also any good deed"
       },
       {
-        "hebrew": "וְצִוָּנוּ",
-        "meaning": "and commanded us"
+        "example": "צִוָּה",
+        "meaning": "commanded",
+        "type": "text",
+        "source": "Deuteronomy 33:4"
+      },
+      {
+        "example": "וְצִוָּנוּ",
+        "meaning": "and commanded us",
+        "type": "text",
+        "phrase": {
+          "hebrew": "בְּמִצְוֹתָיו וְצִוָּנוּ",
+          "meaning": "with his commandments and commanded us"
+        },
+        "source": "Chanukah Candle Blessings"
+      },
+      {
+        "example": "צַו",
+        "meaning": "order, decree",
+        "type": "modern"
       }
     ]
   },
@@ -2119,12 +4387,24 @@
     "meaning": "rock; to shape",
     "related": [
       {
-        "hebrew": "צוּר יִשְׂרָאֵל",
-        "meaning": "Rock of Israel"
+        "example": "צוּר",
+        "meaning": "rock",
+        "type": "text",
+        "phrase": {
+          "hebrew": "צוּר יִשְׂרָאֵל",
+          "meaning": "Rock of Israel"
+        },
+        "source": "Ga'al Yisrael"
       },
       {
-        "hebrew": "צוּרָה",
-        "meaning": "shape, form"
+        "example": "צוּרָה",
+        "meaning": "shape, form",
+        "type": "modern"
+      },
+      {
+        "example": "תְּצוּרָה",
+        "meaning": "formation",
+        "type": "modern"
       }
     ]
   },
@@ -2132,12 +4412,26 @@
     "meaning": "to laugh",
     "related": [
       {
-        "hebrew": "צְחוֹק",
-        "meaning": "laughter"
+        "example": "צְחוֹק",
+        "meaning": "laughter",
+        "type": "modern"
       },
       {
-        "hebrew": "לִצְחוֹק",
-        "meaning": "to laugh"
+        "example": "מַצְחִיק",
+        "meaning": "funny",
+        "type": "modern"
+      },
+      {
+        "example": "וַתִּצְחַק",
+        "meaning": "and she laughed",
+        "type": "text",
+        "source": "Genesis 18:12"
+      },
+      {
+        "example": "יִצְחָק",
+        "meaning": "Isaac",
+        "type": "text",
+        "source": "Genesis 21:3"
       }
     ]
   },
@@ -2145,12 +4439,20 @@
     "meaning": "wool",
     "related": [
       {
-        "hebrew": "צֶמֶר גֶּפֶן",
-        "meaning": "cotton wool"
+        "example": "צֶמֶר",
+        "meaning": "wool",
+        "type": "modern"
       },
       {
-        "hebrew": "צַמֶּרֶת",
-        "meaning": "treetop, top echelon"
+        "example": "צַמֶּרֶת",
+        "meaning": "treetop; top ranks",
+        "type": "modern"
+      },
+      {
+        "example": "כַּצֶּמֶר",
+        "meaning": "like wool",
+        "type": "text",
+        "source": "Isaiah 1:18"
       }
     ]
   },
@@ -2158,12 +4460,19 @@
     "meaning": "to step, march",
     "related": [
       {
-        "hebrew": "צַעַד",
-        "meaning": "step"
+        "example": "צַעַד",
+        "meaning": "step",
+        "type": "modern"
       },
       {
-        "hebrew": "מִצְעָד",
-        "meaning": "parade"
+        "example": "מִצְעָד",
+        "meaning": "parade",
+        "type": "modern"
+      },
+      {
+        "example": "צוֹעֵד",
+        "meaning": "marches",
+        "type": "modern"
       }
     ]
   },
@@ -2171,12 +4480,24 @@
     "meaning": "need",
     "related": [
       {
-        "hebrew": "צָרִיךְ",
-        "meaning": "needs, must"
+        "example": "צָרִיךְ",
+        "meaning": "must, needs",
+        "type": "modern"
       },
       {
-        "hebrew": "צְרָכִים",
-        "meaning": "needs"
+        "example": "צֹרֶךְ",
+        "meaning": "need",
+        "type": "modern"
+      },
+      {
+        "example": "צְרָכִים",
+        "meaning": "needs",
+        "type": "modern"
+      },
+      {
+        "example": "צַרְכָן",
+        "meaning": "consumer",
+        "type": "modern"
       }
     ]
   },
@@ -2184,16 +4505,27 @@
     "meaning": "to be narrow, to distress; foe",
     "related": [
       {
-        "hebrew": "צָרָה",
-        "meaning": "trouble, distress"
+        "example": "צָרוֹת",
+        "meaning": "troubles",
+        "type": "jewish",
+        "transliteration": "tzuris",
+        "explanation": "troubles, worries"
       },
       {
-        "hebrew": "צַר",
-        "meaning": "narrow"
+        "example": "צָרָה",
+        "meaning": "trouble",
+        "type": "modern"
       },
       {
-        "hebrew": "צוֹרְרִים",
-        "meaning": "oppressors"
+        "example": "הַמֵּצַר",
+        "meaning": "the narrow place",
+        "type": "text",
+        "source": "Psalms 118:5"
+      },
+      {
+        "example": "צַר",
+        "meaning": "narrow",
+        "type": "modern"
       }
     ]
   },
@@ -2201,16 +4533,35 @@
     "meaning": "holy, to sanctify",
     "related": [
       {
-        "hebrew": "מְקַדֵּשׁ הַשַּׁבָּת",
-        "meaning": "Who sanctifies the Sabbath"
+        "example": "קִדּוּשׁ",
+        "meaning": "sanctification",
+        "type": "jewish",
+        "transliteration": "Kiddush",
+        "explanation": "the blessing over wine that sanctifies Shabbat and festivals"
       },
       {
-        "hebrew": "קָדוֹשׁ",
-        "meaning": "holy"
+        "example": "קַדִּישׁ",
+        "meaning": "holy (Aramaic)",
+        "type": "jewish",
+        "transliteration": "Kaddish",
+        "explanation": "the Aramaic prayer of praise, also said by mourners"
       },
       {
-        "hebrew": "קִדּוּשׁ",
-        "meaning": "Kiddush"
+        "example": "קָדוֹשׁ",
+        "meaning": "holy",
+        "type": "text",
+        "phrase": {
+          "hebrew": "קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ",
+          "meaning": "holy, holy, holy"
+        },
+        "source": "Isaiah 6:3"
+      },
+      {
+        "example": "קְדֻשָּׁה",
+        "meaning": "holiness",
+        "type": "jewish",
+        "transliteration": "Kedushah",
+        "explanation": "the prayer of holiness in the repeated Amidah"
       }
     ]
   },
@@ -2218,12 +4569,27 @@
     "meaning": "to rise, to stand up",
     "related": [
       {
-        "hebrew": "קוּמִי",
-        "meaning": "arise"
+        "example": "הַמָּקוֹם",
+        "meaning": "the Place",
+        "type": "jewish",
+        "transliteration": "HaMakom",
+        "explanation": "God, called 'the Place'; said in comforting mourners"
       },
       {
-        "hebrew": "מָקוֹם",
-        "meaning": "place"
+        "example": "קוּמִי",
+        "meaning": "arise",
+        "type": "text",
+        "source": "Lecha Dodi"
+      },
+      {
+        "example": "קוֹמָה",
+        "meaning": "floor, storey; height",
+        "type": "modern"
+      },
+      {
+        "example": "תְּקוּמָה",
+        "meaning": "revival",
+        "type": "modern"
       }
     ]
   },
@@ -2231,12 +4597,35 @@
     "meaning": "to call, to read",
     "related": [
       {
-        "hebrew": "קְרִיאַת שְׁמַע",
-        "meaning": "recitation of the Shema"
+        "example": "קְרִיאַת",
+        "meaning": "reading of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "קְרִיאַת שְׁמַע",
+          "meaning": "reading of the Shema"
+        },
+        "transliteration": "Kriat Shema",
+        "explanation": "saying the Shema, morning and evening"
       },
       {
-        "hebrew": "מִקְרָא קֹדֶשׁ",
-        "meaning": "holy convocation"
+        "example": "מִקְרָא",
+        "meaning": "convocation",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מִקְרָא קֹדֶשׁ",
+          "meaning": "holy convocation"
+        },
+        "source": "Kiddush"
+      },
+      {
+        "example": "קְרִיאָה",
+        "meaning": "reading; call",
+        "type": "modern"
+      },
+      {
+        "example": "קוֹרֵא",
+        "meaning": "reader",
+        "type": "modern"
       }
     ]
   },
@@ -2244,16 +4633,22 @@
     "meaning": "to come near; midst, inside",
     "related": [
       {
-        "hebrew": "קָרְבָּן",
-        "meaning": "offering"
+        "example": "קָרוֹב",
+        "meaning": "near; relative",
+        "type": "modern"
       },
       {
-        "hebrew": "קָרוֹב",
-        "meaning": "near"
+        "example": "קֵרוּב",
+        "meaning": "bringing close",
+        "type": "jewish",
+        "transliteration": "kiruv",
+        "explanation": "outreach to bring Jews closer to observance"
       },
       {
-        "hebrew": "וְקֵרַבְתָּנוּ",
-        "meaning": "and You brought us near"
+        "example": "קָרְבָּן",
+        "meaning": "offering",
+        "type": "text",
+        "source": "Leviticus 1:2"
       }
     ]
   },
@@ -2261,8 +4656,19 @@
     "meaning": "to tie, to bind",
     "related": [
       {
-        "hebrew": "קֶשֶׁר",
-        "meaning": "knot, connection"
+        "example": "קֶשֶׁר",
+        "meaning": "knot, connection",
+        "type": "modern"
+      },
+      {
+        "example": "קָשׁוּר",
+        "meaning": "tied; attached",
+        "type": "modern"
+      },
+      {
+        "example": "תִּקְשֹׁרֶת",
+        "meaning": "media, communication",
+        "type": "modern"
       }
     ]
   },
@@ -2270,16 +4676,29 @@
     "meaning": "to see",
     "related": [
       {
-        "hebrew": "רְאֵה",
-        "meaning": "see!"
+        "example": "רְאֵה",
+        "meaning": "see",
+        "type": "text",
+        "phrase": {
+          "hebrew": "רְאֵה בְעָנְיֵנוּ",
+          "meaning": "see our affliction"
+        },
+        "source": "Amidah, Ge'ulah"
       },
       {
-        "hebrew": "מַרְאֶה",
-        "meaning": "sight, appearance"
+        "example": "רוֹאֶה",
+        "meaning": "sees",
+        "type": "modern"
       },
       {
-        "hebrew": "רוֹאֶה",
-        "meaning": "sees"
+        "example": "מַרְאֶה",
+        "meaning": "appearance, sight",
+        "type": "modern"
+      },
+      {
+        "example": "מַרְאָה",
+        "meaning": "mirror",
+        "type": "modern"
       }
     ]
   },
@@ -2287,16 +4706,26 @@
     "meaning": "many, great",
     "related": [
       {
-        "hebrew": "רַב חֶסֶד",
-        "meaning": "abundant in kindness"
+        "example": "רַבִּי",
+        "meaning": "my master",
+        "type": "jewish",
+        "transliteration": "rebbe",
+        "explanation": "a Chassidic leader; also a Torah teacher"
       },
       {
-        "hebrew": "רַבִּים",
-        "meaning": "many"
+        "example": "רַבִּים",
+        "meaning": "many",
+        "type": "text",
+        "phrase": {
+          "hebrew": "רַבִּים בְּיַד מְעַטִּים",
+          "meaning": "the many in the hands of the few"
+        },
+        "source": "Al Hanissim"
       },
       {
-        "hebrew": "רִבּוֹן",
-        "meaning": "Master"
+        "example": "רִבּוּי",
+        "meaning": "plural; increase",
+        "type": "modern"
       }
     ]
   },
@@ -2304,16 +4733,30 @@
     "meaning": "foot; to be accustomed",
     "related": [
       {
-        "hebrew": "רֶגֶל",
-        "meaning": "foot"
+        "example": "רְגָלִים",
+        "meaning": "pilgrimages",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "שָׁלֹשׁ רְגָלִים",
+          "meaning": "three pilgrimages"
+        },
+        "transliteration": "Shalosh Regalim",
+        "explanation": "the three pilgrimage festivals: Pesach, Shavuot and Sukkot"
       },
       {
-        "hebrew": "רָגִיל",
-        "meaning": "usual"
+        "example": "רֶגֶל",
+        "meaning": "foot, leg",
+        "type": "modern"
       },
       {
-        "hebrew": "שָׁלֹשׁ רְגָלִים",
-        "meaning": "the three pilgrimage festivals"
+        "example": "רָגִיל",
+        "meaning": "usual",
+        "type": "modern"
+      },
+      {
+        "example": "הֶרְגֵּל",
+        "meaning": "habit",
+        "type": "modern"
       }
     ]
   },
@@ -2321,12 +4764,33 @@
     "meaning": "wind, spirit, breath",
     "related": [
       {
-        "hebrew": "מַשִּׁיב הָרוּחַ",
-        "meaning": "Who causes the wind to blow"
+        "example": "רוּחַ",
+        "meaning": "spirit",
+        "type": "jewish",
+        "transliteration": "ruach",
+        "explanation": "spirit; lively enthusiasm"
       },
       {
-        "hebrew": "רֶוַח",
-        "meaning": "relief"
+        "example": "הָרוּחַ",
+        "meaning": "the wind",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מַשִּׁיב הָרוּחַ",
+          "meaning": "who makes the wind blow"
+        },
+        "source": "Amidah, Gevurot"
+      },
+      {
+        "example": "רוּחָנִיּוּת",
+        "meaning": "spirituality",
+        "type": "jewish",
+        "transliteration": "ruchniyut",
+        "explanation": "spirituality"
+      },
+      {
+        "example": "רֶוַח",
+        "meaning": "profit; space",
+        "type": "modern"
       }
     ]
   },
@@ -2334,16 +4798,31 @@
     "meaning": "to be high, exalted",
     "related": [
       {
-        "hebrew": "רוֹמְמוּ",
-        "meaning": "exalt"
+        "example": "רוֹמְמוּ",
+        "meaning": "exalt",
+        "type": "text",
+        "phrase": {
+          "hebrew": "רוֹמְמוּ יְיָ אֱלֹהֵינוּ",
+          "meaning": "exalt the Lord our God"
+        },
+        "source": "Psalms 99:5"
       },
       {
-        "hebrew": "תְּרוּמָה",
-        "meaning": "offering"
+        "example": "תְּרוּמָה",
+        "meaning": "offering",
+        "type": "jewish",
+        "transliteration": "terumah",
+        "explanation": "a donation; also the priests' share of produce"
       },
       {
-        "hebrew": "מָרוֹם",
-        "meaning": "on high"
+        "example": "רָם",
+        "meaning": "high",
+        "type": "modern"
+      },
+      {
+        "example": "הֲרָמָה",
+        "meaning": "lifting",
+        "type": "modern"
       }
     ]
   },
@@ -2351,16 +4830,38 @@
     "meaning": "mercy; womb",
     "related": [
       {
-        "hebrew": "רַחוּם",
-        "meaning": "merciful"
+        "example": "רַחֲמִים",
+        "meaning": "mercy",
+        "type": "jewish",
+        "transliteration": "rachamim",
+        "explanation": "mercy; asked for in many prayers"
       },
       {
-        "hebrew": "אָב הָרַחֲמִים",
-        "meaning": "Father of mercy"
+        "example": "רַחוּם",
+        "meaning": "merciful",
+        "type": "text",
+        "phrase": {
+          "hebrew": "וְהוּא רַחוּם",
+          "meaning": "and he, merciful"
+        },
+        "source": "Psalms 78:38"
       },
       {
-        "hebrew": "רֶחֶם",
-        "meaning": "womb"
+        "example": "רַחֲמָנוּת",
+        "meaning": "compassion",
+        "type": "jewish",
+        "transliteration": "rachmanus",
+        "explanation": "pity, compassion"
+      },
+      {
+        "example": "הָרַחֲמִים",
+        "meaning": "the mercy",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אַב הָרַחֲמִים",
+          "meaning": "Father of mercy"
+        },
+        "source": "Av Harachamim"
       }
     ]
   },
@@ -2368,12 +4869,25 @@
     "meaning": "to be far",
     "related": [
       {
-        "hebrew": "רָחוֹק",
-        "meaning": "far"
+        "example": "רָחוֹק",
+        "meaning": "far",
+        "type": "modern"
       },
       {
-        "hebrew": "מֶרְחָק",
-        "meaning": "distance"
+        "example": "הַרְחָקָה",
+        "meaning": "removal, distancing",
+        "type": "modern"
+      },
+      {
+        "example": "מְרֻחָק",
+        "meaning": "remote",
+        "type": "modern"
+      },
+      {
+        "example": "לָרָחוֹק",
+        "meaning": "to the far one",
+        "type": "text",
+        "source": "Isaiah 57:19"
       }
     ]
   },
@@ -2381,16 +4895,35 @@
     "meaning": "bad, evil",
     "related": [
       {
-        "hebrew": "רָעָה",
-        "meaning": "evil, harm"
+        "example": "הָרָע",
+        "meaning": "the evil",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "לָשׁוֹן הָרָע",
+          "meaning": "evil tongue"
+        },
+        "transliteration": "lashon hara",
+        "explanation": "gossip and harmful speech"
       },
       {
-        "hebrew": "יֵצֶר הָרָע",
-        "meaning": "the evil inclination"
+        "example": "רָע",
+        "meaning": "evil",
+        "type": "text",
+        "phrase": {
+          "hebrew": "לֹא אִירָא רָע",
+          "meaning": "I will fear no evil"
+        },
+        "source": "Psalms 23:4"
       },
       {
-        "hebrew": "לֹא אִירָא רָע",
-        "meaning": "I will fear no evil"
+        "example": "רָעָה",
+        "meaning": "harm, evil",
+        "type": "modern"
+      },
+      {
+        "example": "הֲרָעָה",
+        "meaning": "deterioration",
+        "type": "modern"
       }
     ]
   },
@@ -2398,12 +4931,31 @@
     "meaning": "to want, to be pleased with",
     "related": [
       {
-        "hebrew": "רְצֵה",
-        "meaning": "be pleased"
+        "example": "רָצוֹן",
+        "meaning": "will",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "יְהִי רָצוֹן",
+          "meaning": "may it be the will"
+        },
+        "transliteration": "yehi ratzon",
+        "explanation": "may it be [God's] will: the opening of many personal prayers"
       },
       {
-        "hebrew": "רָצוֹן",
-        "meaning": "will, desire"
+        "example": "רְצֵה",
+        "meaning": "be pleased",
+        "type": "text",
+        "source": "Amidah, Avodah"
+      },
+      {
+        "example": "רוֹצֶה",
+        "meaning": "wants",
+        "type": "modern"
+      },
+      {
+        "example": "מְרֻצֶּה",
+        "meaning": "satisfied",
+        "type": "modern"
       }
     ]
   },
@@ -2411,12 +4963,20 @@
     "meaning": "to spread out, hammer flat",
     "related": [
       {
-        "hebrew": "רָקִיעַ",
-        "meaning": "sky, firmament"
+        "example": "רָקִיעַ",
+        "meaning": "firmament",
+        "type": "text",
+        "source": "Genesis 1:6"
       },
       {
-        "hebrew": "לְרוֹקַע הָאָרֶץ עַל הַמָּיִם",
-        "meaning": "to Him Who spread out the earth upon the waters"
+        "example": "רֶקַע",
+        "meaning": "background",
+        "type": "modern"
+      },
+      {
+        "example": "מִרְקַע",
+        "meaning": "screen",
+        "type": "modern"
       }
     ]
   },
@@ -2424,16 +4984,30 @@
     "meaning": "to permit, to authorize",
     "related": [
       {
-        "hebrew": "בִּרְשׁוּת",
-        "meaning": "with permission"
+        "example": "רְשׁוּת",
+        "meaning": "domain",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "רְשׁוּת הָרַבִּים",
+          "meaning": "domain of the many"
+        },
+        "transliteration": "reshut harabim",
+        "explanation": "a public domain, in the laws of carrying on Shabbat"
       },
       {
-        "hebrew": "מֻרְשֶׁה",
-        "meaning": "authorized"
+        "example": "רִשְׁיוֹן",
+        "meaning": "license",
+        "type": "modern"
       },
       {
-        "hebrew": "הַרְשָׁאָה",
-        "meaning": "authorization"
+        "example": "מֻרְשֶׁה",
+        "meaning": "authorized",
+        "type": "modern"
+      },
+      {
+        "example": "הַרְשָׁאָה",
+        "meaning": "authorization",
+        "type": "modern"
       }
     ]
   },
@@ -2441,12 +5015,35 @@
     "meaning": "to draw (water)",
     "related": [
       {
-        "hebrew": "שׁוֹאֵב",
-        "meaning": "one who draws water"
+        "example": "וּשְׁאַבְתֶּם",
+        "meaning": "and you will draw",
+        "type": "text",
+        "phrase": {
+          "hebrew": "וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן",
+          "meaning": "you will draw water with joy"
+        },
+        "source": "Isaiah 12:3"
       },
       {
-        "hebrew": "שְׁאִיבָה",
-        "meaning": "drawing"
+        "example": "הַשּׁוֹאֵבָה",
+        "meaning": "the water-drawing",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "בֵּית הַשּׁוֹאֵבָה",
+          "meaning": "house of the water-drawing"
+        },
+        "transliteration": "Beit Hashoevah",
+        "explanation": "the water-drawing celebration on Sukkot"
+      },
+      {
+        "example": "שׁוֹאֵב",
+        "meaning": "vacuum cleaner; draws",
+        "type": "modern"
+      },
+      {
+        "example": "שְׁאִיבָה",
+        "meaning": "pumping",
+        "type": "modern"
       }
     ]
   },
@@ -2454,16 +5051,30 @@
     "meaning": "to praise",
     "related": [
       {
-        "hebrew": "עָלֵינוּ לְשַׁבֵּחַ",
-        "meaning": "it is our duty to praise"
+        "example": "לְשַׁבֵּחַ",
+        "meaning": "to praise",
+        "type": "text",
+        "phrase": {
+          "hebrew": "עָלֵינוּ לְשַׁבֵּחַ",
+          "meaning": "it is upon us to praise"
+        },
+        "source": "Aleinu"
       },
       {
-        "hebrew": "יִשְׁתַּבַּח",
-        "meaning": "may [His name] be praised"
+        "example": "יִשְׁתַּבַּח",
+        "meaning": "may it be praised",
+        "type": "text",
+        "source": "Yishtabach"
       },
       {
-        "hebrew": "שֶׁבַח",
-        "meaning": "praise"
+        "example": "שֶׁבַח",
+        "meaning": "praise",
+        "type": "modern"
+      },
+      {
+        "example": "מְשֻׁבָּח",
+        "meaning": "excellent",
+        "type": "modern"
       }
     ]
   },
@@ -2471,16 +5082,33 @@
     "meaning": "to cease, to rest",
     "related": [
       {
-        "hebrew": "שַׁבָּת",
-        "meaning": "Sabbath"
+        "example": "שַׁבָּת",
+        "meaning": "Sabbath",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "שַׁבָּת שָׁלוֹם",
+          "meaning": "a peaceful Shabbat"
+        },
+        "transliteration": "Shabbat shalom",
+        "explanation": "the greeting on Shabbat"
       },
       {
-        "hebrew": "וַיִּשְׁבֹּת",
-        "meaning": "and He rested"
+        "example": "וַיִּשְׁבֹּת",
+        "meaning": "and he rested",
+        "type": "text",
+        "source": "Genesis 2:2"
       },
       {
-        "hebrew": "שַׁבָּתוֹן",
-        "meaning": "complete rest"
+        "example": "שַׁבָּתוֹן",
+        "meaning": "day of rest",
+        "type": "jewish",
+        "transliteration": "Shabbaton",
+        "explanation": "a Shabbat retreat or program"
+      },
+      {
+        "example": "שְׁבִיתָה",
+        "meaning": "strike",
+        "type": "modern"
       }
     ]
   },
@@ -2488,12 +5116,22 @@
     "meaning": "to be high, exalted",
     "related": [
       {
-        "hebrew": "כִּי נִשְׂגָּב שְׁמוֹ לְבַדּוֹ",
-        "meaning": "for His name alone is exalted"
+        "example": "נִשְׂגָּב",
+        "meaning": "exalted",
+        "type": "text",
+        "source": "Psalms 148:13"
       },
       {
-        "hebrew": "נִשְׂגָּב",
-        "meaning": "exalted"
+        "example": "יְשַׂגֶּבְךָ",
+        "meaning": "may he set you on high",
+        "type": "text",
+        "source": "Psalms 20:2"
+      },
+      {
+        "example": "מִשְׂגָּב",
+        "meaning": "refuge",
+        "type": "text",
+        "source": "Psalms 46:8"
       }
     ]
   },
@@ -2501,12 +5139,20 @@
     "meaning": "field",
     "related": [
       {
-        "hebrew": "וְנָתַתִּי עֵשֶׂב בְּשָׂדְךָ",
-        "meaning": "and I will give grass in your field"
+        "example": "שָׂדֶה",
+        "meaning": "field",
+        "type": "modern"
       },
       {
-        "hebrew": "שָׂדוֹת",
-        "meaning": "fields"
+        "example": "בְּשָׂדְךָ",
+        "meaning": "in your field",
+        "type": "text",
+        "source": "Deuteronomy 11:15"
+      },
+      {
+        "example": "שָׂדוֹת",
+        "meaning": "fields",
+        "type": "modern"
       }
     ]
   },
@@ -2514,16 +5160,36 @@
     "meaning": "to rejoice",
     "related": [
       {
-        "hebrew": "שָׂשׂוֹן וְשִׂמְחָה",
-        "meaning": "joy and gladness"
+        "example": "שָׂשׂוֹן",
+        "meaning": "joy",
+        "type": "text",
+        "phrase": {
+          "hebrew": "שָׂשׂוֹן וְשִׂמְחָה",
+          "meaning": "joy and gladness"
+        },
+        "source": "Sheva Brachot"
       },
       {
-        "hebrew": "יָשִׂישׂ עָלַיִךְ אֱלֹהָיִךְ",
-        "meaning": "your God will rejoice over you"
+        "example": "שִׂישׂוּ",
+        "meaning": "rejoice",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "שִׂישׂוּ וְשִׂמְחוּ",
+          "meaning": "rejoice and be glad"
+        },
+        "transliteration": "sisu vesimchu",
+        "explanation": "the Simchat Torah song of rejoicing"
       },
       {
-        "hebrew": "מָשׂוֹשׂ",
-        "meaning": "joy"
+        "example": "יָשִׂישׂ",
+        "meaning": "will rejoice",
+        "type": "text",
+        "source": "Lecha Dodi"
+      },
+      {
+        "example": "מָשׂוֹשׂ",
+        "meaning": "joy",
+        "type": "modern"
       }
     ]
   },
@@ -2531,16 +5197,40 @@
     "meaning": "to sing",
     "related": [
       {
-        "hebrew": "שִׁיר הַמַּעֲלוֹת",
-        "meaning": "a song of ascents"
+        "example": "שִׁיר",
+        "meaning": "song",
+        "type": "text",
+        "phrase": {
+          "hebrew": "שִׁיר הַמַּעֲלוֹת",
+          "meaning": "a song of ascents"
+        },
+        "source": "Psalms 126:1"
       },
       {
-        "hebrew": "שִׁירָה",
-        "meaning": "song, poetry"
+        "example": "הַשִּׁירִים",
+        "meaning": "the songs",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "שִׁיר הַשִּׁירִים",
+          "meaning": "song of songs"
+        },
+        "transliteration": "Shir Hashirim",
+        "explanation": "the Song of Songs, read on Passover and by many on Friday afternoon"
       },
       {
-        "hebrew": "אָז יָשִׁיר",
-        "meaning": "then [Moses] sang"
+        "example": "יָשִׁיר",
+        "meaning": "sang",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אָז יָשִׁיר",
+          "meaning": "then sang"
+        },
+        "source": "Exodus 15:1"
+      },
+      {
+        "example": "שִׁירָה",
+        "meaning": "poetry",
+        "type": "modern"
       }
     ]
   },
@@ -2548,12 +5238,25 @@
     "meaning": "to lie down",
     "related": [
       {
-        "hebrew": "הַשְׁכִּיבֵנוּ",
-        "meaning": "lay us down"
+        "example": "הַשְׁכִּיבֵנוּ",
+        "meaning": "lay us down",
+        "type": "text",
+        "source": "Hashkiveinu"
       },
       {
-        "hebrew": "מִשְׁכָּב",
-        "meaning": "bed"
+        "example": "שָׁכַב",
+        "meaning": "lay down",
+        "type": "modern"
+      },
+      {
+        "example": "מִשְׁכָּב",
+        "meaning": "bed",
+        "type": "modern"
+      },
+      {
+        "example": "שִׁכְבָה",
+        "meaning": "layer",
+        "type": "modern"
       }
     ]
   },
@@ -2561,21 +5264,49 @@
     "meaning": "to rule, control",
     "related": [
       {
-        "hebrew": "שִׁלְטוֹן",
-        "meaning": "government"
+        "example": "שְׁלִיטָה",
+        "meaning": "control",
+        "type": "modern"
       },
       {
-        "hebrew": "שַׁלִּיט",
-        "meaning": "ruler"
+        "example": "שֶׁלֶט",
+        "meaning": "sign",
+        "type": "modern"
+      },
+      {
+        "example": "שִׁלְטוֹן",
+        "meaning": "government",
+        "type": "modern"
+      },
+      {
+        "example": "שַׁלִּיט",
+        "meaning": "ruler",
+        "type": "modern"
       }
     ]
   },
   "ש-ל-ל": {
-    "meaning": "to plunder",
+    "meaning": "to plunder; to negate",
     "related": [
       {
-        "hebrew": "אֲחַלֵּק שָׁלָל",
-        "meaning": "I will divide the spoil"
+        "example": "שָׁלָל",
+        "meaning": "spoil",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אֲחַלֵּק שָׁלָל",
+          "meaning": "I will divide the spoil"
+        },
+        "source": "Exodus 15:9"
+      },
+      {
+        "example": "שְׁלִילִי",
+        "meaning": "negative",
+        "type": "modern"
+      },
+      {
+        "example": "שְׁלִילָה",
+        "meaning": "negation",
+        "type": "modern"
       }
     ]
   },
@@ -2583,12 +5314,33 @@
     "meaning": "name",
     "related": [
       {
-        "hebrew": "שְׁמוֹת",
-        "meaning": "names; the book of Exodus"
+        "example": "הַשֵּׁם",
+        "meaning": "the Name",
+        "type": "jewish",
+        "transliteration": "Hashem",
+        "explanation": "God; literally 'the Name'"
       },
       {
-        "hebrew": "שֵׁמִי",
-        "meaning": "Semitic"
+        "example": "וּשְׁמוֹ",
+        "meaning": "and his name",
+        "type": "text",
+        "phrase": {
+          "hebrew": "וּשְׁמוֹ אֶחָד",
+          "meaning": "and his name one"
+        },
+        "source": "Aleinu"
+      },
+      {
+        "example": "שְׁמוֹת",
+        "meaning": "names",
+        "type": "jewish",
+        "transliteration": "Shemot",
+        "explanation": "the book of Exodus"
+      },
+      {
+        "example": "שֵׁם",
+        "meaning": "name",
+        "type": "modern"
       }
     ]
   },
@@ -2596,12 +5348,37 @@
     "meaning": "to rejoice",
     "related": [
       {
-        "hebrew": "יִשְׂמְחוּ",
-        "meaning": "they will rejoice"
+        "example": "שִׂמְחָה",
+        "meaning": "joy",
+        "type": "jewish",
+        "transliteration": "simcha",
+        "explanation": "joy; a happy occasion such as a wedding"
       },
       {
-        "hebrew": "שָׂמֵחַ",
-        "meaning": "happy"
+        "example": "שִׂמְחַת",
+        "meaning": "joy of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "שִׂמְחַת תּוֹרָה",
+          "meaning": "joy of the Torah"
+        },
+        "transliteration": "Simchat Torah",
+        "explanation": "the festival of finishing and restarting the Torah reading"
+      },
+      {
+        "example": "שָׂמֵחַ",
+        "meaning": "happy",
+        "type": "modern"
+      },
+      {
+        "example": "יִשְׂמְחוּ",
+        "meaning": "they will rejoice",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יִשְׂמְחוּ בְמַלְכוּתְךָ",
+          "meaning": "they will rejoice in your kingship"
+        },
+        "source": "Yismechu"
       }
     ]
   },
@@ -2609,12 +5386,30 @@
     "meaning": "sky, heaven",
     "related": [
       {
-        "hebrew": "אָבִינוּ שֶׁבַּשָּׁמַיִם",
-        "meaning": "our Father in heaven"
+        "example": "שָׁמַיִם",
+        "meaning": "heaven",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "יִרְאַת שָׁמַיִם",
+          "meaning": "fear of heaven"
+        },
+        "transliteration": "yirat Shamayim",
+        "explanation": "fear of Heaven: reverence for God"
       },
       {
-        "hebrew": "שְׁמֵימִי",
-        "meaning": "heavenly"
+        "example": "שֶׁבַּשָּׁמַיִם",
+        "meaning": "who is in heaven",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אָבִינוּ שֶׁבַּשָּׁמַיִם",
+          "meaning": "our Father in heaven"
+        },
+        "source": "Prayer for the State of Israel"
+      },
+      {
+        "example": "שְׁמֵימִי",
+        "meaning": "heavenly",
+        "type": "modern"
       }
     ]
   },
@@ -2622,16 +5417,36 @@
     "meaning": "eight; oil, fat",
     "related": [
       {
-        "hebrew": "שֶׁמֶן",
-        "meaning": "oil"
+        "example": "שְׁמוֹנֶה",
+        "meaning": "eight",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "שְׁמוֹנֶה עֶשְׂרֵה",
+          "meaning": "eighteen"
+        },
+        "transliteration": "Shemoneh Esrei",
+        "explanation": "the Amidah, named for its original eighteen blessings"
       },
       {
-        "hebrew": "שְׁמִינִי עֲצֶרֶת",
-        "meaning": "Shemini Atzeret"
+        "example": "שְׁמִינִי",
+        "meaning": "eighth",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "שְׁמִינִי עֲצֶרֶת",
+          "meaning": "eighth day of assembly"
+        },
+        "transliteration": "Shemini Atzeret",
+        "explanation": "the festival day at the end of Sukkot"
       },
       {
-        "hebrew": "שְׁמוֹנֶה עֶשְׂרֵה",
-        "meaning": "the Amidah (Eighteen)"
+        "example": "שֶׁמֶן",
+        "meaning": "oil",
+        "type": "modern"
+      },
+      {
+        "example": "שָׁמֵן",
+        "meaning": "fat",
+        "type": "modern"
       }
     ]
   },
@@ -2639,12 +5454,39 @@
     "meaning": "to hear",
     "related": [
       {
-        "hebrew": "שְׁמַע קוֹלֵנוּ",
-        "meaning": "hear our voice"
+        "example": "שְׁמַע",
+        "meaning": "hear",
+        "type": "text",
+        "phrase": {
+          "hebrew": "שְׁמַע יִשְׂרָאֵל",
+          "meaning": "hear, Israel"
+        },
+        "source": "Deuteronomy 6:4"
       },
       {
-        "hebrew": "שׁוֹמֵעַ תְּפִלָּה",
-        "meaning": "who hears prayer"
+        "example": "וְנִשְׁמָע",
+        "meaning": "and we will listen",
+        "type": "text",
+        "phrase": {
+          "hebrew": "נַעֲשֶׂה וְנִשְׁמָע",
+          "meaning": "we will do and we will listen"
+        },
+        "source": "Exodus 24:7"
+      },
+      {
+        "example": "שׁוֹמֵעַ",
+        "meaning": "hears",
+        "type": "text",
+        "phrase": {
+          "hebrew": "שׁוֹמֵעַ תְּפִלָּה",
+          "meaning": "who hears prayer"
+        },
+        "source": "Amidah, Shomea Tefillah"
+      },
+      {
+        "example": "מַשְׁמָעוּת",
+        "meaning": "meaning, significance",
+        "type": "modern"
       }
     ]
   },
@@ -2652,16 +5494,36 @@
     "meaning": "to guard, to keep",
     "related": [
       {
-        "hebrew": "שָׁמוֹר",
-        "meaning": "keep"
+        "example": "שׁוֹמֵר",
+        "meaning": "keeper",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "שׁוֹמֵר שַׁבָּת",
+          "meaning": "keeper of Shabbat"
+        },
+        "transliteration": "shomer Shabbat",
+        "explanation": "observant of Shabbat"
       },
       {
-        "hebrew": "שׁוֹמֵר",
-        "meaning": "guardian"
+        "example": "שָׁמוֹר",
+        "meaning": "keep",
+        "type": "text",
+        "phrase": {
+          "hebrew": "שָׁמוֹר וְזָכוֹר",
+          "meaning": "keep and remember"
+        },
+        "source": "Lecha Dodi"
       },
       {
-        "hebrew": "וְשָׁמְרוּ",
-        "meaning": "and they shall keep"
+        "example": "וְשָׁמְרוּ",
+        "meaning": "and they shall keep",
+        "type": "text",
+        "source": "Exodus 31:16"
+      },
+      {
+        "example": "שְׁמִירָה",
+        "meaning": "guarding",
+        "type": "modern"
       }
     ]
   },
@@ -2669,16 +5531,26 @@
     "meaning": "to serve, to use; sun",
     "related": [
       {
-        "hebrew": "שַׁמָּשׁ",
-        "meaning": "shamash, the helper candle"
+        "example": "שַׁמָּשׁ",
+        "meaning": "attendant",
+        "type": "jewish",
+        "transliteration": "shamash",
+        "explanation": "the helper candle of the chanukiyah; also a synagogue caretaker"
       },
       {
-        "hebrew": "שֶׁמֶשׁ",
-        "meaning": "sun"
+        "example": "שֶׁמֶשׁ",
+        "meaning": "sun",
+        "type": "modern"
       },
       {
-        "hebrew": "שִׁמּוּשׁ",
-        "meaning": "use"
+        "example": "שִׁמּוּשׁ",
+        "meaning": "use",
+        "type": "modern"
+      },
+      {
+        "example": "שִׁמּוּשִׁי",
+        "meaning": "useful",
+        "type": "modern"
       }
     ]
   },
@@ -2686,12 +5558,32 @@
     "meaning": "to repeat; two",
     "related": [
       {
-        "hebrew": "שְׁנֵי",
-        "meaning": "two of"
+        "example": "הַשָּׁנָה",
+        "meaning": "the year",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "רֹאשׁ הַשָּׁנָה",
+          "meaning": "head of the year"
+        },
+        "transliteration": "Rosh Hashanah",
+        "explanation": "the Jewish New Year"
       },
       {
-        "hebrew": "מִשְׁנָה",
-        "meaning": "Mishnah"
+        "example": "מִשְׁנָה",
+        "meaning": "teaching by repetition",
+        "type": "jewish",
+        "transliteration": "Mishnah",
+        "explanation": "the first written code of the Oral Torah"
+      },
+      {
+        "example": "שֵׁנִי",
+        "meaning": "second",
+        "type": "modern"
+      },
+      {
+        "example": "שְׁנַיִם",
+        "meaning": "two",
+        "type": "modern"
       }
     ]
   },
@@ -2699,12 +5591,24 @@
     "meaning": "to sharpen; to teach by repetition",
     "related": [
       {
-        "hebrew": "שֵׁן",
-        "meaning": "tooth"
+        "example": "שֵׁן",
+        "meaning": "tooth",
+        "type": "modern"
       },
       {
-        "hebrew": "שָׁנוּן",
-        "meaning": "sharp"
+        "example": "שִׁנּוּן",
+        "meaning": "memorizing by repetition",
+        "type": "modern"
+      },
+      {
+        "example": "שָׁנוּן",
+        "meaning": "sharp, witty",
+        "type": "modern"
+      },
+      {
+        "example": "שִׁנַּיִם",
+        "meaning": "teeth",
+        "type": "modern"
       }
     ]
   },
@@ -2712,12 +5616,29 @@
     "meaning": "gate",
     "related": [
       {
-        "hebrew": "שַׁעַר",
-        "meaning": "gate"
+        "example": "שַׁעַר",
+        "meaning": "gate; goal",
+        "type": "modern"
       },
       {
-        "hebrew": "שַׁעֲרֵי שָׁמַיִם",
-        "meaning": "gates of heaven"
+        "example": "שַׁעֲרֵי",
+        "meaning": "gates of",
+        "type": "text",
+        "phrase": {
+          "hebrew": "שַׁעֲרֵי צֶדֶק",
+          "meaning": "gates of righteousness"
+        },
+        "source": "Psalms 118:19"
+      },
+      {
+        "example": "שְׁעָרִים",
+        "meaning": "gates",
+        "type": "text",
+        "phrase": {
+          "hebrew": "שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם",
+          "meaning": "lift up your heads, gates"
+        },
+        "source": "Psalms 24:7"
       }
     ]
   },
@@ -2725,8 +5646,23 @@
     "meaning": "to struggle, to strive",
     "related": [
       {
-        "hebrew": "כִּי שָׂרִיתָ",
-        "meaning": "for you have striven"
+        "example": "יִשְׂרָאֵל",
+        "meaning": "Israel",
+        "type": "jewish",
+        "transliteration": "Yisrael",
+        "explanation": "the name given to Jacob, and to the Jewish people"
+      },
+      {
+        "example": "שָׂרִיתָ",
+        "meaning": "you have striven",
+        "type": "text",
+        "source": "Genesis 32:29"
+      },
+      {
+        "example": "וַיָּשַׂר",
+        "meaning": "and he strove",
+        "type": "text",
+        "source": "Hosea 12:5"
       }
     ]
   },
@@ -2734,12 +5670,34 @@
     "meaning": "six",
     "related": [
       {
-        "hebrew": "שֵׁשֶׁת יָמִים",
-        "meaning": "six days"
+        "example": "שֵׁשֶׁת",
+        "meaning": "six",
+        "type": "text",
+        "phrase": {
+          "hebrew": "שֵׁשֶׁת יָמִים",
+          "meaning": "six days"
+        },
+        "source": "Exodus 20:9"
       },
       {
-        "hebrew": "הַשִּׁשִּׁי",
-        "meaning": "the sixth"
+        "example": "הַשִּׁשִּׁי",
+        "meaning": "the sixth",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יוֹם הַשִּׁשִּׁי",
+          "meaning": "the sixth day"
+        },
+        "source": "Genesis 1:31"
+      },
+      {
+        "example": "שֵׁשׁ",
+        "meaning": "six",
+        "type": "modern"
+      },
+      {
+        "example": "שִׁשִּׁים",
+        "meaning": "sixty",
+        "type": "modern"
       }
     ]
   },
@@ -2747,12 +5705,20 @@
     "meaning": "jackal; sea monster",
     "related": [
       {
-        "hebrew": "הַתַּנִּינִם הַגְּדֹלִים",
-        "meaning": "the great sea monsters"
+        "example": "תַּן",
+        "meaning": "jackal",
+        "type": "modern"
       },
       {
-        "hebrew": "תַּן",
-        "meaning": "jackal"
+        "example": "הַתַּנִּינִם",
+        "meaning": "the sea monsters",
+        "type": "text",
+        "source": "Genesis 1:21"
+      },
+      {
+        "example": "תַּנִּין",
+        "meaning": "crocodile",
+        "type": "modern"
       }
     ]
   }

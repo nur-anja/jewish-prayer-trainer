@@ -18,10 +18,10 @@
           "minLength": 1
         },
         "related": {
-          "description": "1 to 3 common words sharing the root. Prefer, in order: words common in the siddur, then in the Torah, then other common Hebrew words. E.g. for ע-מ-ד prefer עֲמִידָה (the Amidah prayer) over עֶמְדָּה (position); for ב-ר-ך prefer בָּרוּךְ (blessed) over בְּרֵכָה (pool). Each word appears only once.",
+          "description": "3 to 4 words sharing the root, so that a word with the root still has at least 2 left when the outputs leave out the word itself. The outputs show at most the first 3 that are left. Ordered by how commonly a traditional or religious Jew in the diaspora hears the word, most common first, whatever its type. Each example appears only once.",
           "type": "array",
-          "minItems": 1,
-          "maxItems": 3,
+          "minItems": 3,
+          "maxItems": 4,
           "items": { "$ref": "#/$defs/relatedWord" }
         }
       }
@@ -29,15 +29,62 @@
     "relatedWord": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["hebrew", "meaning"],
+      "required": ["example", "meaning", "type"],
       "properties": {
-        "hebrew": {
-          "description": "A word, or a short common phrase containing a word with the root, e.g. עַם סְגֻלָּה (treasured people).",
+        "example": {
+          "description": "One word with the root, with nikud, spelled as in the phrase when there is one. Outputs leave it out for a word that it is spelled the same as, or for a word with a part it is spelled the same as.",
+          "type": "string",
+          "pattern": "^[^\\s־]+$"
+        },
+        "meaning": {
+          "description": "The example's meaning.",
           "type": "string",
           "minLength": 1
         },
-        "meaning": { "type": "string", "minLength": 1 }
-      }
+        "type": {
+          "description": "jewish: a Hebrew word or phrase that English-speaking Jews use without translating it. text: a word from the siddur or the Tanakh. modern: a word of modern Hebrew. A word that fits several types takes the type of its best-known use.",
+          "enum": ["jewish", "text", "modern"]
+        },
+        "phrase": {
+          "description": "A phrase of 2 or 3 words containing the example, given only when the phrase is heard or quoted everywhere, not only known in learning circles. Not on modern examples.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["hebrew", "meaning"],
+          "properties": {
+            "hebrew": { "type": "string", "pattern": "^[^\\s]+(\\s[^\\s]+){1,2}$" },
+            "meaning": { "type": "string", "minLength": 1 }
+          }
+        },
+        "transliteration": {
+          "description": "jewish only: the phrase, or the example when there is no phrase, as English-speaking Jews usually spell it.",
+          "type": "string",
+          "minLength": 1
+        },
+        "explanation": {
+          "description": "jewish only: what the phrase, or the example when there is no phrase, means in Jewish life, or when it is said.",
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "description": "text only: where the example, or its phrase when there is one, is from. For the siddur, the prayer's name, followed by a comma and the part's name where the prayer has named parts; a prayer that is a text in processed/json/ uses that text's title. For the Tanakh, the book's English name with chapter and verse.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "jewish" } } },
+          "then": { "required": ["transliteration", "explanation"], "properties": { "source": false } }
+        },
+        {
+          "if": { "properties": { "type": { "const": "text" } } },
+          "then": { "required": ["source"], "properties": { "transliteration": false, "explanation": false } }
+        },
+        {
+          "if": { "properties": { "type": { "const": "modern" } } },
+          "then": { "properties": { "phrase": false, "transliteration": false, "explanation": false, "source": false } }
+        }
+      ]
     }
   }
 }
