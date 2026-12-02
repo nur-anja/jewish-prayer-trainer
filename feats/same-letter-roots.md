@@ -1,6 +1,6 @@
 # Roots with the same letters and different meanings
 
-Status: idea, not started.
+Status: done. The rules are in data/schema/roots.schema.json and the word's root and homonym descriptions in data/schema/text.schema.json; `npm run check` enforces what a schema can't.
 
 ## Goal
 
@@ -8,17 +8,17 @@ Let roots.json hold two entries for one set of root letters when they carry unre
 
 ## Background
 
-roots.json is keyed by the root letters, so each spelling has exactly one entry. When the same letters carry two meanings, both share that entry, its meaning lists both senses, and its related words mix them:
+roots.json was keyed by the root letters, so each spelling had exactly one entry. When the same letters carried two meanings, both shared that entry, its meaning listed both senses, and its related words mixed them: "bread" in Menucha V'simcha showed "war" as a related word.
 
-| Root | Meanings | Example of the mix |
-|---|---|---|
-| ע-ו-ד | to testify; still, again | "forever and ever" in Shema shows "witness" and "Your testimonies" as related words |
-| ל-ח-ם | bread; to fight | "bread" in Menucha V'simcha shows "war" as a related word |
+## How it works
 
-The root rule in text.schema.json leaves out a doubtful root that would point to an unrelated meaning. With one entry per spelling, a root whose other sense is unrelated can only be kept by merging both senses into one entry, as was done for ע-ו-ד.
+- A root's letters can be shared by words of different origins (homonyms). Meanings that developed from one another (polysemy) stay together as the senses of one homonym, however far apart they have drifted.
+- Klein's dictionary decides whether two meanings have one origin: one when it derives one from the other, or both from one base, as certain or probable. A link it calls possible or uncertain, or gives only as some scholars' view, doesn't count. BDB decides for a word Klein leaves out.
+- Only homonyms that a word in a text comes from are listed. A root whose words all come from one homonym keeps the plain form (`senses`, `related`); a root with words from two or more lists them under `homonyms`, each with an `id`, and never has both.
+- A word of a root with homonyms names its homonym by id in its `homonym` field.
+- The outputs show the senses and related words of the word's homonym, and, under "Other meanings", the senses of the root's other homonyms without their related words, so a learner who met the root elsewhere with another meaning isn't confused.
 
-## Steps
+## Decided along the way
 
-1. List the roots in roots.json whose meaning already combines unrelated senses, and the words that use each sense.
-2. Decide how a word picks a sense: for example a suffixed key such as "ע-ו-ד 2", or a separate sense field on the word next to its root.
-3. Update both schemas, the check script and the renderers, then split the entries found in step 1.
+- A word that shares its root letters with no other word of its own origin gets no root (the text schema's root rule).
+- The dictionary check (Sefaria's copies of Klein and BDB, December 2026) also corrected related words and senses of other origins in roots that have only one homonym in the texts.

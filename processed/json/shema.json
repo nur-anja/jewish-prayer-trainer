@@ -219,7 +219,8 @@
                       "number": "sg"
                     }
                   ],
-                  "root": "ע-ל-ם"
+                  "root": "ע-ל-ם",
+                  "homonym": "eternity"
                 },
                 {
                   "hebrew": "וָעֶד",
@@ -238,7 +239,7 @@
                       "number": "sg"
                     }
                   ],
-                  "root": "ע-ו-ד"
+                  "root": "ע-ד-ה"
                 }
               ]
             }
@@ -1218,8 +1219,7 @@
                       "number": "pl",
                       "construct": true
                     }
-                  ],
-                  "root": "ז-ו-ז"
+                  ]
                 },
                 {
                   "hebrew": "בֵּיתֶךָ",

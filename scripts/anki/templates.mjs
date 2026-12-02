@@ -3,13 +3,16 @@
 //   Word   Recognize   (turned off for now, see RECOGNIZE_WORDS)
 //                      front: the word, its standard spelling (if any), its clause below it with the word in bold
 //                      back:  meaning, grammar links for the whole word, the clause's translation, one "**part** - meaning (label) → grammar note
-//                             link(s)" per part, root and root meaning, related root words
+//                             link(s)" per part, root and root meaning, the root's other meanings (if any),
+//                             related root words
 //          Produce     front: the meaning, the clause with the word blanked out
 //                      back:  the meaning, the word with its standard spelling (if any) and grammar links under it, then the same as Recognize
 // The Standard field holds the word's standard spelling when it has one, shown in a small line under the word.
 // The Meaning field holds the meaning followed by "(lit. ...)" when the word has a literal meaning. The Grammar
 // field holds the links to the grammar notes for the word as a whole, shown on the back under the meaning
 // (Recognize) or under the word (Produce).
+// RootMeaning holds the senses of the homonym the word comes from; OtherRootMeanings holds the senses of the
+// root's other homonyms, empty for a root without homonyms.
 // The Clause field holds the clause the word is in, with the word in bold, and ClauseTranslation holds the
 // clause's translation.
 //   Line   Produce     front: the line's translation (English to Hebrew)   back: the Hebrew line
@@ -64,6 +67,7 @@ const CSS = `
 .parts .nested strong { font-size: 20px; }
 .root, .related { margin-top: 6px; }
 .related { font-size: 18px; }
+.other { font-size: 15px; color: var(--dim); }
 .related .example { margin-top: 3px; }
 .related .sub { font-size: 15px; text-indent: 0; }
 .related .sub strong { font-size: 18px; }
@@ -82,6 +86,7 @@ const DETAILS = `
 <div dir="ltr" class="details">
 <div class="parts">{{Parts}}</div>
 {{#Root}}<div class="root">Root <strong>{{Root}}</strong> - {{RootMeaning}}</div>{{/Root}}
+{{#OtherRootMeanings}}<div class="other">Other meanings: {{OtherRootMeanings}}</div>{{/OtherRootMeanings}}
 {{#Related}}<div class="related">{{Related}}</div>{{/Related}}
 </div>`;
 
@@ -112,7 +117,7 @@ const WORD_PRODUCE = {
 export const WORD = {
   id: 1761955200001,
   name: "Prayer Trainer: Word",
-  fields: ["Hebrew", "Standard", "Meaning", "Grammar", "Parts", "Root", "RootMeaning", "Related", "Clause", "ClauseTranslation", "Text"],
+  fields: ["Hebrew", "Standard", "Meaning", "Grammar", "Parts", "Root", "RootMeaning", "OtherRootMeanings", "Related", "Clause", "ClauseTranslation", "Text"],
   templates: RECOGNIZE_WORDS ? [WORD_RECOGNIZE, WORD_PRODUCE] : [WORD_PRODUCE],
   css: CSS,
 };

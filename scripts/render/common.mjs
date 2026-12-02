@@ -153,6 +153,27 @@ export function wordRoot(word, roots, file) {
   return root;
 }
 
+// The homonyms of a roots.json entry, or the entry itself as its only meaning group when it has none.
+export const meaningGroups = (entry) => entry.homonyms ?? [entry];
+
+// What the outputs show of a word's root: the senses and related words of the homonym the word comes from (of
+// the entry itself for a root without homonyms), and in others the senses of each of the root's other homonyms.
+// Undefined for a word without a root. Fails on a root missing from roots.json or a homonym it doesn't list.
+export function rootGroup(word, roots, file) {
+  const entry = wordRoot(word, roots, file);
+  if (!entry) return undefined;
+  const groups = meaningGroups(entry);
+  const group = entry.homonyms ? groups.find((h) => h.id === word.homonym) : entry;
+  if (!group) throw new Error(`${file}: ${word.hebrew} names no homonym of ${word.root} (${word.homonym ?? "none"})`);
+  return { senses: group.senses, related: group.related, others: groups.filter((g) => g !== group).map((g) => g.senses) };
+}
+
+// "sense, sense", the root meaning the outputs show.
+export const sensesText = (senses) => senses.join(", ");
+
+// The other homonyms' meanings, "sense, sense; sense", or "" for a root without homonyms.
+export const otherMeaningsText = ({ others }) => others.map(sensesText).join("; ");
+
 // The related words of a word's root to show with the word: at most the first 3, leaving out any whose
 // example is spelled the same as the word, its standard spelling or any of its parts, nested parts included
 // (a maqaf at either end is ignored).

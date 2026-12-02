@@ -14,17 +14,18 @@
 //                     common.mjs and is left out when it is empty; the parts a part is built from follow it,
 //                     indented and smaller
 //   Root              **ר-ו-ט**, empty for words without a root
-//   Root Meaning      meaning from roots.json
+//   Root Meaning      the senses from roots.json of the homonym the word comes from (rootGroup), then, for a
+//                     root with homonyms, "Other meanings: ..." with the senses of its other homonyms, smaller
 //   Other Root Words  the first 3 related words from roots.json that aren't the word itself (relatedFor),
 //                     each as relatedHtml in common.mjs lays it out
 //
 // Not rendered: id, kind.
 //
-// Fails, without writing that text's PDF, on a word whose root is missing from roots.json or on a grammar
+// Fails, without writing that text's PDF, on a word whose root or homonym is missing from roots.json or on a grammar
 // value with no readable name in common.mjs (e.g. one newly added to the schema).
 
 import { join } from "node:path";
-import { escape, htmlPage, lineWords, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
+import { escape, htmlPage, lineWords, meaningText, otherMeaningsText, partsHtml, relatedFor, relatedHtml, ROOT, rootGroup, sensesText, standardHtml } from "./common.mjs";
 
 // ---------------------------------------------------------------------------------------------
 // HTML
@@ -97,19 +98,21 @@ td .sub { padding-left: 4mm; font-size: 9pt; color: #333; }
 td .sub strong { font-size: 11pt; }
 td .src, td .tag { color: #555; font-style: italic; }
 td .tag { font-size: 9pt; }
+td .other { margin-top: 3px; font-size: 9pt; color: #555; }
 `;
 
 const COLUMNS = ["Hebrew", "Meaning", "Word Breakdown", "Root", "Root Meaning", "Other Root Words"];
 
 function wordRow(word, roots, file) {
-  const root = wordRoot(word, roots, file);
+  const root = rootGroup(word, roots, file);
+  const others = root && otherMeaningsText(root);
 
   const cells = [
     `<strong>${escape(word.hebrew)}</strong>${standardHtml(word)}`,
     escape(meaningText(word)),
     partsHtml(word.parts),
     root ? `<strong>${escape(word.root)}</strong>` : "",
-    root ? escape(root.meaning) : "",
+    root ? escape(sensesText(root.senses)) + (others ? `<div class="other">Other meanings: ${escape(others)}</div>` : "") : "",
     relatedFor(word, root).map(relatedHtml).join(""),
   ];
   return `<tr>${cells.map((c) => `<td>${c}</td>`).join("")}</tr>`;

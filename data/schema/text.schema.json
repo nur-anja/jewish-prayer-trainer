@@ -131,10 +131,16 @@
           "items": { "$ref": "#/$defs/part" }
         },
         "root": {
-          "description": "Key into processed/json/roots.json. The root of the word, whenever it has one. Left out only when the root is neither commonly taught nor shared with any other word, biblical or modern Hebrew, names included. A root is kept even when its other words have an unrelated meaning. Names follow the same rule. Function words such as prepositions, adverbs and particles follow the same test. Words with no root, such as pronouns, have none.",
+          "description": "Key into processed/json/roots.json. The root of the word, whenever it has one. Left out only when the root is neither commonly taught nor shared with any other word of the same origin (see roots.schema.json), biblical or modern Hebrew, names included. Names follow the same rule. Function words such as prepositions, adverbs and particles follow the same test. Words with no root, such as pronouns, have none.",
           "$ref": "#/$defs/root"
+        },
+        "homonym": {
+          "description": "The id of the homonym in roots.json that the word comes from. Given exactly when the word's root lists homonyms.",
+          "type": "string",
+          "minLength": 1
         }
-      }
+      },
+      "dependentRequired": { "homonym": ["root"] }
     },
     "part": {
       "description": "One component of a word. Store every grammatical fact the Hebrew marks; outputs decide which ones to print and how to label them.",

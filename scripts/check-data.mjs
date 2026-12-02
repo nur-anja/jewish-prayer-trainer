@@ -6,8 +6,11 @@
 // Checks:
 //   - no object has the same key twice (JSON parsers silently keep only the last one)
 //   - roots.json matches roots.schema.json, every text matches text.schema.json
-//   - every word's root exists in roots.json
-//   - no root lists the same related example twice
+//   - no root has both homonyms and senses or related words of its own (reported more clearly than the schema does)
+//   - no root lists two homonyms with the same id
+//   - every word's root exists in roots.json, and the word names one of its homonyms exactly when the root has homonyms
+//   - every root and every homonym is used by a word in a text
+//   - no root or homonym lists the same related example twice
 //   - a related example with a phrase is one of the phrase's words
 //   - every word with a root has at least 2 related words left to show once the word itself is left out (relatedFor)
 //   - a line's clauses, in order, cover the whole line, with only punctuation, spaces and a blessing's abbreviated opening between them
@@ -17,7 +20,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import Ajv from "ajv/dist/2020.js";
-import { relatedFor } from "./render/common.mjs";
+import { meaningGroups, relatedFor, rootGroup } from "./render/common.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SCHEMA_DIR = join(ROOT, "data", "schema");
@@ -94,14 +97,22 @@ function validate(file, schema, data) {
 
 const roots = load(ROOTS_FILE) ?? {};
 validate(ROOTS_FILE, "roots.schema.json", roots);
-for (const [root, { related = [] }] of Object.entries(roots)) {
-  const seen = new Set();
-  for (const { example, phrase } of related) {
-    if (seen.has(example)) report(ROOTS_FILE, `${root} lists related example ${example} twice`);
-    seen.add(example);
-    if (phrase && !phrase.hebrew.split(/[\s־]+/u).includes(example)) report(ROOTS_FILE, `${root}: phrase ${phrase.hebrew} doesn't contain example ${example}`);
+for (const [root, entry] of Object.entries(roots)) {
+  if (entry.homonyms && ("senses" in entry || "related" in entry)) report(ROOTS_FILE, `${root} has homonyms and also senses or related words of its own`);
+  const ids = (entry.homonyms ?? []).map((h) => h.id);
+  for (const id of new Set(ids)) if (ids.indexOf(id) !== ids.lastIndexOf(id)) report(ROOTS_FILE, `${root} lists homonym ${id} twice`);
+  for (const { id, related = [] } of meaningGroups(entry)) {
+    const name = id ? `${root} (${id})` : root;
+    const seen = new Set();
+    for (const { example, phrase } of related) {
+      if (seen.has(example)) report(ROOTS_FILE, `${name} lists related example ${example} twice`);
+      seen.add(example);
+      if (phrase && !phrase.hebrew.split(/[\s־]+/u).includes(example)) report(ROOTS_FILE, `${name}: phrase ${phrase.hebrew} doesn't contain example ${example}`);
+    }
   }
 }
+// Every root, and every homonym as "root (id)", that a word in a text uses.
+const used = new Set();
 
 // Text left over after taking `pieces` out of `whole` in order, or null if a piece isn't found.
 function leftover(whole, pieces) {
@@ -148,6 +159,20 @@ function checkClauses(file, line) {
   }
 }
 
+// Reports a word whose root is missing, whose homonym doesn't match its root, or that has fewer than 2 related
+// words to show besides itself.
+function checkRoot(file, word) {
+  const entry = roots[word.root];
+  if (!entry) return report(file, `root ${word.root} of ${word.hebrew} is missing from ${ROOTS_FILE}`);
+  const ids = (entry.homonyms ?? []).map((h) => h.id);
+  if (ids.length && !ids.includes(word.homonym)) return report(file, `${word.hebrew} must name one of the homonyms of ${word.root} (${ids.join(", ")}), not ${word.homonym ?? "none"}`);
+  if (!ids.length && word.homonym) return report(file, `${word.hebrew} names homonym ${word.homonym}, but ${word.root} has no homonyms`);
+  used.add(word.root);
+  if (word.homonym) used.add(`${word.root} (${word.homonym})`);
+  const group = rootGroup(word, roots, file);
+  if (relatedFor(word, group).length < 2) report(file, `${word.hebrew} has fewer than 2 related words of ${word.root} to show besides itself`);
+}
+
 const textFiles = readdirSync(JSON_DIR).filter((f) => f.endsWith(".json") && f !== ROOTS_FILE).sort();
 for (const file of textFiles) {
   const text = load(file);
@@ -156,13 +181,17 @@ for (const file of textFiles) {
   for (const section of text.sections ?? []) {
     for (const line of section.lines ?? []) {
       for (const word of (line.clauses ?? []).flatMap((c) => c.words ?? [])) {
-        if (word.root && !(word.root in roots)) report(file, `root ${word.root} of ${word.hebrew} is missing from ${ROOTS_FILE}`);
-        else if (word.root && relatedFor(word, roots[word.root]).length < 2) report(file, `${word.hebrew} has fewer than 2 related words of ${word.root} to show besides itself`);
+        if (word.root) checkRoot(file, word);
         checkStandard(file, word);
       }
       checkClauses(file, line);
     }
   }
+}
+
+for (const [root, entry] of Object.entries(roots)) {
+  if (!used.has(root)) report(ROOTS_FILE, `no word in a text has the root ${root}`);
+  else for (const { id } of entry.homonyms ?? []) if (!used.has(`${root} (${id})`)) report(ROOTS_FILE, `no word in a text comes from homonym ${id} of ${root}`);
 }
 
 if (errors.length) {

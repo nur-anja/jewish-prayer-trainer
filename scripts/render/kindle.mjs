@@ -11,17 +11,18 @@
 //            standard spelling, small, under the word, when it has one
 //            one "**part** - meaning *(label)*" per part; the label follows GRAMMAR LABELS in common.mjs;
 //            the parts a part is built from follow it, indented and smaller
-//            Root **ר-ו-ט** - root meaning
+//            Root **ר-ו-ט** - the senses of the homonym the word comes from (rootGroup), then, for a root
+//            with homonyms, "Other meanings: ..." with the senses of its other homonyms, smaller
 //            the first 3 related words from roots.json that aren't the word itself (relatedFor), each as
 //            relatedHtml in common.mjs lays it out
 //
 // Not rendered: id, kind.
 //
-// Fails, without writing that text's PDF, on a word whose root is missing from roots.json or on a grammar
+// Fails, without writing that text's PDF, on a word whose root or homonym is missing from roots.json or on a grammar
 // value with no readable name in common.mjs (e.g. one newly added to the schema).
 
 import { join } from "node:path";
-import { escape, htmlPage, lineWords, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
+import { escape, htmlPage, lineWords, meaningText, otherMeaningsText, partsHtml, relatedFor, relatedHtml, ROOT, rootGroup, sensesText, standardHtml } from "./common.mjs";
 
 // ---------------------------------------------------------------------------------------------
 // HTML
@@ -81,18 +82,21 @@ h2 + .verse { margin-top: 0; }
 .related .sub strong { font-size: 10pt; }
 .related .src, .related .tag { color: #555; font-style: italic; }
 .related .tag { font-size: 8pt; }
+.other { font-size: 8pt; color: #555; }
 .label { color: #333; }
 `;
 
 function wordCard(word, roots, file) {
-  const root = wordRoot(word, roots, file);
+  const root = rootGroup(word, roots, file);
+  const others = root && otherMeaningsText(root);
   const related = relatedFor(word, root);
   return (
     `<div class="word">` +
     `<div class="word-head"><span class="meaning">${escape(meaningText(word))}</span>` +
     `<span class="he" dir="rtl">${escape(word.hebrew)}${standardHtml(word)}</span></div>` +
     `<div class="parts">${partsHtml(word.parts)}</div>` +
-    (root ? `<div class="root">Root <strong>${escape(word.root)}</strong> - ${escape(root.meaning)}</div>` : "") +
+    (root ? `<div class="root">Root <strong>${escape(word.root)}</strong> - ${escape(sensesText(root.senses))}</div>` : "") +
+    (others ? `<div class="other">Other meanings: ${escape(others)}</div>` : "") +
     (related.length
       ? `<div class="related">${related.map(relatedHtml).join("")}</div>`
       : "") +

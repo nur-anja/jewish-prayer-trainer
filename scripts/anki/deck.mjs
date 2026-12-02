@@ -23,11 +23,11 @@
 // Tags: the text id, "section::<title>" when the section has a title, and "pos::<part of speech>" for
 // every part of a word.
 //
-// Fails on a word whose root is missing from roots.json or on a grammar value with no readable name,
+// Fails on a word whose root or homonym is missing from roots.json or on a grammar value with no readable name,
 // like the PDFs.
 
 import { createHash } from "node:crypto";
-import { escape, meaningText, partsHtml, relatedFor, relatedHtml, wordRoot } from "../render/common.mjs";
+import { escape, meaningText, otherMeaningsText, partsHtml, relatedFor, relatedHtml, rootGroup, sensesText } from "../render/common.mjs";
 import { grammarNotes, wordGrammarNotes } from "../render/grammar-notes.mjs";
 import { CLAUSE, LINE, WORD } from "./templates.mjs";
 
@@ -83,8 +83,8 @@ export function buildDeck(text, roots, file) {
           cursor = position.end;
           const context = highlight(clause.hebrew, position);
 
-          const root = wordRoot(word, roots, file);
-          const signature = JSON.stringify([word.meaning, word.literal, word.standard, word.parts, word.root]);
+          const root = rootGroup(word, roots, file);
+          const signature = JSON.stringify([word.meaning, word.literal, word.standard, word.parts, word.root, word.homonym]);
           const seen = words.get(word.hebrew) ?? [];
           if (seen.includes(signature)) continue;
           const id = seen.length === 0 ? guid(text.id, "word", word.hebrew) : guid(text.id, "word", word.hebrew, word.meaning);
@@ -103,7 +103,8 @@ export function buildDeck(text, roots, file) {
               noteLinks(wordGrammarNotes(word)).trim(),
               partLines(word.parts),
               root ? escape(word.root) : "",
-              root ? escape(root.meaning) : "",
+              root ? escape(sensesText(root.senses)) : "",
+              root ? escape(otherMeaningsText(root)) : "",
               root ? relatedFor(word, root).map(relatedHtml).join("") : "",
               context,
               escape(clause.translation),

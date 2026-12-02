@@ -2,29 +2,64 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "roots.schema.json",
   "title": "Roots",
-  "description": "Shared list of roots, referenced by words in all texts. Stored in processed/json/roots.json, keyed by root (e.g. \"ש-מ-ר\").",
+  "description": "Shared list of roots, referenced by words in all texts. Stored in processed/json/roots.json, keyed by root (e.g. \"ש-מ-ר\"). Words of different origins can share a root's letters; each origin is a homonym of the root. Two meanings have one origin when Klein's dictionary derives one from the other, or both from one base, as certain or probable; for a word Klein leaves out, BDB decides. A link the dictionary calls possible or uncertain, or gives only as some scholars' view, doesn't make one origin. Meanings of one origin are senses of one homonym, however far they have drifted apart. Only the homonyms that some word in a text comes from are listed.",
   "type": "object",
   "propertyNames": { "$ref": "text.schema.json#/$defs/root" },
   "additionalProperties": { "$ref": "#/$defs/root" },
   "$defs": {
     "root": {
+      "description": "A root whose words in the texts all come from one homonym has that homonym's senses and related words directly. A root whose words in the texts come from two or more homonyms lists them in homonyms instead, and has no senses or related words of its own.",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["senses", "related"],
+          "properties": {
+            "senses": { "$ref": "#/$defs/senses" },
+            "related": { "$ref": "#/$defs/related" }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["homonyms"],
+          "properties": {
+            "homonyms": {
+              "description": "The homonyms that words in the texts come from, in the order of Klein's dictionary.",
+              "type": "array",
+              "minItems": 2,
+              "items": { "$ref": "#/$defs/homonym" }
+            }
+          }
+        }
+      ]
+    },
+    "homonym": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["meaning", "related"],
+      "required": ["id", "senses", "related"],
       "properties": {
-        "meaning": {
-          "description": "Core meaning of the root. A root with several unrelated meanings lists them all, separated by semicolons.",
+        "id": {
+          "description": "A short lowercase English label taken from the homonym's first sense, unique within the root. Words with the root name it in their homonym field.",
           "type": "string",
-          "minLength": 1
+          "pattern": "^[a-z]+( [a-z]+)*$"
         },
-        "related": {
-          "description": "3 to 4 words sharing the root, so that a word with the root still has at least 2 left when the outputs leave out the word itself. The outputs show at most the first 3 that are left. Ordered by how commonly a traditional or religious Jew in the diaspora hears the word, most common first, whatever its type. Each example appears only once.",
-          "type": "array",
-          "minItems": 3,
-          "maxItems": 4,
-          "items": { "$ref": "#/$defs/relatedWord" }
-        }
+        "senses": { "$ref": "#/$defs/senses" },
+        "related": { "$ref": "#/$defs/related" }
       }
+    },
+    "senses": {
+      "description": "The meanings of one origin that the words in the texts or the related words have, each as a short English gloss, starting with the meaning the others developed from.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "related": {
+      "description": "3 to 4 words of the senses' origin, so that a word from it still has at least 2 left when the outputs leave out the word itself. The outputs show at most the first 3 that are left. Ordered by how commonly a traditional or religious Jew in the diaspora hears the word, most common first, whatever its type. Each example appears only once.",
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 4,
+      "items": { "$ref": "#/$defs/relatedWord" }
     },
     "relatedWord": {
       "type": "object",

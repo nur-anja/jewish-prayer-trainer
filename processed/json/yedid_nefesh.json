@@ -400,8 +400,7 @@
                       "number": "sg",
                       "construct": true
                     }
-                  ],
-                  "root": "נ-ו-ף"
+                  ]
                 },
                 {
                   "hebrew": "צוּף",
@@ -528,7 +527,8 @@
                       "number": "sg"
                     }
                   ],
-                  "root": "ע-ל-ם"
+                  "root": "ע-ל-ם",
+                  "homonym": "eternity"
                 }
               ]
             },
@@ -917,7 +917,8 @@
                       "number": "sg"
                     }
                   ],
-                  "root": "ע-ל-ם"
+                  "root": "ע-ל-ם",
+                  "homonym": "eternity"
                 }
               ]
             }
@@ -1361,7 +1362,8 @@
                       "number": "sg"
                     }
                   ],
-                  "root": "ע-ל-ם"
+                  "root": "ע-ל-ם",
+                  "homonym": "hide"
                 }
               ]
             }
@@ -1825,7 +1827,8 @@
                       "number": "sg"
                     }
                   ],
-                  "root": "ע-ל-ם"
+                  "root": "ע-ל-ם",
+                  "homonym": "eternity"
                 }
               ]
             }
