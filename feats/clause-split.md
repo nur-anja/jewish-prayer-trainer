@@ -142,3 +142,60 @@ Hamalach Hagoel is split at the revia on מִכָּל־רָע, the main division
 ### Related call, kept as is
 
 Hanerot Halalu also makes the phrase after a comma its own clause, though it belongs to the verb before it ("through Your holy priests"). The schema's "usually ending at a comma" supports this.
+
+## Tried: a clause rule without commas
+
+Status: tried and dropped. The original rule was restored; this section keeps the attempt and the rule it led to, in case the question comes back (for example if a punctuation style is chosen, see [punctuation-style](punctuation-style.md)).
+
+### Question
+
+Two sentences of the clause rule rely on Hebrew punctuation, and the punctuation of a prayer is an editor's choice:
+
+> a clause with its verb (or, without a verb, what it says about its subject) and everything attached to it, usually ending at a comma. Verbs joined by ו that share their subject, with no comma between them, are in one clause; a verb with a subject of its own starts a new clause.
+
+Can they be stated by grammar alone, so that punctuation decides nothing in the data? Raised with Sim Shalom, whose punctuation differs between siddurim.
+
+### What the comma decides
+
+Checked over all 12 texts: 8 clauses with more than one verb in the past, future, imperative or present form, and 19 boundaries between verbs that share their subject. In every case the comma marks one thing: whether the earlier verb has words of its own, not shared with the next verb.
+
+| Case | Between the verbs | Clauses |
+|---|---|---|
+| "I will trust and not be afraid" (Havdala) | Only a negation | One |
+| "who has kept us alive and sustained us and brought us to this time" (Chanukah candles) | Nothing; each "us" is a suffix | One |
+| "that You will accustom us to Your Torah, and attach us to Your commandments" (Birkot HaShachar) | A phrase of the earlier verb alone | Two |
+
+### Resulting rule
+
+Replacing both sentences, after several rounds:
+
+> A verb in the past, future, imperative or present form starts a new clause when its subject differs from the previous one's, or when the previous one has an object or phrase that it doesn't share (suffixes, particles and adverbs don't count). A one-word clause joins the neighbouring clause in its line or half-verse that shares its subject or object, or else the one before it; a line or half-verse of one word is one clause.
+
+It gives the same clauses as today in all 12 texts. What each part is for:
+
+| Part | Why it is needed |
+|---|---|
+| "in the past, future, imperative or present form" | Infinitives and participles aren't the verb of a clause. Without this, 10 existing clauses split, such as "and bend our inclination ‖ to subjugate itself to You" |
+| "an object or phrase that it doesn't share" | The outcome wanted: a clause is one predication, and it ends where a verb has words of its own. A phrase both verbs share doesn't split them |
+| "suffixes, particles and adverbs don't count" | Keeps Shehecheyanu (object suffixes) and "have mercy, please, and do not hide" (Yedid Nefesh) in one clause each. An earlier wording, "a phrase built on a noun or pronoun", also left out objects that are infinitive phrases |
+| The one-word sentence | Eshet Chayil verse 6, וַתִּקָּחֵהוּ, would otherwise be a one-word clause: "a field" is the object of "considered" alone. Today it stays only because there is no comma before it |
+
+Without the condition on unshared objects and phrases, every verb sharing a subject would be in one clause: the requests of Birkot HaShachar's "may it be the will" would become one clause of about 57 words, cut by word counts instead of by request.
+
+### Why it was dropped
+
+- Too complicated for what it fixes: the original rule matches all 12 texts, and its comma conditions only matter if a text's punctuation is changed.
+- The original rule handles infinitives and participles without saying so: they are part of "everything attached to" the clause's verb, and the Shema infinitives joined by ו ("when you sit in your house and when you walk on the way") have no comma between them. A shorter rule without the comma, limited to verbs joined by ו, splits that Shema clause, and fixing it needs the form condition above.
+- An intermediate version was applied to the schema and reverted: it said "a verb" without the form condition, so it contradicted the 10 clauses above.
+
+### Also considered
+
+Following the grammatical definition of a clause instead: each verb in the past, future, imperative or present form starts a clause, and a one-word clause joins a neighbour. Simpler to state, but it splits three clauses that read as one unit today:
+
+| Text | First clause | Second clause |
+|---|---|---|
+| Chanukah candles | שֶׁהֶחֱיָנוּ וְקִיְּמָנוּ | וְהִגִּיעָנוּ לַזְּמַן הַזֶּה |
+| Yedid Nefesh | וְחוּסָה נָא | וְאַל תִּתְעַלָּם |
+| Yedid Nefesh | הִגָּלֶה נָא | וּפְרֹס חֲבִיבִי עָלַי |
+
+It also needs to say which neighbour a one-word clause joins: joining the clause before it would move "I will trust" (Havdala) into "Behold, God is my salvation".

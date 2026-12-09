@@ -4889,6 +4889,40 @@
       }
     ]
   },
+  "צ-ד-ק": {
+    "meaning": "righteous, just",
+    "related": [
+      {
+        "example": "צְדָקָה",
+        "meaning": "charity, righteousness",
+        "type": "jewish",
+        "transliteration": "tzedakah",
+        "explanation": "Giving money to the poor and to good causes, a religious duty."
+      },
+      {
+        "example": "צַדִּיק",
+        "meaning": "righteous person",
+        "type": "jewish",
+        "transliteration": "tzaddik",
+        "explanation": "A righteous, saintly person."
+      },
+      {
+        "example": "צֶדֶק",
+        "meaning": "justice",
+        "type": "text",
+        "phrase": {
+          "hebrew": "צֶדֶק צֶדֶק תִּרְדֹּף",
+          "meaning": "justice, justice you shall pursue"
+        },
+        "source": "Deuteronomy 16:20"
+      },
+      {
+        "example": "צוֹדֵק",
+        "meaning": "right",
+        "type": "modern"
+      }
+    ]
+  },
   "צ-ו-ה": {
     "meaning": "to command",
     "related": [
@@ -5828,6 +5862,36 @@
       }
     ]
   },
+  "ש-י-ם": {
+    "meaning": "to put, place",
+    "related": [
+      {
+        "example": "שִׂים",
+        "meaning": "place",
+        "type": "text",
+        "phrase": {
+          "hebrew": "שִׂים שָׁלוֹם",
+          "meaning": "place peace"
+        },
+        "source": "Amidah: Sim Shalom"
+      },
+      {
+        "example": "וְיָשֵׂם",
+        "meaning": "and may He place",
+        "type": "text",
+        "phrase": {
+          "hebrew": "וְיָשֵׂם לְךָ שָׁלוֹם",
+          "meaning": "and may He place peace for you"
+        },
+        "source": "Numbers 6:26"
+      },
+      {
+        "example": "שָׂם",
+        "meaning": "put",
+        "type": "modern"
+      }
+    ]
+  },
   "ש-י-ר": {
     "meaning": "to sing",
     "related": [
@@ -6281,6 +6345,27 @@
         "example": "שִׁנַּיִם",
         "meaning": "teeth",
         "type": "modern"
+      }
+    ]
+  },
+  "ש-ע-ה": {
+    "meaning": "to turn, regard; hour",
+    "related": [
+      {
+        "example": "שָׁעָה",
+        "meaning": "hour",
+        "type": "modern"
+      },
+      {
+        "example": "שָׁעוֹן",
+        "meaning": "clock, watch",
+        "type": "modern"
+      },
+      {
+        "example": "וַיִּשַׁע",
+        "meaning": "and He regarded",
+        "type": "text",
+        "source": "Genesis 4:4"
       }
     ]
   },
