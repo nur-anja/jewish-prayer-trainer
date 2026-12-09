@@ -14,6 +14,27 @@ How should the Hebrew of a text be punctuated when its source has no punctuation
 - The English translation already follows English punctuation rules.
 - First raised with Sim Shalom, where siddurim differ: some have almost no commas, some put a comma between every list item.
 
+## How Sim Shalom was punctuated
+
+The clauses were decided first and the commas placed after them, so the comma conditions of the clause rule decided nothing:
+
+1. The text was first written with commas roughly as siddurim have them, including commas inside the lists.
+2. The lines were divided into clauses by grammar: the closing blessing splits after its opening words, as in Birkot HaShachar, and the clause starting with "for" in line 2 is a clause of its own.
+3. Three clauses had more than 7 words; the clause rule's three ranking tests chose their cuts.
+4. A comma was put at each clause boundary inside a line, and the commas that fell inside a clause were removed:
+
+| Comma | Line | Kept or removed | Why |
+|---|---|---|---|
+| after וְרַחֲמִים | 1 | Kept | Cut of a long clause |
+| after וּבְרָכָה | 1 | Removed | Inside a clause |
+| after פָּנֶיךָ (before כִּי) | 2 | Kept | Clause boundary |
+| after אֱלֹהֵינוּ | 2 | Kept | Cut of a long clause |
+| after חֶסֶד | 2 | Removed | Inside a clause |
+| after יִשְׂרָאֵל | 3 | Kept | Cut of a long clause |
+| after יְיָ | 4 | Kept | Clause boundary |
+
+The comma conditions couldn't have decided anything: Sim Shalom has no two verbs joined by ו, and every boundary was decided by grammar or by the cutting tests. In a text whose punctuation we choose and that has verbs joined by ו with a shared subject, choosing the comma between them would also choose the clauses; that case is still open.
+
 ## Options
 
 | Option | For | Against |
