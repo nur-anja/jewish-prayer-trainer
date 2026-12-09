@@ -1,0 +1,1055 @@
+{
+  "id": "sim_shalom",
+  "title": "Amidah: Sim Shalom",
+  "kind": "prose",
+  "sections": [
+    {
+      "lines": [
+        {
+          "hebrew": "שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶסֶד וְרַחֲמִים, עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּךָ.",
+          "translation": "Place peace, goodness and blessing, grace and kindness and mercy, upon us and upon all of Israel Your people.",
+          "clauses": [
+            {
+              "hebrew": "שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶסֶד וְרַחֲמִים",
+              "translation": "Place peace, goodness and blessing, grace and kindness and mercy",
+              "words": [
+                {
+                  "hebrew": "שִׂים",
+                  "meaning": "place",
+                  "parts": [
+                    {
+                      "hebrew": "שִׂים",
+                      "meaning": "place",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "imperative",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-י-ם"
+                },
+                {
+                  "hebrew": "שָׁלוֹם",
+                  "meaning": "peace",
+                  "parts": [
+                    {
+                      "hebrew": "שָׁלוֹם",
+                      "meaning": "peace",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ל-ם"
+                },
+                {
+                  "hebrew": "טוֹבָה",
+                  "meaning": "goodness",
+                  "parts": [
+                    {
+                      "hebrew": "טוֹבָה",
+                      "meaning": "goodness",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ט-ו-ב"
+                },
+                {
+                  "hebrew": "וּבְרָכָה",
+                  "meaning": "and blessing",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "בְּרָכָה",
+                      "meaning": "blessing",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ב-ר-ך"
+                },
+                {
+                  "hebrew": "חֵן",
+                  "meaning": "grace",
+                  "parts": [
+                    {
+                      "hebrew": "חֵן",
+                      "meaning": "grace, favor",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ח-נ-ן"
+                },
+                {
+                  "hebrew": "וָחֶסֶד",
+                  "meaning": "and kindness",
+                  "parts": [
+                    {
+                      "hebrew": "וָ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "חֶסֶד",
+                      "meaning": "kindness",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ח-ס-ד"
+                },
+                {
+                  "hebrew": "וְרַחֲמִים",
+                  "meaning": "and mercy",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "רַחֲמִים",
+                      "meaning": "mercy",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ר-ח-ם"
+                }
+              ]
+            },
+            {
+              "hebrew": "עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּךָ",
+              "translation": "upon us and upon all of Israel Your people",
+              "words": [
+                {
+                  "hebrew": "עָלֵינוּ",
+                  "meaning": "upon us",
+                  "parts": [
+                    {
+                      "hebrew": "עַל־",
+                      "meaning": "upon",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "־ֵינוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ע-ל-ה"
+                },
+                {
+                  "hebrew": "וְעַל",
+                  "meaning": "and upon",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "עַל",
+                      "meaning": "upon",
+                      "pos": "preposition"
+                    }
+                  ],
+                  "root": "ע-ל-ה"
+                },
+                {
+                  "hebrew": "כָּל",
+                  "meaning": "all of",
+                  "parts": [
+                    {
+                      "hebrew": "כָּל",
+                      "meaning": "all of, every",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "כ-ל-ל"
+                },
+                {
+                  "hebrew": "יִשְׂרָאֵל",
+                  "meaning": "Israel",
+                  "parts": [
+                    {
+                      "hebrew": "יִשְׂרָאֵל",
+                      "meaning": "Israel",
+                      "pos": "name",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ר-ה"
+                },
+                {
+                  "hebrew": "עַמֶּךָ",
+                  "meaning": "Your people",
+                  "parts": [
+                    {
+                      "hebrew": "עַם",
+                      "meaning": "people of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֶךָ",
+                      "meaning": "Your",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-מ-ם"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hebrew": "בָּרְכֵנוּ אָבִינוּ כֻּלָּנוּ כְּאֶחָד בְּאוֹר פָּנֶיךָ, כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ יְיָ אֱלֹהֵינוּ, תּוֹרַת חַיִּים וְאַהֲבַת חֶסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם.",
+          "translation": "Bless us, our Father, all of us as one, with the light of Your face, for by the light of Your face You gave to us, the LORD our God, the Torah of life and love of kindness and righteousness and blessing and mercy and life and peace.",
+          "clauses": [
+            {
+              "hebrew": "בָּרְכֵנוּ אָבִינוּ כֻּלָּנוּ כְּאֶחָד בְּאוֹר פָּנֶיךָ",
+              "translation": "Bless us, our Father, all of us as one, with the light of Your face",
+              "words": [
+                {
+                  "hebrew": "בָּרְכֵנוּ",
+                  "meaning": "bless us",
+                  "parts": [
+                    {
+                      "hebrew": "בָּרֵךְ",
+                      "meaning": "bless",
+                      "pos": "verb",
+                      "binyan": "piel",
+                      "form": "imperative",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    },
+                    {
+                      "hebrew": "־ֵנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ב-ר-ך"
+                },
+                {
+                  "hebrew": "אָבִינוּ",
+                  "meaning": "our Father",
+                  "parts": [
+                    {
+                      "hebrew": "אֲבִי",
+                      "meaning": "father of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ִינוּ",
+                      "meaning": "our",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "א-ב-ה"
+                },
+                {
+                  "hebrew": "כֻּלָּנוּ",
+                  "meaning": "all of us",
+                  "parts": [
+                    {
+                      "hebrew": "כָּל",
+                      "meaning": "all of, every",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ָנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "כ-ל-ל"
+                },
+                {
+                  "hebrew": "כְּאֶחָד",
+                  "meaning": "as one",
+                  "parts": [
+                    {
+                      "hebrew": "כְּ־",
+                      "meaning": "as",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "אֶחָד",
+                      "meaning": "one",
+                      "pos": "numeral",
+                      "gender": "masc"
+                    }
+                  ],
+                  "root": "א-ח-ד"
+                },
+                {
+                  "hebrew": "בְּאוֹר",
+                  "meaning": "with light of",
+                  "parts": [
+                    {
+                      "hebrew": "בְּ־",
+                      "meaning": "with",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "אוֹר",
+                      "meaning": "light of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "א-ו-ר"
+                },
+                {
+                  "hebrew": "פָּנֶיךָ",
+                  "meaning": "Your face",
+                  "parts": [
+                    {
+                      "hebrew": "פְּנֵי",
+                      "meaning": "face of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֶיךָ",
+                      "meaning": "Your",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "פ-נ-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ יְיָ אֱלֹהֵינוּ",
+              "translation": "for by the light of Your face You gave to us, the LORD our God",
+              "words": [
+                {
+                  "hebrew": "כִּי",
+                  "meaning": "for",
+                  "parts": [
+                    {
+                      "hebrew": "כִּי",
+                      "meaning": "for, that",
+                      "pos": "conjunction"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "בְאוֹר",
+                  "meaning": "by light of",
+                  "parts": [
+                    {
+                      "hebrew": "בְ־",
+                      "meaning": "by",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "אוֹר",
+                      "meaning": "light of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "א-ו-ר"
+                },
+                {
+                  "hebrew": "פָּנֶיךָ",
+                  "meaning": "Your face",
+                  "parts": [
+                    {
+                      "hebrew": "פְּנֵי",
+                      "meaning": "face of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֶיךָ",
+                      "meaning": "Your",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "פ-נ-ה"
+                },
+                {
+                  "hebrew": "נָתַתָּ",
+                  "meaning": "You gave",
+                  "parts": [
+                    {
+                      "hebrew": "נָתַתָּ",
+                      "meaning": "You gave",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "past",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "נ-ת-ן"
+                },
+                {
+                  "hebrew": "לָּנוּ",
+                  "meaning": "to us",
+                  "parts": [
+                    {
+                      "hebrew": "לְ־",
+                      "meaning": "to",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "־ָנוּ",
+                      "meaning": "us",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "יְיָ",
+                  "meaning": "the LORD",
+                  "parts": [
+                    {
+                      "hebrew": "יְיָ",
+                      "meaning": "the LORD",
+                      "pos": "name",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ה-י-ה"
+                },
+                {
+                  "hebrew": "אֱלֹהֵינוּ",
+                  "meaning": "our God",
+                  "parts": [
+                    {
+                      "hebrew": "אֱלֹהֵי",
+                      "meaning": "God of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֵינוּ",
+                      "meaning": "our",
+                      "pos": "pronoun-suffix",
+                      "person": 1,
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "א-ל-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "תּוֹרַת חַיִּים וְאַהֲבַת חֶסֶד וּצְדָקָה",
+              "translation": "the Torah of life and love of kindness and righteousness",
+              "words": [
+                {
+                  "hebrew": "תּוֹרַת",
+                  "meaning": "Torah of",
+                  "parts": [
+                    {
+                      "hebrew": "תּוֹרַת",
+                      "meaning": "Torah of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg",
+                      "construct": true,
+                      "pattern": "tav-prefix"
+                    }
+                  ],
+                  "root": "י-ר-ה"
+                },
+                {
+                  "hebrew": "חַיִּים",
+                  "meaning": "life",
+                  "parts": [
+                    {
+                      "hebrew": "חַיִּים",
+                      "meaning": "life",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ח-י-ה"
+                },
+                {
+                  "hebrew": "וְאַהֲבַת",
+                  "meaning": "and love of",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "אַהֲבַת",
+                      "meaning": "love of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "א-ה-ב"
+                },
+                {
+                  "hebrew": "חֶסֶד",
+                  "meaning": "kindness",
+                  "parts": [
+                    {
+                      "hebrew": "חֶסֶד",
+                      "meaning": "kindness",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ח-ס-ד"
+                },
+                {
+                  "hebrew": "וּצְדָקָה",
+                  "meaning": "and righteousness",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "צְדָקָה",
+                      "meaning": "righteousness, charity",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "צ-ד-ק"
+                }
+              ]
+            },
+            {
+              "hebrew": "וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם",
+              "translation": "and blessing and mercy and life and peace",
+              "words": [
+                {
+                  "hebrew": "וּבְרָכָה",
+                  "meaning": "and blessing",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "בְּרָכָה",
+                      "meaning": "blessing",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ב-ר-ך"
+                },
+                {
+                  "hebrew": "וְרַחֲמִים",
+                  "meaning": "and mercy",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "רַחֲמִים",
+                      "meaning": "mercy",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ר-ח-ם"
+                },
+                {
+                  "hebrew": "וְחַיִּים",
+                  "meaning": "and life",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "חַיִּים",
+                      "meaning": "life",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "pl"
+                    }
+                  ],
+                  "root": "ח-י-ה"
+                },
+                {
+                  "hebrew": "וְשָׁלוֹם",
+                  "meaning": "and peace",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "שָׁלוֹם",
+                      "meaning": "peace",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ל-ם"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hebrew": "וְטוֹב בְּעֵינֶיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל, בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶךָ.",
+          "translation": "And it is good in Your eyes to bless Your people Israel at every time and at every hour with Your peace.",
+          "clauses": [
+            {
+              "hebrew": "וְטוֹב בְּעֵינֶיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל",
+              "translation": "And it is good in Your eyes to bless Your people Israel",
+              "words": [
+                {
+                  "hebrew": "וְטוֹב",
+                  "meaning": "and good",
+                  "parts": [
+                    {
+                      "hebrew": "וְ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "טוֹב",
+                      "meaning": "good",
+                      "pos": "adjective",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ט-ו-ב"
+                },
+                {
+                  "hebrew": "בְּעֵינֶיךָ",
+                  "meaning": "in Your eyes",
+                  "parts": [
+                    {
+                      "hebrew": "בְּ־",
+                      "meaning": "in",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "עֵינֵי",
+                      "meaning": "eyes of",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "dual",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֶיךָ",
+                      "meaning": "Your",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-י-ן"
+                },
+                {
+                  "hebrew": "לְבָרֵךְ",
+                  "meaning": "to bless",
+                  "parts": [
+                    {
+                      "hebrew": "לְבָרֵךְ",
+                      "meaning": "to bless",
+                      "pos": "verb",
+                      "binyan": "piel",
+                      "form": "infinitive-construct"
+                    }
+                  ],
+                  "root": "ב-ר-ך"
+                },
+                {
+                  "hebrew": "אֶת",
+                  "meaning": "(marks the direct object)",
+                  "parts": [
+                    {
+                      "hebrew": "אֵת",
+                      "meaning": "(marks the direct object)",
+                      "pos": "particle"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "עַמְּךָ",
+                  "meaning": "Your people",
+                  "parts": [
+                    {
+                      "hebrew": "עַם",
+                      "meaning": "people of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ְךָ",
+                      "meaning": "Your",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-מ-ם"
+                },
+                {
+                  "hebrew": "יִשְׂרָאֵל",
+                  "meaning": "Israel",
+                  "parts": [
+                    {
+                      "hebrew": "יִשְׂרָאֵל",
+                      "meaning": "Israel",
+                      "pos": "name",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ר-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶךָ",
+              "translation": "at every time and at every hour with Your peace",
+              "words": [
+                {
+                  "hebrew": "בְּכָל",
+                  "meaning": "at every",
+                  "parts": [
+                    {
+                      "hebrew": "בְּ־",
+                      "meaning": "at",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "כָּל",
+                      "meaning": "all of, every",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "כ-ל-ל"
+                },
+                {
+                  "hebrew": "עֵת",
+                  "meaning": "time",
+                  "parts": [
+                    {
+                      "hebrew": "עֵת",
+                      "meaning": "time",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-ת-ת"
+                },
+                {
+                  "hebrew": "וּבְכָל",
+                  "meaning": "and at every",
+                  "parts": [
+                    {
+                      "hebrew": "וּ־",
+                      "meaning": "and",
+                      "pos": "conjunction"
+                    },
+                    {
+                      "hebrew": "בְ־",
+                      "meaning": "at",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "כָּל",
+                      "meaning": "all of, every",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    }
+                  ],
+                  "root": "כ-ל-ל"
+                },
+                {
+                  "hebrew": "שָׁעָה",
+                  "meaning": "hour",
+                  "parts": [
+                    {
+                      "hebrew": "שָׁעָה",
+                      "meaning": "hour",
+                      "pos": "noun",
+                      "gender": "fem",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ע-ה"
+                },
+                {
+                  "hebrew": "בִּשְׁלוֹמֶךָ",
+                  "meaning": "with Your peace",
+                  "parts": [
+                    {
+                      "hebrew": "בִּ־",
+                      "meaning": "with",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "שְׁלוֹם",
+                      "meaning": "peace of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־ֶךָ",
+                      "meaning": "Your",
+                      "pos": "pronoun-suffix",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ל-ם"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, הַמְבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם.",
+          "translation": "Blessed are You, the LORD, Who blesses His people Israel with peace.",
+          "clauses": [
+            {
+              "hebrew": "בָּרוּךְ אַתָּה יְיָ",
+              "translation": "Blessed are You, the LORD",
+              "words": [
+                {
+                  "hebrew": "בָּרוּךְ",
+                  "meaning": "blessed",
+                  "parts": [
+                    {
+                      "hebrew": "בָּרוּךְ",
+                      "meaning": "blessed",
+                      "pos": "verb",
+                      "binyan": "paal",
+                      "form": "passive-participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ב-ר-ך"
+                },
+                {
+                  "hebrew": "אַתָּה",
+                  "meaning": "You",
+                  "parts": [
+                    {
+                      "hebrew": "אַתָּה",
+                      "meaning": "You",
+                      "pos": "pronoun",
+                      "type": "personal",
+                      "person": 2,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "יְיָ",
+                  "meaning": "the LORD",
+                  "parts": [
+                    {
+                      "hebrew": "יְיָ",
+                      "meaning": "the LORD",
+                      "pos": "name",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ה-י-ה"
+                }
+              ]
+            },
+            {
+              "hebrew": "הַמְבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם",
+              "translation": "Who blesses His people Israel with peace",
+              "words": [
+                {
+                  "hebrew": "הַמְבָרֵךְ",
+                  "meaning": "the One who blesses",
+                  "parts": [
+                    {
+                      "hebrew": "הַ־",
+                      "meaning": "the",
+                      "pos": "article"
+                    },
+                    {
+                      "hebrew": "מְבָרֵךְ",
+                      "meaning": "blessing",
+                      "pos": "verb",
+                      "binyan": "piel",
+                      "form": "participle",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ב-ר-ך"
+                },
+                {
+                  "hebrew": "אֶת",
+                  "meaning": "(marks the direct object)",
+                  "parts": [
+                    {
+                      "hebrew": "אֵת",
+                      "meaning": "(marks the direct object)",
+                      "pos": "particle"
+                    }
+                  ]
+                },
+                {
+                  "hebrew": "עַמּוֹ",
+                  "meaning": "His people",
+                  "parts": [
+                    {
+                      "hebrew": "עַם",
+                      "meaning": "people of",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg",
+                      "construct": true
+                    },
+                    {
+                      "hebrew": "־וֹ",
+                      "meaning": "His",
+                      "pos": "pronoun-suffix",
+                      "person": 3,
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ע-מ-ם"
+                },
+                {
+                  "hebrew": "יִשְׂרָאֵל",
+                  "meaning": "Israel",
+                  "parts": [
+                    {
+                      "hebrew": "יִשְׂרָאֵל",
+                      "meaning": "Israel",
+                      "pos": "name",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ר-ה"
+                },
+                {
+                  "hebrew": "בַּשָּׁלוֹם",
+                  "meaning": "with the peace",
+                  "parts": [
+                    {
+                      "hebrew": "בַּ־",
+                      "meaning": "with the",
+                      "pos": "preposition"
+                    },
+                    {
+                      "hebrew": "שָׁלוֹם",
+                      "meaning": "peace",
+                      "pos": "noun",
+                      "gender": "masc",
+                      "number": "sg"
+                    }
+                  ],
+                  "root": "ש-ל-ם"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
