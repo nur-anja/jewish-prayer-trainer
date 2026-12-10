@@ -25,6 +25,11 @@
 - Write and edit the notes in grammar/ by grammar/conventions.md.
 - Where following a convention would make a note wrong or harder to understand, don't follow it there, and say in the reply which convention was set aside and why.
 
+## Chunking
+
+- When discussing how lines are split into chunks, use generative grammar terms, explain each term and give an example.
+- In the chunking rule (data/schema/chunking.md), use generative grammar terms only.
+
 ## Writing rules
 
 - Write rules (in the schemas, skills and conventions) in clear, generic terms that can't be misread. Try to avoid examples. Add an example only when ambiguity is unavoidable.
