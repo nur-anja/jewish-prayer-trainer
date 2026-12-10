@@ -12,17 +12,17 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 
 - A part of 5 words or fewer isn't split.
 - No split leaves a part of fewer than 3 words; a shorter piece joins its closest sister.
-- A poem's verse is first split into its two halves, under the same two limits.
+- A poem's verse is first always split into its two halves, whatever their length.
 - Then splits are tried in order of attachment, loosest first: coordinated and subordinate clauses; non-finite and sentential adjuncts; phrase adjuncts; subject and predicate, head and heavy complement, relative clauses; then splits inside phrases, such as between list items.
 - Cantillation isn't used.
 
 ### Changed from the rule below
 
-- A poem's verse is split into its halves only when it has more than 5 words and each half has at least 3; the old rule always split it. A short verse is already short enough to give context on a word card.
 - The split parts are called chunks, not clauses, so that "clause" means only the grammatical term. The JSON field `clauses`, the Anki note type Clause and its fields were renamed with it. The sections below were written before the rename: "clause" there means a chunk.
 - A line of 5 words or fewer is never split. The old rule also split short lines at a change of subject or after a relative clause.
 - The limit is 5 words, not 7, so infinitive phrases, time phrases, heavy objects and long lists are split off more often.
-- The minimum of 3 words has no exceptions; the old rule allowed shorter parts after a relative clause.
+- The minimum of 3 words has one exception, the split between a poem verse's halves; the old rule also allowed shorter parts after a relative clause.
+- A poem's verse is split into its halves even when it has 5 words or fewer, so every verse of a poem is split the same way.
 
 ### Still open
 
