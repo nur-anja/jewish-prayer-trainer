@@ -7,11 +7,11 @@ How a line of a text is split into its chunks (`chunks` in data/schema/text.sche
 - **Heavy Constituent (XP_heavy):** Any phrase XP that either **(a)** spans ≥ **4 terminals**, or **(b)** embeds a **PP**, **CP**, **TP**, or **coordinated projection (&P)**. All other constituents are **Light**.
 - **Halt Condition:** Stop splitting any constituent containing ≤ **5 terminals**.
 - **Floor Constraint:** Reject any split yielding a substring of **< 3 terminals**; merge orphans (1-2 terminals) into the sister node with which they share the closest c-command/projection bond.
-- **Traversal Order:** Split a poem's verse into its halves first, then apply the splitting hierarchy top-down from **Level 1 to Level 5**, advancing to the next level only if a resulting node still exceeds 5 terminals.
+- **Traversal Order:** Apply the splitting hierarchy top-down from **Level 1 to Level 5**, advancing to the next level only if a resulting node still exceeds 5 terminals.
 
 ## Poem verse halves
 
-In a poem whose verses are made of two halves, always split a verse between its two halves. The Halt Condition and the Floor Constraint don't apply to this split.
+In a poem whose verses are made of two halves, a verse is always split between its two halves before the splitting hierarchy, which then applies to each half. The Halt Condition and the Floor Constraint don't apply to this split.
 
 ## Splitting hierarchy (loosest to tightest attachment)
 
