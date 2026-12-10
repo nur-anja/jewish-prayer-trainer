@@ -51,10 +51,10 @@
       "description": "The smallest natural unit of the text: a verse of a poem, a pasuk, or a sentence of text that isn't a pasuk. A verse of a poem made of two halves (hemistichs) is one line holding both halves, with a comma between them. A response added after a pasuk, such as כֵּן תִּהְיֶה לָּנוּ, is its own line.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["hebrew", "translation", "clauses"],
+      "required": ["hebrew", "translation", "chunks"],
       "properties": {
         "hebrew": {
-          "description": "The full line, with nikud, keeping its punctuation, such as the sof pasuk ׃. When the source has no punctuation, a verse from the Tanakh ends with ׃ and has a comma between its clauses, and nowhere else. A blessing's opening formula בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם is written as the abbreviation בא״י אמ״ה, without nikud; the abbreviation is in no clause, so its words get no breakdown.",
+          "description": "The full line, with nikud, keeping its punctuation, such as the sof pasuk ׃. When the source has no punctuation, a verse from the Tanakh ends with ׃ and has a comma between its chunks, and nowhere else. A blessing's opening formula בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם is written as the abbreviation בא״י אמ״ה, without nikud; the abbreviation is in no chunk, so its words get no breakdown.",
           "type": "string",
           "minLength": 1
         },
@@ -63,11 +63,11 @@
           "type": "string",
           "minLength": 1
         },
-        "clauses": {
-          "description": "The line divided into its clauses, in order. Together they cover the whole line: only punctuation, spaces and the abbreviation בא״י אמ״ה are left between them.",
+        "chunks": {
+          "description": "The line divided into its chunks, in order. Together they cover the whole line: only punctuation, spaces and the abbreviation בא״י אמ״ה are left between them.",
           "type": "array",
           "minItems": 1,
-          "items": { "$ref": "#/$defs/clause" }
+          "items": { "$ref": "#/$defs/chunk" }
         },
         "condition": {
           "description": "When the line is said, given where the siddur says it only under a condition. Left out for a line that is always said.",
@@ -75,8 +75,8 @@
         }
       }
     },
-    "clause": {
-      "description": "A part of the line, shown on the Anki cards of its words instead of the whole line. A line is one clause unless the rules below split it. A predicate is a verb in the past, future, imperative or present form, or what a statement without such a verb says about its subject; a verb inside a title or name isn't a predicate. A predicate whose subject differs from that of the predicate before it starts a new clause, at the first word attached to it alone. Words after a relative clause that are attached to a predicate before it start a new clause. A pasuk is split at its main pause, as its cantillation marks it, unless that cuts a list joined by ו; a poem's verse made of two halves is split between its halves, even where both halves form one sentence. A clause of more than 7 words is cut, biggest allowed cut first, until each part has at most 7 words or no allowed cut is left. In a pasuk, the cuts and their order are the cantillation's. Elsewhere, a clause is cut only between its sentence parts: its subject; its predicates; each predicate's object, including a phrase it needs; each phrase the sentence reads whole without; and each item of a list joined by ו. Cuts are ranked by these tests, each deciding only where the earlier ones tie: first, a cut between predicates; then, a cut that sets off a phrase the sentence reads whole without; then, the cut that leaves the two parts' word counts closest, the first part being the longer one on a tie. No cut puts a word in a part that holds another predicate but not its own. No split leaves a clause of fewer than 3 words, except the split between the halves of a poem's verse and the split after a relative clause.",
+    "chunk": {
+      "description": "A part of the line, shown on the Anki cards of its words instead of the whole line. A line is split into chunks by the algorithm in data/schema/chunking.md; a line it doesn't split is one chunk.",
       "type": "object",
       "additionalProperties": false,
       "required": ["hebrew", "translation", "words"],
@@ -87,12 +87,12 @@
           "minLength": 1
         },
         "translation": {
-          "description": "The part of the line's translation that translates this clause, following the same rules, but ending without a comma or period; a clause that is the whole line has the line's translation without its final comma or period.",
+          "description": "The part of the line's translation that translates this chunk, following the same rules, but ending without a comma or period; a chunk that is the whole line has the line's translation without its final comma or period.",
           "type": "string",
           "minLength": 1
         },
         "words": {
-          "description": "Words joined by a maqaf are separate words, each with its own root; the maqaf stays on the first: בְּכָל־לְבָבְךָ is בְּכָל־ (with all of) and לְבָבְךָ (your heart). Words joined by a maqaf are always in the same clause.",
+          "description": "Words joined by a maqaf are separate words, each with its own root; the maqaf stays on the first: בְּכָל־לְבָבְךָ is בְּכָל־ (with all of) and לְבָבְךָ (your heart). Words joined by a maqaf are always in the same chunk.",
           "type": "array",
           "minItems": 1,
           "items": { "$ref": "#/$defs/word" }

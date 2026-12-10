@@ -8,7 +8,7 @@
         {
           "hebrew": "אֵשֶׁת חַיִל מִי יִמְצָא, וְרָחֹק מִפְּנִינִים מִכְרָהּ׃",
           "translation": "A woman of valor, who can find? And far beyond pearls is her worth.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "אֵשֶׁת חַיִל מִי יִמְצָא",
               "translation": "A woman of valor, who can find",
@@ -149,7 +149,7 @@
         {
           "hebrew": "בָּטַח בָּהּ לֵב בַּעְלָהּ, וְשָׁלָל לֹא יֶחְסָר׃",
           "translation": "The heart of her husband trusts in her, and he will lack no gain.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "בָּטַח בָּהּ לֵב בַּעְלָהּ",
               "translation": "The heart of her husband trusts in her",
@@ -289,7 +289,7 @@
         {
           "hebrew": "גְּמָלַתְהוּ טוֹב וְלֹא רָע, כֹּל יְמֵי חַיֶּיהָ׃",
           "translation": "She renders him good and not evil, all the days of her life.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "גְּמָלַתְהוּ טוֹב וְלֹא רָע",
               "translation": "She renders him good and not evil",
@@ -430,7 +430,7 @@
         {
           "hebrew": "דָּרְשָׁה צֶמֶר וּפִשְׁתִּים, וַתַּעַשׂ בְּחֵפֶץ כַּפֶּיהָ׃",
           "translation": "She seeks out wool and flax, and works willingly [with] her hands.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "דָּרְשָׁה צֶמֶר וּפִשְׁתִּים",
               "translation": "She seeks out wool and flax",
@@ -566,7 +566,7 @@
         {
           "hebrew": "הָיְתָה כָּאֳנִיּוֹת סוֹחֵר, מִמֶּרְחָק תָּבִיא לַחְמָהּ׃",
           "translation": "She is like merchant ships; from afar she brings her bread.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "הָיְתָה כָּאֳנִיּוֹת סוֹחֵר",
               "translation": "She is like merchant ships",
@@ -700,7 +700,7 @@
         {
           "hebrew": "וַתָּקָם בְּעוֹד לַיְלָה, וַתִּתֵּן טֶרֶף לְבֵיתָהּ וְחֹק לְנַעֲרֹתֶיהָ׃",
           "translation": "She rises while it is still night, and gives food to her household and a portion to her maidens.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "וַתָּקָם בְּעוֹד לַיְלָה",
               "translation": "She rises while it is still night",
@@ -889,7 +889,7 @@
         {
           "hebrew": "זָמְמָה שָׂדֶה וַתִּקָּחֵהוּ, מִפְּרִי כַפֶּיהָ נָטְעָה כָּרֶם׃",
           "translation": "She considers a field and acquires it; from the fruit of her hands she plants a vineyard.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "זָמְמָה שָׂדֶה וַתִּקָּחֵהוּ",
               "translation": "She considers a field and acquires it",
@@ -1048,7 +1048,7 @@
         {
           "hebrew": "חָגְרָה בְעוֹז מָתְנֶיהָ, וַתְּאַמֵּץ זְרֹעוֹתֶיהָ׃",
           "translation": "She girds with strength her loins, and strengthens her arms.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "חָגְרָה בְעוֹז מָתְנֶיהָ, וַתְּאַמֵּץ זְרֹעוֹתֶיהָ",
               "translation": "She girds with strength her loins, and strengthens her arms",

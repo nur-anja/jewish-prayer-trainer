@@ -8,7 +8,7 @@
         {
           "hebrew": "יְדִיד נֶפֶשׁ אָב הָרַחֲמָן, מְשׁוֹךְ עַבְדְּךָ אֶל רְצוֹנֶךָ,",
           "translation": "Beloved of the soul, the merciful Father, draw Your servant to Your will.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "יְדִיד נֶפֶשׁ אָב הָרַחֲמָן",
               "translation": "Beloved of the soul, the merciful Father",
@@ -162,7 +162,7 @@
         {
           "hebrew": "יָרוּץ עַבְדְּךָ כְּמוֹ אַיָּל, יִשְׁתַּחֲוֶה אֶל מוּל הֲדָרֶךָ,",
           "translation": "May Your servant run like a deer; may he bow down before Your splendor.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "יָרוּץ עַבְדְּךָ כְּמוֹ אַיָּל",
               "translation": "May Your servant run like a deer",
@@ -310,7 +310,7 @@
         {
           "hebrew": "יֶעֱרַב לוֹ יְדִידוּתֶךָ, מִנֹּפֶת צוּף וְכָל טָעַם.",
           "translation": "May Your love be sweeter to him than the flowing honey of the honeycomb and every taste.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "יֶעֱרַב לוֹ יְדִידוּתֶךָ",
               "translation": "May Your love be sweeter to him",
@@ -462,7 +462,7 @@
         {
           "hebrew": "הָדוּר נָאֶה זִיו הָעוֹלָם, נַפְשִׁי חוֹלַת אַהֲבָתֶךָ,",
           "translation": "Adorned, beautiful, radiance of the world, my soul is sick with Your love.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "הָדוּר נָאֶה זִיו הָעוֹלָם",
               "translation": "Adorned, beautiful, radiance of the world",
@@ -604,7 +604,7 @@
         {
           "hebrew": "אָנָּא אֵל נָא רְפָא נָא לָהּ, בְּהַרְאוֹת לָהּ נֹעַם זִיוֶךָ,",
           "translation": "Please, God, please, heal it, please, by showing it the pleasantness of Your radiance.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "אָנָּא אֵל נָא רְפָא נָא לָהּ",
               "translation": "Please, God, please, heal it, please",
@@ -783,7 +783,7 @@
         {
           "hebrew": "אָז תִּתְחַזֵּק וְתִתְרַפֵּא, וְהָיְתָה לָהּ שִׂמְחַת עוֹלָם.",
           "translation": "Then it will become strong and be healed, and it will have joy of eternity.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "אָז תִּתְחַזֵּק וְתִתְרַפֵּא",
               "translation": "Then it will become strong and be healed",
@@ -930,7 +930,7 @@
         {
           "hebrew": "וָתִיק יֶהֱמוּ רַחֲמֶיךָ, וְחוּסָה נָא עַל בֵּן אוֹהֲבָךְ,",
           "translation": "Venerable One, may Your mercies stir, and have pity, please, on the son of the one who loves You,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "וָתִיק יֶהֱמוּ רַחֲמֶיךָ",
               "translation": "Venerable One, may Your mercies stir",
@@ -1088,7 +1088,7 @@
         {
           "hebrew": "כִּי זֶה כַּמָּה נִכְסֹף נִכְסַפְתִּי, לִרְאוֹת בְּתִפְאֶרֶת עֻזָּךְ,",
           "translation": "for it has been so long that I have truly yearned to see the glory of Your strength.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "כִּי זֶה כַּמָּה נִכְסֹף נִכְסַפְתִּי",
               "translation": "for it has been so long that I have truly yearned",
@@ -1231,7 +1231,7 @@
         {
           "hebrew": "אֵלֶּה חָמְדָה לִבִּי, וְחוּסָה נָא וְאַל תִּתְעַלָּם.",
           "translation": "These my heart desired, and have pity, please, and do not hide Yourself.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "אֵלֶּה חָמְדָה לִבִּי",
               "translation": "These my heart desired",
@@ -1374,7 +1374,7 @@
         {
           "hebrew": "הִגָּלֶה נָא וּפְרֹס חֲבִיבִי עָלַי, אֶת סֻכַּת שְׁלוֹמָךְ,",
           "translation": "Be revealed, please, and spread, my Beloved, over me the shelter of Your peace.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "הִגָּלֶה נָא וּפְרֹס חֲבִיבִי עָלַי",
               "translation": "Be revealed, please, and spread, my Beloved, over me",
@@ -1532,7 +1532,7 @@
         {
           "hebrew": "תָּאִיר אֶרֶץ מִכְּבוֹדָךְ, נָגִילָה וְנִשְׂמְחָה בָךְ,",
           "translation": "May You illuminate the earth from Your glory; may we rejoice and be glad in You.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "תָּאִיר אֶרֶץ מִכְּבוֹדָךְ",
               "translation": "May You illuminate the earth from Your glory",
@@ -1669,7 +1669,7 @@
         {
           "hebrew": "מַהֵר אָהוּב כִּי בָא מוֹעֵד, וְחָנֵּנוּ כִּימֵי עוֹלָם.",
           "translation": "Hurry, Beloved, for the appointed time has come, and be gracious to us as in the days of old.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "מַהֵר אָהוּב כִּי בָא מוֹעֵד",
               "translation": "Hurry, Beloved, for the appointed time has come",

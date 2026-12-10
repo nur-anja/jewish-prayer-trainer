@@ -1,8 +1,39 @@
-# Clause split
+# Chunk split
 
-## Decided: a clause rule without commas
+## Decided: recursive constituency chunking
 
-Status: decided. The rule is in the clause description of data/schema/text.schema.json. It also settles the two parked questions below (a short pasuk's main pause, a minimum clause length) and amends the ranking tests of [when a clause is long](#decided-when-a-clause-is-long).
+Status: decided, gaps open. The rule is in [data/schema/chunking.md](../data/schema/chunking.md), and the chunk description of data/schema/text.schema.json refers to it. The texts aren't re-split yet.
+
+### Question
+
+The rule below ("a clause rule without commas") split lines by predicates and changes of subject, then cut long parts by ranking tests, with exceptions fitted to the texts processed so far. It was replaced by a general top-down algorithm from syntax: a line is split only while a part has more than 5 words, at the loosest attachment first.
+
+### Rule, in short
+
+- A part of 5 words or fewer isn't split.
+- No split leaves a part of fewer than 3 words; a shorter piece joins its closest sister.
+- Splits are tried in order of attachment, loosest first: a poem verse's two halves; coordinated and subordinate clauses; non-finite and sentential adjuncts; phrase adjuncts; subject and predicate, head and heavy complement, relative clauses; then splits inside phrases, such as between list items.
+- Cantillation isn't used.
+
+### Changed from the rule below
+
+- The split parts are called chunks, not clauses, so that "clause" means only the grammatical term. The JSON field `clauses`, the Anki note type Clause and its fields were renamed with it. The sections below were written before the rename: "clause" there means a chunk.
+- A line of 5 words or fewer is never split. The old rule also split short lines at a change of subject or after a relative clause.
+- The limit is 5 words, not 7, so infinitive phrases, time phrases, heavy objects and long lists are split off more often.
+- The minimum of 3 words has no exceptions; the old rule allowed shorter parts after a relative clause.
+
+### Still open
+
+- Whether the poem verse split is bound by the 5-word limit and the 3-word minimum.
+- Addresses and interjections: the algorithm doesn't say where they attach.
+- A short piece whose closest sister isn't next to it.
+- Choosing between several allowed splits at one level, such as in a long list.
+- Telling a required complement from an adjunct, which decides between two levels.
+- The line rule for an unpunctuated verse of the Tanakh puts a comma between its chunks, which are now set by length.
+
+## Replaced: a clause rule without commas
+
+Status: replaced by [recursive constituency chunking](#decided-recursive-constituency-chunking). The rule was in the clause description of data/schema/text.schema.json. It also settles the two parked questions below (a short pasuk's main pause, a minimum clause length) and amends the ranking tests of [when a clause is long](#decided-when-a-clause-is-long).
 
 ### Question
 

@@ -8,7 +8,7 @@
         {
           "hebrew": "הִנֵּה אֵל יְשׁוּעָתִי אֶבְטַח וְלֹא אֶפְחָד, כִּי עָזִּי וְזִמְרָת יָהּ יְיָ, וַיְהִי לִי לִישׁוּעָה.",
           "translation": "Behold, God is my salvation; I will trust and not be afraid, for my strength and my song is Yah the LORD, and He has become my salvation.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "הִנֵּה אֵל יְשׁוּעָתִי",
               "translation": "Behold, God is my salvation",
@@ -275,7 +275,7 @@
         {
           "hebrew": "וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָה.",
           "translation": "And you shall draw water with joy from the springs of salvation.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָה",
               "translation": "And you shall draw water with joy from the springs of salvation",
@@ -384,7 +384,7 @@
         {
           "hebrew": "לַיְיָ הַיְשׁוּעָה, עַל עַמְּךָ בִרְכָתֶךָ סֶּלָה.",
           "translation": "To the LORD belongs salvation; upon Your people be Your blessing, Selah.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "לַיְיָ הַיְשׁוּעָה, עַל עַמְּךָ בִרְכָתֶךָ סֶּלָה",
               "translation": "To the LORD belongs salvation; upon Your people be Your blessing, Selah",
@@ -503,7 +503,7 @@
         {
           "hebrew": "יְיָ צְבָאוֹת עִמָּנוּ, מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה.",
           "translation": "The LORD of Hosts is with us; a stronghold for us is the God of Jacob, Selah.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "יְיָ צְבָאוֹת עִמָּנוּ",
               "translation": "The LORD of Hosts is with us",
@@ -641,7 +641,7 @@
         {
           "hebrew": "יְיָ צְבָאוֹת, אַשְׁרֵי אָדָם בֹּטֵחַ בָּךְ.",
           "translation": "LORD of Hosts, happy is the person who trusts in You.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "יְיָ צְבָאוֹת, אַשְׁרֵי אָדָם בֹּטֵחַ בָּךְ",
               "translation": "LORD of Hosts, happy is the person who trusts in You",
@@ -746,7 +746,7 @@
         {
           "hebrew": "יְיָ הוֹשִׁיעָה, הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם קָרְאֵנוּ.",
           "translation": "LORD, save! May the King answer us on the day we call.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "יְיָ הוֹשִׁיעָה, הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם קָרְאֵנוּ",
               "translation": "LORD, save! May the King answer us on the day we call",
@@ -874,7 +874,7 @@
         {
           "hebrew": "לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה וְשָׂשֹׂן וִיקָר.",
           "translation": "For the Jews there was light and gladness, joy and honor.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה וְשָׂשֹׂן וִיקָר",
               "translation": "For the Jews there was light and gladness, joy and honor",
@@ -995,7 +995,7 @@
         {
           "hebrew": "כֵּן תִּהְיֶה לָּנוּ.",
           "translation": "So may it be for us.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "כֵּן תִּהְיֶה לָּנוּ",
               "translation": "So may it be for us",
@@ -1055,7 +1055,7 @@
         {
           "hebrew": "כּוֹס יְשׁוּעוֹת אֶשָּׂא, וּבְשֵׁם יְיָ אֶקְרָא.",
           "translation": "The cup of salvations I will raise, and in the name of the LORD I will call out.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "כּוֹס יְשׁוּעוֹת אֶשָּׂא",
               "translation": "The cup of salvations I will raise",

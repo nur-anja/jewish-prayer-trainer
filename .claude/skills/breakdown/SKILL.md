@@ -19,7 +19,7 @@ The four-letter divine name (yud-hei-vav-hei, with or without nikud) must not ap
 
 A blessing's opening formula is abbreviated as the schema's line rule says, in the input text file as well as in the JSON. Before you start, replace the full formula in the input text file with the abbreviation.
 
-Read both schemas first, and check them again for each decision: their descriptions say how to fill each field, and their rules say which fields each part needs. Look at existing texts only for decisions where the schemas allow more than one answer. When an existing text contradicts a rule, follow the rule, fix the existing text and report the fix. When done, run `npm run check` and fix every error it reports. Render the PDFs in every layout with `npm run render -- processed/json/<id>.json` and build the Anki deck with `npm run anki -- processed/json/<id>.json` only when CLAUDE.md says to rebuild the outputs.
+Read both schemas and the chunking algorithm first, and check them again for each decision: their descriptions say how to fill each field, and their rules say which fields each part needs. Look at existing texts only for decisions where the schemas allow more than one answer. When an existing text contradicts a rule, follow the rule, fix the existing text and report the fix. When done, run `npm run check` and fix every error it reports. Render the PDFs in every layout with `npm run render -- processed/json/<id>.json` and build the Anki deck with `npm run anki -- processed/json/<id>.json` only when CLAUDE.md says to rebuild the outputs.
 
 Finally, list the words whose root you left out, as a table with the columns Word, Candidate root and Why.
 
@@ -27,7 +27,7 @@ Then list the words that got a literal meaning, as a table with the columns Word
 
 Then list the words whose base word isn't a word on its own and was replaced by the whole word, as a table with the columns Word, Meaning and Base word.
 
-Then list the cuts the clause rule made in clauses of more than 7 words, one row per cut, as a table with the columns Line, Before the cut, Translation before, After the cut, Translation after and Deciding rule. Line names the text's section and line. Before the cut and After the cut hold only the Hebrew of the two parts the cut made; Translation before and Translation after hold their translations. Deciding rule says whether the cantillation decided the cut or, elsewhere, which of the clause rule's ranking tests was the first to leave a single cut.
+Then list the splits the chunking algorithm (`data/schema/chunking.md`) made, one row per split, as a table with the columns Line, Before the split, Translation before, After the split, Translation after and Level. Line names the text's section and line. Before the split and After the split hold only the Hebrew of the two chunks the split made; Translation before and Translation after hold their translations. Level names the level of the algorithm that made the split.
 
 Then list the lines whose translation keeps the Hebrew order in a way that doesn't change the meaning but lets the English be read as saying something the Hebrew doesn't, as a table with the columns Line, Translation, Other reading and In usual English order.
 

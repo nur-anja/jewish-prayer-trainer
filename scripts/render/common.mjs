@@ -143,8 +143,8 @@ export function partsHtml(parts, after = () => "") {
     .join("");
 }
 
-// All the words of a line, in order, across its clauses.
-export const lineWords = (line) => line.clauses.flatMap((c) => c.words);
+// All the words of a line, in order, across its chunks.
+export const lineWords = (line) => line.chunks.flatMap((c) => c.words);
 
 // The word's entry in roots.json, or undefined for a word without a root. Fails on a root missing from roots.json.
 export function wordRoot(word, roots, file) {

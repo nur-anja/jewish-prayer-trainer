@@ -9,7 +9,7 @@
         {
           "hebrew": "בא״י אמ״ה, הַנּוֹתֵן לַשֶּׂכְוִי בִינָה לְהַבְחִין בֵּין יוֹם וּבֵין לָיְלָה.",
           "translation": "B.A.A.E.M.H, Who gives the rooster understanding to distinguish between day and night.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "הַנּוֹתֵן לַשֶּׂכְוִי בִינָה לְהַבְחִין בֵּין יוֹם וּבֵין לָיְלָה",
               "translation": "Who gives the rooster understanding to distinguish between day and night",
@@ -150,7 +150,7 @@
         {
           "hebrew": "בא״י אמ״ה, שֶׁלֹּא עָשַׂנִי גּוֹי.",
           "translation": "B.A.A.E.M.H, Who has not made me a gentile.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "שֶׁלֹּא עָשַׂנִי גּוֹי",
               "translation": "Who has not made me a gentile",
@@ -221,7 +221,7 @@
         {
           "hebrew": "בא״י אמ״ה, שֶׁלֹּא עָשַׂנִי עָבֶד.",
           "translation": "B.A.A.E.M.H, Who has not made me a slave.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "שֶׁלֹּא עָשַׂנִי עָבֶד",
               "translation": "Who has not made me a slave",
@@ -292,7 +292,7 @@
         {
           "hebrew": "בא״י אמ״ה, שֶׁלֹּא עָשַׂנִי אִשָּׁה.",
           "translation": "B.A.A.E.M.H, Who has not made me a woman.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "שֶׁלֹּא עָשַׂנִי אִשָּׁה",
               "translation": "Who has not made me a woman",
@@ -365,7 +365,7 @@
         {
           "hebrew": "בא״י אמ״ה, שֶׁעָשַׂנִי כִּרְצוֹנוֹ.",
           "translation": "B.A.A.E.M.H, Who has made me according to His will.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "שֶׁעָשַׂנִי כִּרְצוֹנוֹ",
               "translation": "Who has made me according to His will",
@@ -440,7 +440,7 @@
         {
           "hebrew": "בא״י אמ״ה, פּוֹקֵחַ עִוְרִים.",
           "translation": "B.A.A.E.M.H, Who opens [the eyes of] the blind.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "פּוֹקֵחַ עִוְרִים",
               "translation": "Who opens [the eyes of] the blind",
@@ -487,7 +487,7 @@
         {
           "hebrew": "בא״י אמ״ה, מַלְבִּישׁ עֲרֻמִּים.",
           "translation": "B.A.A.E.M.H, Who clothes the naked.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "מַלְבִּישׁ עֲרֻמִּים",
               "translation": "Who clothes the naked",
@@ -534,7 +534,7 @@
         {
           "hebrew": "בא״י אמ״ה, מַתִּיר אֲסוּרִים.",
           "translation": "B.A.A.E.M.H, Who releases prisoners.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "מַתִּיר אֲסוּרִים",
               "translation": "Who releases prisoners",
@@ -584,7 +584,7 @@
         {
           "hebrew": "בא״י אמ״ה, זוֹקֵף כְּפוּפִים.",
           "translation": "B.A.A.E.M.H, Who straightens the bent.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "זוֹקֵף כְּפוּפִים",
               "translation": "Who straightens the bent",
@@ -633,7 +633,7 @@
         {
           "hebrew": "בא״י אמ״ה, רוֹקַע הָאָרֶץ עַל הַמָּיִם.",
           "translation": "B.A.A.E.M.H, Who spreads out the earth upon the waters.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "רוֹקַע הָאָרֶץ עַל הַמָּיִם",
               "translation": "Who spreads out the earth upon the waters",
@@ -716,7 +716,7 @@
         {
           "hebrew": "בא״י אמ״ה, שֶׁעָשָׂה לִּי כָּל צָרְכִּי.",
           "translation": "B.A.A.E.M.H, Who has done for me all that I need.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "שֶׁעָשָׂה לִּי כָּל צָרְכִּי",
               "translation": "Who has done for me all that I need",
@@ -810,7 +810,7 @@
         {
           "hebrew": "בא״י אמ״ה, הַמֵּכִין מִצְעֲדֵי גָבֶר.",
           "translation": "B.A.A.E.M.H, Who establishes the steps of man.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "הַמֵּכִין מִצְעֲדֵי גָבֶר",
               "translation": "Who establishes the steps of man",
@@ -878,7 +878,7 @@
         {
           "hebrew": "בא״י אמ״ה, אוֹזֵר יִשְׂרָאֵל בִּגְבוּרָה.",
           "translation": "B.A.A.E.M.H, Who girds Israel with might.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "אוֹזֵר יִשְׂרָאֵל בִּגְבוּרָה",
               "translation": "Who girds Israel with might",
@@ -944,7 +944,7 @@
         {
           "hebrew": "בא״י אמ״ה, עוֹטֵר יִשְׂרָאֵל בְּתִפְאָרָה.",
           "translation": "B.A.A.E.M.H, Who crowns Israel with glory.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "עוֹטֵר יִשְׂרָאֵל בְּתִפְאָרָה",
               "translation": "Who crowns Israel with glory",
@@ -1011,7 +1011,7 @@
         {
           "hebrew": "בא״י אמ״ה, הַנּוֹתֵן לַיָּעֵף כֹּחַ.",
           "translation": "B.A.A.E.M.H, Who gives the weary strength.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "הַנּוֹתֵן לַיָּעֵף כֹּחַ",
               "translation": "Who gives the weary strength",
@@ -1081,7 +1081,7 @@
         {
           "hebrew": "בא״י אמ״ה, הַמַּעֲבִיר שֵׁנָה מֵעֵינָי וּתְנוּמָה מֵעַפְעַפָּי.",
           "translation": "B.A.A.E.M.H, Who removes sleep from my eyes and slumber from my eyelids.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "הַמַּעֲבִיר שֵׁנָה מֵעֵינָי וּתְנוּמָה מֵעַפְעַפָּי",
               "translation": "Who removes sleep from my eyes and slumber from my eyelids",
@@ -1203,7 +1203,7 @@
         {
           "hebrew": "וִיהִי רָצוֹן מִלְּפָנֶיךָ יְיָ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁתַּרְגִּילֵנוּ בְּתוֹרָתֶךָ, וְדַבְּקֵנוּ בְּמִצְוֹתֶיךָ, וְאַל תְּבִיאֵנוּ לֹא לִידֵי חֵטְא, וְלֹא לִידֵי עֲבֵרָה וְעָוֹן, וְלֹא לִידֵי נִסָּיוֹן, וְלֹא לִידֵי בִזָּיוֹן, וְאַל תַּשְׁלֶט בָּנוּ יֵצֶר הָרָע, וְהַרְחִיקֵנוּ מֵאָדָם רָע וּמֵחָבֵר רָע, וְדַבְּקֵנוּ בְּיֵצֶר הַטּוֹב וּבְמַעֲשִׂים טוֹבִים, וְכוֹף אֶת יִצְרֵנוּ לְהִשְׁתַּעְבֶּד לָךְ, וּתְנֵנוּ הַיּוֹם וּבְכָל יוֹם לְחֵן וּלְחֶסֶד וּלְרַחֲמִים בְּעֵינֶיךָ וּבְעֵינֵי כָל רוֹאֵינוּ, וְתִגְמְלֵנוּ חֲסָדִים טוֹבִים.",
           "translation": "And may it be the will from before You, the LORD our God and God of our fathers, that You will accustom us to Your Torah, and attach us to Your commandments, and do not bring us, neither into the hands of sin, nor into the hands of transgression and iniquity, nor into the hands of trial, nor into the hands of disgrace, and do not let the evil inclination rule over us, and distance us from an evil person and from an evil companion, and attach us to the good inclination and to good deeds, and bend our inclination to subjugate itself to You, and give us, today and every day, grace and kindness and mercy in Your eyes and in the eyes of all who see us, and may You grant us good kindnesses.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "וִיהִי רָצוֹן מִלְּפָנֶיךָ יְיָ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ",
               "translation": "And may it be the will from before You, the LORD our God and God of our fathers",
@@ -2501,7 +2501,7 @@
         {
           "hebrew": "בָּרוּךְ אַתָּה יְיָ, גּוֹמֵל חֲסָדִים טוֹבִים לְעַמּוֹ יִשְׂרָאֵל.",
           "translation": "Blessed are You, the LORD, Who bestows good kindnesses to His people Israel.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "בָּרוּךְ אַתָּה יְיָ",
               "translation": "Blessed are You, the LORD",

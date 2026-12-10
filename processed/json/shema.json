@@ -9,7 +9,7 @@
         {
           "hebrew": "שְׁמַע יִשְׂרָאֵל יְיָ אֱלֹהֵינוּ יְיָ אֶחָד׃",
           "translation": "Hear, Israel: the LORD is our God, the LORD is one.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "שְׁמַע יִשְׂרָאֵל יְיָ אֱלֹהֵינוּ יְיָ אֶחָד",
               "translation": "Hear, Israel: the LORD is our God, the LORD is one",
@@ -120,7 +120,7 @@
         {
           "hebrew": "בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד",
           "translation": "Blessed is the name of His glorious kingdom forever and ever.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד",
               "translation": "Blessed is the name of His glorious kingdom forever and ever",
@@ -246,7 +246,7 @@
         {
           "hebrew": "וְאָהַבְתָּ אֵת יְיָ אֱלֹהֶיךָ בְּכָל־לְבָבְךָ וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ׃",
           "translation": "And you shall love the LORD your God with all your heart, with all your soul and with all your might.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "וְאָהַבְתָּ אֵת יְיָ אֱלֹהֶיךָ",
               "translation": "And you shall love the LORD your God",
@@ -474,7 +474,7 @@
         {
           "hebrew": "וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם עַל־לְבָבֶךָ׃",
           "translation": "And these words that I command you today shall be upon your heart.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "וְהָיוּ הַדְּבָרִים הָאֵלֶּה",
               "translation": "And these words shall be",
@@ -663,7 +663,7 @@
         {
           "hebrew": "וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ׃",
           "translation": "And you shall teach them to your children and speak of them when you sit in your house, when you walk on the way, when you lie down and when you rise up.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ בָּם",
               "translation": "And you shall teach them to your children and speak of them",
@@ -957,7 +957,7 @@
         {
           "hebrew": "וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ׃",
           "translation": "And you shall bind them as a sign upon your hand, and they shall be as frontlets between your eyes.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ",
               "translation": "And you shall bind them as a sign upon your hand",
@@ -1139,7 +1139,7 @@
         {
           "hebrew": "וּכְתַבְתָּם עַל־מְזוּזֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ׃",
           "translation": "And you shall write them upon the doorposts of your house and on your gates.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "וּכְתַבְתָּם עַל־מְזוּזֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ",
               "translation": "And you shall write them upon the doorposts of your house and on your gates",

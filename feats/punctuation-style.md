@@ -1,6 +1,6 @@
 # Punctuation style
 
-Status: idea. Nothing decided. Sim Shalom uses commas at clause ends only, for now.
+Status: idea. Nothing decided. Sim Shalom uses commas at the ends of its chunks, as they were split before the chunking algorithm, for now.
 
 ## Question
 
@@ -8,8 +8,9 @@ How should the Hebrew of a text be punctuated when its source has no punctuation
 
 ## Background
 
-- The line's `hebrew` in data/schema/text.schema.json keeps the source's punctuation. For an unpunctuated source, the only rule is for verses from the Tanakh: ׃ at the end and a comma between clauses. Prayers that aren't from the Tanakh have no rule.
-- The clause rule no longer refers to punctuation (see [clause-split](clause-split.md#decided-a-clause-rule-without-commas)), so the punctuation style can be chosen freely. The line rule for a verse of the Tanakh without punctuation still puts a comma between its clauses: commas follow clauses, not the other way round.
+- The line's `hebrew` in data/schema/text.schema.json keeps the source's punctuation. For an unpunctuated source, the only rule is for verses from the Tanakh: ׃ at the end and a comma between chunks. Prayers that aren't from the Tanakh have no rule.
+- The chunk rule doesn't refer to punctuation (see [chunk-split](chunk-split.md)), so the punctuation style can be chosen freely. The line rule for a verse of the Tanakh without punctuation still puts a comma between its chunks: commas follow chunks, not the other way round.
+- The sections below were written when chunks were called clauses; "clause" there means a chunk.
 - The prayers had no punctuation originally; any punctuation is an editor's choice. Modern siddurim add commas and periods in a broadly modern style, each with its own conventions; Koren relies mostly on its page layout, breaking the text into short lines by sense. No siddur is known to follow the Academy of the Hebrew Language's punctuation rules exactly (not checked against sources).
 - The English translation already follows English punctuation rules.
 - First raised with Sim Shalom, where siddurim differ: some have almost no commas, some put a comma between every list item.
@@ -39,9 +40,9 @@ The comma conditions couldn't have decided anything: Sim Shalom has no two verbs
 
 | Option | For | Against |
 |---|---|---|
-| Commas at clause ends only | Each comma matches where a clause on the cards ends; no judgment calls, so it's easy to apply the same way to every text | No commas inside a clause, so long lists and addresses to God aren't marked, and the Hebrew can look sparse |
-| Commas at clause ends, plus around an address to God | Keeps the most useful reading aid for a learner with limited Hebrew; still almost no judgment calls | A clause can hold commas inside it; one more case to define |
-| Modern Hebrew rules (the Academy's) | Shows the sentence structure (lists, addresses, inserted phrases) to a learner; an outside standard; looks like a modern printed text | Optional commas leave room for judgment; commas inside clauses; the 11 existing texts would need re-punctuating and checking |
+| Commas at chunk ends only | Each comma matches where a chunk on the cards ends; no judgment calls, so it's easy to apply the same way to every text | No commas inside a chunk, so long lists and addresses to God aren't marked, and the Hebrew can look sparse |
+| Commas at chunk ends, plus around an address to God | Keeps the most useful reading aid for a learner with limited Hebrew; still almost no judgment calls | A chunk can hold commas inside it; one more case to define |
+| Modern Hebrew rules (the Academy's) | Shows the sentence structure (lists, addresses, inserted phrases) to a learner; an outside standard; looks like a modern printed text | Optional commas leave room for judgment; commas inside chunks; the 11 existing texts would need re-punctuating and checking |
 | Copy one siddur's punctuation | Not invented by us | Siddurim differ, so the choice of siddur decides; not every text is in the same siddur |
 
 ## Open questions
