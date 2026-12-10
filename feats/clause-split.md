@@ -1,12 +1,80 @@
 # Clause split
 
-Status: parked. Nothing decided; the schema rules stand as they are.
+## Decided: a clause rule without commas
 
-## Question
+Status: decided. The rule is in the clause description of data/schema/text.schema.json. It also settles the two parked questions below (a short pasuk's main pause, a minimum clause length) and amends the ranking tests of [when a clause is long](#decided-when-a-clause-is-long).
+
+### Question
+
+The clause rule relied on commas: a clause ended "usually at a comma", and verbs joined by ו that share their subject were one clause only "with no comma between them". For a verse of the Tanakh without punctuation, the line rule put a comma between its clauses, so the two rules pointed at each other, and elsewhere a siddur's editor decided clauses through their punctuation. The clause rule had to stop referring to punctuation before a punctuation style could be chosen freely (see [punctuation-style](punctuation-style.md)).
+
+### Rule, in short
+
+- A line is one clause unless one of the splits below applies.
+- A predicate is a verb in the past, future, imperative or present form, or what a statement without such a verb says about its subject. A verb inside a title or name isn't a predicate.
+- A change of subject between predicates starts a new clause, at the first word attached to the new predicate alone. So predicates that share their subject stay together, and an address or other word attached to no predicate stays with the clause before it.
+- Words after a relative clause that belong to a predicate before it start a new clause.
+- A pasuk is split at its main pause, unless that cuts a list joined by ו; a poem's verse of two halves is split between them.
+- A clause of more than 7 words is cut as before, until no allowed cut is left. The first ranking test is a cut between predicates, and no cut may put a word in a part with another predicate but without its own.
+- No split leaves a clause of fewer than 3 words, except between the halves of a poem's verse and after a relative clause.
+- A clause is "a part of the line", no longer "a subsentence": three clauses now hold two sentences (see below).
+
+### Why this rule
+
+- Existing clauses weren't kept at any cost: a change that made the rule shorter and the clauses no worse was accepted.
+- Verbs sharing a subject stay together whatever their objects. Drafts that split them when two of them had objects or phrases of their own matched today's clauses better, but needed exceptions for object pronouns, for phrases shared by the verbs and for a bare verb between two others, each resting on one or two cases. The long-clause rule already keeps clauses short, and the new first ranking test makes it cut between predicates before cutting inside one.
+- The main-pause split keeps Eshet Chayil's verses in their two halves, which the merged predicates would otherwise lose, and replaces the parked options for a short pasuk.
+- One minimum of 3 words replaces three separate conditions: the long-clause rule's one-word test, a limit on the main-pause split and the one-word fix of the earlier attempt. Unlike the parked minimum, it blocks a split instead of merging clauses, so it never has to choose a neighbour or re-check the 7-word limit.
+- Two-sentence clauses are accepted: keeping a sentence end as a boundary would need a test for where a sentence ends without punctuation, to bring back clauses of 2 words.
+- Parts that follow from the others were removed: that a clause holds predicates, that predicates sharing a subject are one clause, where words attached to no predicate go, and that a line without a predicate is one clause. All of them follow from starting with one clause per line and splitting only where a rule says so.
+- Parts that only the current texts made unnecessary were kept, because they matter in general: the list exception at the main pause (a short pasuk whose main pause falls inside a list), titles and names (a longer title with a verb in it), and the rule for words after a relative clause ("He put the book that I bought yesterday | on the table", where "on the table" belongs to "put").
+- The relative-clause rule names the words after the relative clause, not the relative clause itself: the earlier wording, "splits it into three", also split off a relative clause of one word.
+- No cut puts a word in a part with another predicate but without its own: when a cut between predicates is blocked by the minimum, the next allowed cut could otherwise put a phrase with the wrong verb. A long clause with no allowed cut stays as it is: a clause over 7 words is better on a card than a phrase paired with the wrong verb, or a clause of 1 or 2 words.
+- That condition applies to cuts only. Applied to every clause, it would also split off a subject that comes before a relative clause, as in "The man whom I saw yesterday | went to the big market".
+- The cut between predicates stays the first ranking test, though the condition above already rules out most cuts inside a predicate's words: without it, a phrase that can be dropped would be cut off before the cut between two predicates.
+
+### Clauses re-split
+
+| Text | Line | Clause now | Before |
+|---|---|---|---|
+| Birkot HaShachar | 16:2 | שֶׁתַּרְגִּילֵנוּ בְּתוֹרָתֶךָ, וְדַבְּקֵנוּ בְּמִצְוֹתֶיךָ | 2 clauses |
+| Birkot HaShachar | 16:2 | וְלֹא לִידֵי נִסָּיוֹן, וְלֹא לִידֵי בִזָּיוֹן | 2 clauses |
+| Chanukah candles | 1:1 | אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לְהַדְלִיק נֵר שֶׁל חֲנֻכָּה | 2 clauses |
+| Shema | 1:1 | שְׁמַע יִשְׂרָאֵל יְיָ אֱלֹהֵינוּ יְיָ אֶחָד | 2 clauses |
+| Shema | 3:3 | וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ בָּם | 2 clauses |
+| Shema | 3:3 | בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ | 2 clauses |
+| Menucha V'simcha | 4:2 | קוּם קְרָא אֵלָיו יָחִישׁ לְאַמְּצָךְ | 2 clauses |
+| Menucha V'simcha | 4:3 | נִשְׁמַת כָּל חַי וְגַם נַעֲרִיצָךְ | 2 clauses |
+| Menucha V'simcha | 4:4 | אֱכוֹל בְּשִׂמְחָה כִּי כְבָר רָצָךְ | 2 clauses |
+| Havdala | 1:3 | לַיְיָ הַיְשׁוּעָה, עַל עַמְּךָ בִרְכָתֶךָ סֶּלָה | 2 clauses |
+| Havdala | 1:5 | יְיָ צְבָאוֹת, אַשְׁרֵי אָדָם בֹּטֵחַ בָּךְ | 2 clauses |
+| Havdala | 1:6 | יְיָ הוֹשִׁיעָה, הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם קָרְאֵנוּ | 2 clauses |
+| Eshet Chayil | 1:8 | חָגְרָה בְעוֹז מָתְנֶיהָ, וַתְּאַמֵּץ זְרֹעוֹתֶיהָ | 2 clauses |
+| Yedid Nefesh | 4:3 | מַהֵר אָהוּב כִּי בָא מוֹעֵד | 2 clauses |
+
+168 clauses became 154. Every clause has 3 to 7 words, except the three the minimum's exceptions keep: the two short halves in Maoz Tsur and "upon your heart" in the Shema.
+
+### Fitted to these texts
+
+The numbers and the main-pause split were chosen by how they work on these 12 texts, not tested on others: 7 words because most clauses had 2 to 7 words, 3 words because shorter clauses gave too little context on a card, and the main pause because it keeps Eshet Chayil's verses in two halves. The next text processed is their first real test; check its clauses against them.
+
+### Still open
+
+- The main pauses of the pesukim were taken from memory of the cantillation, not checked against a source. The splits that depend on them alone are Eshet Chayil verses 12, 13, 14 and 16 and Psalm 116:13 in Havdala.
+- Commas that the line rule put between the clauses of a verse of the Tanakh may now fall inside a clause (Eshet Chayil verse 17). Left for the punctuation style.
+- Two clauses' translations differed from their line's translation before the merge (Shema 6:7, Menucha V'simcha 4:3); the merged clauses now follow the line.
+
+---
+
+## Short pasuk split at its main pause
+
+Status: decided by [the rule without commas](#decided-a-clause-rule-without-commas): a pasuk is split at its main pause, unless that cuts a list joined by ו or leaves a clause of fewer than 3 words. The Havdala pasuk below stays one clause, because its second half has 2 words.
+
+### Question
 
 Should a short pasuk be split into clauses at its main pause (the break between its two halves), the way a poem's two-half verse is? Today the schema splits a pasuk at its main pause only when the clause is long, so a short pasuk can stay one clause.
 
-## Background
+### Background
 
 - A verse of a poem made of two halves is one line, and no clause crosses the break between the halves (schema, line and clause descriptions). Added with Maoz Tsur, whose verses have two halves.
 - A pasuk follows the clause rule: a clause with its verb and everything attached to it; a long clause is split at its main pause, as the cantillation divides it; a list of short parallel parts joined by ו stays together.
@@ -19,7 +87,7 @@ Should a short pasuk be split into clauses at its main pause (the break between 
 
 - A clause without a verb of its own is already accepted: the second half of Maoz Tsur's last verse.
 
-## Options
+### Options
 
 | Option | For | Against |
 |---|---|---|
@@ -35,7 +103,7 @@ Pesukim that splitting at the main pause would break:
 | וּכְתַבְתָּם עַל־מְזוּזֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ | Shema | The last word becomes a one-word clause |
 | לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה וְשָׂשֹׂן וִיקָר | Havdala | A list joined by ו is cut in the middle |
 
-## If an option is chosen
+### If an option is chosen
 
 1. Word the rule in the clause description of data/schema/text.schema.json.
 2. Check every text against it and re-split the clauses that change.
@@ -45,7 +113,7 @@ Pesukim that splitting at the main pause would break:
 
 ## Idea: a minimum clause length
 
-Status: idea, not started. The schema rules stand as they are.
+Status: replaced by the 3-word minimum in [the rule without commas](#decided-a-clause-rule-without-commas), which blocks a split instead of merging clauses. The proposal and its counts below are from before that rule.
 
 ### Question
 
@@ -103,7 +171,7 @@ The rule that verbs sharing a subject stay in one clause names only verbs joined
 
 ## Decided: when a clause is long
 
-Status: decided. The rule is in the clause description of data/schema/text.schema.json.
+Status: decided. The rule is in the clause description of data/schema/text.schema.json. Amended by [the rule without commas](#decided-a-clause-rule-without-commas): the first ranking test is now a cut between predicates, and the one-word test became the shared 3-word minimum.
 
 ### Rule
 
@@ -145,7 +213,7 @@ Hanerot Halalu also makes the phrase after a comma its own clause, though it bel
 
 ## Tried: a clause rule without commas
 
-Status: tried and dropped. The original rule was restored; this section keeps the attempt and the rule it led to, in case the question comes back (for example if a punctuation style is chosen, see [punctuation-style](punctuation-style.md)).
+Status: tried and dropped, then superseded by [the rule without commas](#decided-a-clause-rule-without-commas). The original rule was restored at the time; this section keeps the attempt and the rule it led to, in case the question comes back (for example if a punctuation style is chosen, see [punctuation-style](punctuation-style.md)).
 
 ### Question
 

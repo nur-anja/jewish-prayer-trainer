@@ -1671,8 +1671,8 @@
           "translation": "Hurry, Beloved, for the appointed time has come, and be gracious to us as in the days of old.",
           "clauses": [
             {
-              "hebrew": "מַהֵר אָהוּב",
-              "translation": "Hurry, Beloved",
+              "hebrew": "מַהֵר אָהוּב כִּי בָא מוֹעֵד",
+              "translation": "Hurry, Beloved, for the appointed time has come",
               "words": [
                 {
                   "hebrew": "מַהֵר",
@@ -1706,13 +1706,7 @@
                     }
                   ],
                   "root": "א-ה-ב"
-                }
-              ]
-            },
-            {
-              "hebrew": "כִּי בָא מוֹעֵד",
-              "translation": "for the appointed time has come",
-              "words": [
+                },
                 {
                   "hebrew": "כִּי",
                   "meaning": "for",

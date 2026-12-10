@@ -1367,8 +1367,8 @@
               ]
             },
             {
-              "hebrew": "שֶׁתַּרְגִּילֵנוּ בְּתוֹרָתֶךָ",
-              "translation": "that You will accustom us to Your Torah",
+              "hebrew": "שֶׁתַּרְגִּילֵנוּ בְּתוֹרָתֶךָ, וְדַבְּקֵנוּ בְּמִצְוֹתֶיךָ",
+              "translation": "that You will accustom us to Your Torah, and attach us to Your commandments",
               "words": [
                 {
                   "hebrew": "שֶׁתַּרְגִּילֵנוּ",
@@ -1428,13 +1428,7 @@
                     }
                   ],
                   "root": "י-ר-ה"
-                }
-              ]
-            },
-            {
-              "hebrew": "וְדַבְּקֵנוּ בְּמִצְוֹתֶיךָ",
-              "translation": "and attach us to Your commandments",
-              "words": [
+                },
                 {
                   "hebrew": "וְדַבְּקֵנוּ",
                   "meaning": "and attach us",
@@ -1664,8 +1658,8 @@
               ]
             },
             {
-              "hebrew": "וְלֹא לִידֵי נִסָּיוֹן",
-              "translation": "nor into the hands of trial",
+              "hebrew": "וְלֹא לִידֵי נִסָּיוֹן, וְלֹא לִידֵי בִזָּיוֹן",
+              "translation": "nor into the hands of trial, nor into the hands of disgrace",
               "words": [
                 {
                   "hebrew": "וְלֹא",
@@ -1716,13 +1710,7 @@
                     }
                   ],
                   "root": "נ-ס-ה"
-                }
-              ]
-            },
-            {
-              "hebrew": "וְלֹא לִידֵי בִזָּיוֹן",
-              "translation": "nor into the hands of disgrace",
-              "words": [
+                },
                 {
                   "hebrew": "וְלֹא",
                   "meaning": "and not",

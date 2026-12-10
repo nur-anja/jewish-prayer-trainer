@@ -11,8 +11,8 @@
           "translation": "B.A.A.E.M.H, who has sanctified us with His commandments and commanded us to light the light of Chanukah.",
           "clauses": [
             {
-              "hebrew": "אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו",
-              "translation": "who has sanctified us with His commandments",
+              "hebrew": "אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לְהַדְלִיק נֵר שֶׁל חֲנֻכָּה",
+              "translation": "who has sanctified us with His commandments and commanded us to light the light of Chanukah",
               "words": [
                 {
                   "hebrew": "אֲשֶׁר",
@@ -77,13 +77,7 @@
                     }
                   ],
                   "root": "צ-ו-ה"
-                }
-              ]
-            },
-            {
-              "hebrew": "וְצִוָּנוּ לְהַדְלִיק נֵר שֶׁל חֲנֻכָּה",
-              "translation": "and commanded us to light the light of Chanukah",
-              "words": [
+                },
                 {
                   "hebrew": "וְצִוָּנוּ",
                   "meaning": "and He commanded us",

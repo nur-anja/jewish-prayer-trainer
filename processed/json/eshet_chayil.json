@@ -1050,8 +1050,8 @@
           "translation": "She girds with strength her loins, and strengthens her arms.",
           "clauses": [
             {
-              "hebrew": "חָגְרָה בְעוֹז מָתְנֶיהָ",
-              "translation": "She girds with strength her loins",
+              "hebrew": "חָגְרָה בְעוֹז מָתְנֶיהָ, וַתְּאַמֵּץ זְרֹעוֹתֶיהָ",
+              "translation": "She girds with strength her loins, and strengthens her arms",
               "words": [
                 {
                   "hebrew": "חָגְרָה",
@@ -1112,13 +1112,7 @@
                     }
                   ],
                   "root": "מ-ת-ן"
-                }
-              ]
-            },
-            {
-              "hebrew": "וַתְּאַמֵּץ זְרֹעוֹתֶיהָ",
-              "translation": "and strengthens her arms",
-              "words": [
+                },
                 {
                   "hebrew": "וַתְּאַמֵּץ",
                   "meaning": "and she strengthens",

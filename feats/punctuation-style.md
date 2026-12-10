@@ -9,7 +9,7 @@ How should the Hebrew of a text be punctuated when its source has no punctuation
 ## Background
 
 - The line's `hebrew` in data/schema/text.schema.json keeps the source's punctuation. For an unpunctuated source, the only rule is for verses from the Tanakh: ׃ at the end and a comma between clauses. Prayers that aren't from the Tanakh have no rule.
-- Two clause rules use commas to decide things: a clause "usually" ends at a comma, and verbs joined by ו that share their subject are in one clause only "with no comma between them". So the punctuation style also decides clause boundaries. An attempt to state these rules without commas was dropped as too complicated; see [clause-split](clause-split.md#tried-a-clause-rule-without-commas). Whatever style is chosen has to keep the clauses of the existing texts, or the clause rule has to be revisited.
+- The clause rule no longer refers to punctuation (see [clause-split](clause-split.md#decided-a-clause-rule-without-commas)), so the punctuation style can be chosen freely. The line rule for a verse of the Tanakh without punctuation still puts a comma between its clauses: commas follow clauses, not the other way round.
 - The prayers had no punctuation originally; any punctuation is an editor's choice. Modern siddurim add commas and periods in a broadly modern style, each with its own conventions; Koren relies mostly on its page layout, breaking the text into short lines by sense. No siddur is known to follow the Academy of the Hebrew Language's punctuation rules exactly (not checked against sources).
 - The English translation already follows English punctuation rules.
 - First raised with Sim Shalom, where siddurim differ: some have almost no commas, some put a comma between every list item.
