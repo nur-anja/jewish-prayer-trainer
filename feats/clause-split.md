@@ -10,12 +10,13 @@ The clause rule relied on commas: a clause ended "usually at a comma", and verbs
 
 ### Rule, in short
 
-- A clause holds one or more predicates: verbs in the past, future, imperative or present form, or what a statement without such a verb says about its subject. A verb inside a quotation or a title isn't a predicate.
-- Predicates in a row that share their subject are one clause; a change of subject starts a new clause.
-- Words attached to no predicate, such as an address, go with the clause before them, else the one after; a line or half-verse without a predicate is one clause.
-- A pasuk is split at its main pause, unless that cuts a list joined by ו.
-- The long-clause rule cuts at most-7-word clauses as before; its first ranking test is now a cut between predicates.
-- No split leaves a clause of fewer than 3 words, except the break between the halves of a poem's verse, the split around a relative clause, and a long clause with no other cut.
+- A line is one clause unless one of the splits below applies.
+- A predicate is a verb in the past, future, imperative or present form, or what a statement without such a verb says about its subject. A verb inside a title or name isn't a predicate.
+- A change of subject between predicates starts a new clause, at the first word attached to the new predicate alone. So predicates that share their subject stay together, and an address or other word attached to no predicate stays with the clause before it.
+- Words after a relative clause that belong to a predicate before it start a new clause.
+- A pasuk is split at its main pause, unless that cuts a list joined by ו; a poem's verse of two halves is split between them.
+- A clause of more than 7 words is cut as before, until no allowed cut is left. The first ranking test is a cut between predicates, and no cut may put a word in a part with another predicate but without its own.
+- No split leaves a clause of fewer than 3 words, except between the halves of a poem's verse and after a relative clause.
 - A clause is "a part of the line", no longer "a subsentence": three clauses now hold two sentences (see below).
 
 ### Why this rule
@@ -25,6 +26,12 @@ The clause rule relied on commas: a clause ended "usually at a comma", and verbs
 - The main-pause split keeps Eshet Chayil's verses in their two halves, which the merged predicates would otherwise lose, and replaces the parked options for a short pasuk.
 - One minimum of 3 words replaces three separate conditions: the long-clause rule's one-word test, a limit on the main-pause split and the one-word fix of the earlier attempt. Unlike the parked minimum, it blocks a split instead of merging clauses, so it never has to choose a neighbour or re-check the 7-word limit.
 - Two-sentence clauses are accepted: keeping a sentence end as a boundary would need a test for where a sentence ends without punctuation, to bring back clauses of 2 words.
+- Parts that follow from the others were removed: that a clause holds predicates, that predicates sharing a subject are one clause, where words attached to no predicate go, and that a line without a predicate is one clause. All of them follow from starting with one clause per line and splitting only where a rule says so.
+- Parts that only the current texts made unnecessary were kept, because they matter in general: the list exception at the main pause (a short pasuk whose main pause falls inside a list), titles and names (a longer title with a verb in it), and the rule for words after a relative clause ("He put the book that I bought yesterday | on the table", where "on the table" belongs to "put").
+- The relative-clause rule names the words after the relative clause, not the relative clause itself: the earlier wording, "splits it into three", also split off a relative clause of one word.
+- No cut puts a word in a part with another predicate but without its own: when a cut between predicates is blocked by the minimum, the next allowed cut could otherwise put a phrase with the wrong verb. A long clause with no allowed cut stays as it is: a clause over 7 words is better on a card than a phrase paired with the wrong verb, or a clause of 1 or 2 words.
+- That condition applies to cuts only. Applied to every clause, it would also split off a subject that comes before a relative clause, as in "The man whom I saw yesterday | went to the big market".
+- The cut between predicates stays the first ranking test, though the condition above already rules out most cuts inside a predicate's words: without it, a phrase that can be dropped would be cut off before the cut between two predicates.
 
 ### Clauses re-split
 
@@ -46,6 +53,10 @@ The clause rule relied on commas: a clause ended "usually at a comma", and verbs
 | Yedid Nefesh | 4:3 | מַהֵר אָהוּב כִּי בָא מוֹעֵד | 2 clauses |
 
 168 clauses became 154. Every clause has 3 to 7 words, except the three the minimum's exceptions keep: the two short halves in Maoz Tsur and "upon your heart" in the Shema.
+
+### Fitted to these texts
+
+The numbers and the main-pause split were chosen by how they work on these 12 texts, not tested on others: 7 words because most clauses had 2 to 7 words, 3 words because shorter clauses gave too little context on a card, and the main pause because it keeps Eshet Chayil's verses in two halves. The next text processed is their first real test; check its clauses against them.
 
 ### Still open
 
