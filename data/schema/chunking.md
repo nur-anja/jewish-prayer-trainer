@@ -7,23 +7,25 @@ How a line of a text is split into its chunks (`chunks` in data/schema/text.sche
 - **Heavy Constituent (XP_heavy):** Any phrase XP that either **(a)** spans ≥ **4 terminals**, or **(b)** embeds a **PP**, **CP**, **TP**, or **coordinated projection (&P)**. All other constituents are **Light**.
 - **Halt Condition:** Stop splitting any constituent containing ≤ **5 terminals**.
 - **Floor Constraint:** Reject any split yielding a substring of **< 3 terminals**; merge orphans (1-2 terminals) into the sister node with which they share the closest c-command/projection bond.
-- **Traversal Order:** Apply rules top-down from **Level 1 to Level 6**, advancing to the next level only if a resulting node still exceeds 5 terminals.
+- **Traversal Order:** Split a poem's verse into its halves first, then apply the splitting hierarchy top-down from **Level 1 to Level 5**, advancing to the next level only if a resulting node still exceeds 5 terminals.
+
+## Poem verse halves
+
+In a poem whose verses are made of two halves, split a verse between its two halves. The Halt Condition and the Floor Constraint apply to this split as to any other: a verse of 5 terminals or fewer, or one with a half of fewer than 3 terminals, isn't split here.
 
 ## Splitting hierarchy (loosest to tightest attachment)
 
-1. **Poem Verse Halves**
-   - In a poem whose verses are made of two halves, split between the two halves of a verse, even where both halves form one sentence.
-2. **Matrix & Subordinate CP Boundaries**
+1. **Matrix & Subordinate CP Boundaries**
    - Split at the left edge of any coordinated CP or adjoined subordinate CP, keeping the C⁰ head (complementizer/conjunction) as the initial terminal of the right-hand chunk.
-3. **Clausal & Non-Finite Adjuncts (TP / vP / PredP Adjoined)**
+2. **Clausal & Non-Finite Adjuncts (TP / vP / PredP Adjoined)**
    - Split at the left edge of participial, infinitival, or sentential adverbial adjuncts adjoined above the core predicate projection.
-4. **Phrasal Adjuncts (PP / AdvP Adjoined to VP, PredP, or DP)**
+3. **Phrasal Adjuncts (PP / AdvP Adjoined to VP, PredP, or DP)**
    - Split at the left edge of adjoined PP or AdvP modifiers, keeping the P⁰ head attached to its DP complement.
-5. **Core Clausal Spine ([Spec, TP] / T′ and Head / Complement)**
+4. **Core Clausal Spine ([Spec, TP] / T′ and Head / Complement)**
    - **Subject–Predicate Split:** Split between **[Spec, TP]** and **T′** (at the left edge of T⁰, or at the left edge of PredP when T⁰ is phonologically null in nominal/verbless clauses) when [Spec, TP] is **Heavy** and T′ contains ≥ 3 terminals.
    - **Head–Complement Split:** Split between V⁰ (or overt copular T⁰/Pred⁰) and its internal DP/CP/AP/PP complement when the complement is **Heavy**, keeping functional case/determiner heads (K⁰ / D⁰) with the complement.
    - **Embedded CP Modifiers:** Split at the left edge of restrictive relative CPs ([Spec, CP] / C⁰) inside a DP.
-6. **Internal Phrasal Branching (Fallback)**
+5. **Internal Phrasal Branching (Fallback)**
    - Split at the left edge of complement PPs inside complex NPs (N⁰ vs. PP), between coordinated internal projections (&P), between T⁰/modals and vP/VP, or between an overt copula/pronominal Pred⁰ and its DP/AP complement.
 
 ## Inviolable projection boundaries (never split)
