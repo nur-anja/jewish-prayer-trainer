@@ -12,8 +12,8 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 
 - A part of 5 words or fewer isn't split.
 - No split leaves a part of fewer than 3 words; a shorter piece joins its closest sister.
-- A poem's verse is first always split into its two halves, whatever their length.
-- Then splits are tried in order of attachment, loosest first: coordinated and subordinate clauses; non-finite and sentential adjuncts; phrase adjuncts; subject and predicate, head and heavy complement, relative clauses; then splits inside phrases, such as between list items.
+- A poem's verse is split into its two halves and nowhere else, whatever their length.
+- Other lines are split in order of attachment, loosest first: coordinated and subordinate clauses; non-finite and sentential adjuncts; phrase adjuncts; subject and predicate, head and heavy complement, relative clauses; then splits inside phrases, such as between list items.
 - Cantillation isn't used.
 
 ### Changed from the rule below
@@ -22,7 +22,7 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 - A line of 5 words or fewer is never split, except a poem's verse into its halves. The old rule also split short lines at a change of subject or after a relative clause.
 - The limit is 5 words, not 7, so infinitive phrases, time phrases, heavy objects and long lists are split off more often.
 - The minimum of 3 words has one exception, the split between a poem verse's halves; the old rule also allowed shorter parts after a relative clause.
-- A poem's verse is split into its halves even when it has 5 words or fewer, so every verse of a poem is split the same way.
+- A poem's verse is always exactly two chunks, its halves: split even when it has 5 words or fewer, and not split further when a half has more than 5, so every verse of a poem is split the same way.
 
 ### Still open
 

@@ -11,7 +11,7 @@ How a line of a text is split into its chunks (`chunks` in data/schema/text.sche
 
 ## Poem verse halves
 
-In a poem whose verses are made of two halves, a verse is always split between its two halves before the splitting hierarchy, which then applies to each half. The Halt Condition and the Floor Constraint don't apply to this split.
+In a poem whose verses are made of two halves, each verse is split between its two halves and nowhere else. The splitting hierarchy, the Halt Condition and the Floor Constraint don't apply to it.
 
 ## Splitting hierarchy (loosest to tightest attachment)
 
