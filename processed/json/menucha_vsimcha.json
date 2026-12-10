@@ -1197,8 +1197,8 @@
           "translation": "Arise, call out to Him; He will hasten to strengthen you.",
           "clauses": [
             {
-              "hebrew": "קוּם קְרָא אֵלָיו",
-              "translation": "Arise, call out to Him",
+              "hebrew": "קוּם קְרָא אֵלָיו יָחִישׁ לְאַמְּצָךְ",
+              "translation": "Arise, call out to Him; He will hasten to strengthen you",
               "words": [
                 {
                   "hebrew": "קוּם",
@@ -1252,13 +1252,7 @@
                       "number": "sg"
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "hebrew": "יָחִישׁ לְאַמְּצָךְ",
-              "translation": "He will hasten to strengthen you",
-              "words": [
+                },
                 {
                   "hebrew": "יָחִישׁ",
                   "meaning": "He will hasten",
@@ -1307,8 +1301,8 @@
           "translation": "[Say] \"the soul of every living thing,\" and also \"we will revere You.\"",
           "clauses": [
             {
-              "hebrew": "נִשְׁמַת כָּל חַי",
-              "translation": "[Say] \"the soul of every living thing\"",
+              "hebrew": "נִשְׁמַת כָּל חַי וְגַם נַעֲרִיצָךְ",
+              "translation": "[Say] \"the soul of every living thing,\" and also \"we will revere You\"",
               "words": [
                 {
                   "hebrew": "נִשְׁמַת",
@@ -1353,13 +1347,7 @@
                     }
                   ],
                   "root": "ח-י-ה"
-                }
-              ]
-            },
-            {
-              "hebrew": "וְגַם נַעֲרִיצָךְ",
-              "translation": "and also \"we will revere You\"",
-              "words": [
+                },
                 {
                   "hebrew": "וְגַם",
                   "meaning": "and also",
@@ -1409,8 +1397,8 @@
           "translation": "Eat with joy, for already He has favored you.",
           "clauses": [
             {
-              "hebrew": "אֱכוֹל בְּשִׂמְחָה",
-              "translation": "Eat with joy",
+              "hebrew": "אֱכוֹל בְּשִׂמְחָה כִּי כְבָר רָצָךְ",
+              "translation": "Eat with joy, for already He has favored you",
               "words": [
                 {
                   "hebrew": "אֱכוֹל",
@@ -1447,13 +1435,7 @@
                     }
                   ],
                   "root": "ש-מ-ח"
-                }
-              ]
-            },
-            {
-              "hebrew": "כִּי כְבָר רָצָךְ",
-              "translation": "for already He has favored you",
-              "words": [
+                },
                 {
                   "hebrew": "כִּי",
                   "meaning": "for",

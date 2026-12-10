@@ -386,8 +386,8 @@
           "translation": "To the LORD belongs salvation; upon Your people be Your blessing, Selah.",
           "clauses": [
             {
-              "hebrew": "לַיְיָ הַיְשׁוּעָה",
-              "translation": "To the LORD belongs salvation",
+              "hebrew": "לַיְיָ הַיְשׁוּעָה, עַל עַמְּךָ בִרְכָתֶךָ סֶּלָה",
+              "translation": "To the LORD belongs salvation; upon Your people be Your blessing, Selah",
               "words": [
                 {
                   "hebrew": "לַיְיָ",
@@ -426,13 +426,7 @@
                     }
                   ],
                   "root": "י-ש-ע"
-                }
-              ]
-            },
-            {
-              "hebrew": "עַל עַמְּךָ בִרְכָתֶךָ סֶּלָה",
-              "translation": "upon Your people be Your blessing, Selah",
-              "words": [
+                },
                 {
                   "hebrew": "עַל",
                   "meaning": "upon",
@@ -649,8 +643,8 @@
           "translation": "LORD of Hosts, happy is the person who trusts in You.",
           "clauses": [
             {
-              "hebrew": "יְיָ צְבָאוֹת",
-              "translation": "LORD of Hosts",
+              "hebrew": "יְיָ צְבָאוֹת, אַשְׁרֵי אָדָם בֹּטֵחַ בָּךְ",
+              "translation": "LORD of Hosts, happy is the person who trusts in You",
               "words": [
                 {
                   "hebrew": "יְיָ",
@@ -679,13 +673,7 @@
                     }
                   ],
                   "root": "צ-ב-א"
-                }
-              ]
-            },
-            {
-              "hebrew": "אַשְׁרֵי אָדָם בֹּטֵחַ בָּךְ",
-              "translation": "happy is the person who trusts in You",
-              "words": [
+                },
                 {
                   "hebrew": "אַשְׁרֵי",
                   "meaning": "happy is",
@@ -760,8 +748,8 @@
           "translation": "LORD, save! May the King answer us on the day we call.",
           "clauses": [
             {
-              "hebrew": "יְיָ הוֹשִׁיעָה",
-              "translation": "LORD, save!",
+              "hebrew": "יְיָ הוֹשִׁיעָה, הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם קָרְאֵנוּ",
+              "translation": "LORD, save! May the King answer us on the day we call",
               "words": [
                 {
                   "hebrew": "יְיָ",
@@ -793,13 +781,7 @@
                     }
                   ],
                   "root": "י-ש-ע"
-                }
-              ]
-            },
-            {
-              "hebrew": "הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם קָרְאֵנוּ",
-              "translation": "May the King answer us on the day we call",
-              "words": [
+                },
                 {
                   "hebrew": "הַמֶּלֶךְ",
                   "meaning": "the King",
