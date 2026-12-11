@@ -11,7 +11,7 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 ### Rule, in short
 
 - A part of 5 words or fewer isn't split.
-- No split leaves a part of fewer than 3 words; a shorter piece joins its closest sister.
+- A cut that leaves a part of fewer than 3 words is rejected.
 - A poem's verse is split into its two halves and nowhere else, whatever their length.
 - Other lines are split in order of attachment, loosest first: coordinated and subordinate clauses; non-finite and sentential adjuncts; phrase adjuncts; subject and predicate, head and heavy complement, relative clauses; then splits inside phrases, such as between list items.
 - An address or interjection outside the clause (a VocP or InterjP of the SAP layer) is split off at the loosest level, with the clause boundaries.
@@ -27,10 +27,10 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 
 ### Still open
 
-- A short piece whose closest sister isn't next to it. A proposed rule is in brackets in the Floor Constraint.
-- Choosing between several allowed splits at one level, such as in a long list.
+- Choosing which cuts to keep when one level proposes several: cuts that are each allowed alone but together leave a part of fewer than 3 words, and cuts at the same height in the tree, such as between the conjuncts of a list. Proposed: keep the cuts at the highest nodes first; a tie-break for cuts at the same height is still to choose.
 - Telling a required complement from an adjunct, which decides between two levels.
 - The line rule for an unpunctuated verse of the Tanakh puts a comma between its chunks, which are now set by length.
+- Whether a part made by a cut goes back through the levels from level 1 or only on to the levels below the one that made it, and what to do with a part that isn't a constituent. Going back can cut such a part across a clause boundary, joining words of two clauses in one chunk.
 
 ## Replaced: a clause rule without commas
 

@@ -12,7 +12,7 @@ These lines are split by the rules below, not by the algorithm.
 
 - **Heavy Constituent (XP_heavy):** Any phrase XP that either **(a)** spans ≥ **4 terminals**, or **(b)** embeds a **PP**, **CP**, **TP**, or **coordinated projection (&P)**. All other constituents are **Light**.
 - **Halt Condition:** Stop splitting any constituent containing ≤ **5 terminals**.
-- **Floor Constraint:** Reject any split yielding a substring of **< 3 terminals**; merge orphans (1-2 terminals) into the sister node with which they share the closest c-command/projection bond. [Proposed, not decided: merge the orphan with an adjacent substring, the one with which it shares the lowest dominating node, or, on a tie, the one to its left; orphans are resolved left to right.]
+- **Floor Constraint:** Reject any cut that leaves a substring of **< 3 terminals**.
 - **Traversal Order:** Apply the splitting hierarchy top-down from **Level 1 to Level 5**, advancing to the next level only if a resulting node still exceeds 5 terminals.
 
 ## Splitting hierarchy (loosest to tightest attachment)
