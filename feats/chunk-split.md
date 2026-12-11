@@ -29,7 +29,6 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 
 ### Still open
 
-- The line rule for an unpunctuated verse of the Tanakh puts a comma between its chunks, which are now set by length.
 - Whether a part made by a cut goes back through the levels from level 1 or only on to the levels below the one that made it, and what to do with a part that isn't a constituent. Going back can cut such a part across a clause boundary, joining words of two clauses in one chunk.
 
 ## Replaced: a clause rule without commas

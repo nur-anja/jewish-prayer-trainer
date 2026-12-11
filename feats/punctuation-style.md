@@ -1,6 +1,6 @@
 # Punctuation style
 
-Status: idea. Nothing decided. Sim Shalom uses commas at the ends of its chunks, as they were split before the chunking algorithm, for now.
+Status: decided for now: a line is punctuated as the siddur punctuates it, and where siddurim differ, as the more common one does (the rule is in the line's `hebrew` in data/schema/text.schema.json). Punctuation mattered mainly for splitting lines, and chunks are now split without it. The options below stay for a later decision on a style of our own.
 
 ## Question
 
@@ -8,8 +8,8 @@ How should the Hebrew of a text be punctuated when its source has no punctuation
 
 ## Background
 
-- The line's `hebrew` in data/schema/text.schema.json keeps the source's punctuation. For an unpunctuated source, the only rule is for verses from the Tanakh: ׃ at the end and a comma between chunks. Prayers that aren't from the Tanakh have no rule.
-- The chunk rule doesn't refer to punctuation (see [chunk-split](chunk-split.md)), so the punctuation style can be chosen freely. The line rule for a verse of the Tanakh without punctuation still puts a comma between its chunks: commas follow chunks, not the other way round.
+- Before the decision above, the line's `hebrew` kept the source's punctuation, and a verse from the Tanakh without punctuation got ׃ at the end and a comma between its chunks.
+- The chunk rule doesn't refer to punctuation (see [chunk-split](chunk-split.md)), so the punctuation style can be chosen freely.
 - The sections below were written when chunks were called clauses; "clause" there means a chunk.
 - The prayers had no punctuation originally; any punctuation is an editor's choice. Modern siddurim add commas and periods in a broadly modern style, each with its own conventions; Koren relies mostly on its page layout, breaking the text into short lines by sense. No siddur is known to follow the Academy of the Hebrew Language's punctuation rules exactly (not checked against sources).
 - The English translation already follows English punctuation rules.

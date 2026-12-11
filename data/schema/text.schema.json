@@ -54,7 +54,7 @@
       "required": ["hebrew", "translation", "chunks"],
       "properties": {
         "hebrew": {
-          "description": "The full line, with nikud, keeping its punctuation, such as the sof pasuk ׃. When the source has no punctuation, a verse from the Tanakh ends with ׃ and has a comma between its chunks, and nowhere else. A blessing's opening formula בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם is written as the abbreviation בא״י אמ״ה, without nikud; the abbreviation is in no chunk, so its words get no breakdown.",
+          "description": "The full line, with nikud, punctuated as the siddur punctuates it, including the sof pasuk ׃; where siddurim differ, as the more common one does. A blessing's opening formula בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם is written as the abbreviation בא״י אמ״ה, without nikud; the abbreviation is in no chunk, so its words get no breakdown.",
           "type": "string",
           "minLength": 1
         },
