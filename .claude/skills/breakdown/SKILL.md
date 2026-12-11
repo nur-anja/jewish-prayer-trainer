@@ -29,7 +29,7 @@ Then list the words whose base word isn't a word on its own and was replaced by 
 
 Then list the splits the chunking algorithm (`data/schema/chunking.md`) made, one row per split, as a table with the columns Line, Before the split, Translation before, After the split, Translation after and Level. Line names the text's section and line. Before the split and After the split hold only the Hebrew of the two chunks the split made; Translation before and Translation after hold their translations. Level names the level of the algorithm that made the split.
 
-Then list the chunks that hold terminals of two CPs without holding either CP whole, as a table with the columns Line, Chunk, Translation and CPs joined. Line names the text's section and line. Chunk holds only the Hebrew of the chunk. CPs joined names, in English, the two CPs whose terminals the chunk holds.
+Then list the chunks that aren't constituents (no single node of the line's tree dominates exactly their terminals), as a table with the columns Line, Chunk, Translation and Why it isn't a constituent. Line names the text's section and line. Chunk holds only the Hebrew of the chunk. Why it isn't a constituent names, in English, the constituents whose terminals the chunk holds only in part.
 
 Then list the lines whose translation keeps the Hebrew order in a way that doesn't change the meaning but lets the English be read as saying something the Hebrew doesn't, as a table with the columns Line, Translation, Other reading and In usual English order.
 

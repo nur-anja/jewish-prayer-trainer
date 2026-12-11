@@ -32,7 +32,7 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 
 A cut can leave a part that isn't a constituent: when a phrase of fewer than 3 words follows a relative clause, the part after the cut holds the relative clause and that phrase of the main clause. Starting such a part again from level 1 can cut it across the clause boundary, joining words of two clauses in one chunk. The Shema line ending in "on your heart" is split into "and these words shall be", "which I command you", and "today on your heart", where "today" belongs to the relative clause and "on your heart" to the main clause.
 
-Decided: accept it. Every part restarts from level 1, and the breakdown skill's report lists the chunks that hold words of two clauses without holding either clause whole, for review.
+Decided: accept it. Every part restarts from level 1, and the breakdown skill's report lists the chunks that aren't constituents, for review.
 
 Options kept in case this is revisited:
 
