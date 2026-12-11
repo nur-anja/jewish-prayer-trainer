@@ -2,7 +2,7 @@
 
 ## Decided: recursive constituency chunking
 
-Status: decided, gaps open. The rule is in [data/schema/chunking.md](../data/schema/chunking.md), and the chunk description of data/schema/text.schema.json refers to it. The texts aren't re-split yet.
+Status: decided. The rule is in [data/schema/chunking.md](../data/schema/chunking.md), and the chunk description of data/schema/text.schema.json refers to it. The texts aren't re-split yet.
 
 ### Question
 
@@ -28,9 +28,20 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 - The minimum of 3 words has one exception, the split between a poem verse's halves; the old rule also allowed shorter parts after a relative clause.
 - A poem's verse is always exactly two chunks, its halves: split even when it has 5 words or fewer, and not split further when a half has more than 5, so every verse of a poem is split the same way.
 
+### A part that isn't a constituent
+
+A cut can leave a part that isn't a constituent: when a phrase of fewer than 3 words follows a relative clause, the part after the cut holds the relative clause and that phrase of the main clause. Starting such a part again from level 1 can cut it across the clause boundary, joining words of two clauses in one chunk. The Shema line ending in "on your heart" is split into "and these words shall be", "which I command you", and "today on your heart", where "today" belongs to the relative clause and "on your heart" to the main clause.
+
+Decided: accept it. Every part restarts from level 1, and the breakdown skill's report lists the chunks that hold words of two clauses without holding either clause whole, for review.
+
+Options kept in case this is revisited:
+
+- Only a part that is a constituent starts again from level 1; a part that isn't continues from the next level. The Shema line would end as 3 and 6 words ("which I command you today on your heart").
+- A part that isn't a constituent isn't split again. The same result for the Shema line, but a long part of that kind could stay long.
+
 ### Still open
 
-- What to do with a part that isn't a constituent. Starting it again from level 1 can cut it across a clause boundary, joining words of two clauses in one chunk.
+Nothing. The texts are still to be re-split by the new rule.
 
 ## Replaced: a clause rule without commas
 
