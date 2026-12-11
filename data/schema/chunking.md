@@ -31,7 +31,7 @@ These lines are split by the rules below, not by the algorithm.
    - **4.2 Head–Complement Split:** Split between V⁰ (or overt copular T⁰/Pred⁰) and its internal DP/CP/AP/PP complement when the complement is **Heavy**, keeping functional case/determiner heads (K⁰ / D⁰) with the complement.
    - **4.3 Embedded CP Modifiers:** Split at the left edge of restrictive relative CPs ([Spec, CP] / C⁰) inside a DP.
 5. **Internal Phrasal Branching (Fallback)**
-   - Split at the left edge of complement PPs inside complex NPs (N⁰ vs. PP), between coordinated internal projections (&P), between T⁰/modals and vP/VP, or between an overt copula/pronominal Pred⁰ and its DP/AP complement.
+   - Split at the left edge of a non-genitive complement of N⁰ inside a complex NP, between coordinated internal projections (&P), between T⁰/modals and vP/VP, or between an overt copula/pronominal Pred⁰ and its DP/AP complement.
 
 ## Inviolable projection boundaries (never split)
 
@@ -40,6 +40,6 @@ Do not split between a **Head** and its immediate local projection if doing so s
 - D⁰ / Num⁰ / Q⁰ <-> NP complement
 - P⁰ / K⁰ <-> DP complement
 - C⁰ <-> TP complement
-- N⁰ <-> genitive NP/DP complement (genitive/construct head-complement)
+- N⁰ <-> genitive NP/DP complement (construct state or free genitive with של)
 - AP <-> immediately modified N⁰
 - Words joined by a maqaf
