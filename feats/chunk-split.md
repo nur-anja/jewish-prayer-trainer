@@ -18,6 +18,7 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 - A level keeps only its cuts at the highest node where any is allowed, as many as the 3-word minimum allows; between sets of cuts, the most even parts, then the longer part first. Lower cuts come up when the parts start again from level 1. A list joined throughout by the same conjunction, or by none, counts as flat.
 - Any complement of a noun except a genitive one (construct state or with של) can be cut off its noun, whatever its category.
 - Every part of more than 5 words that a cut leaves starts again from level 1.
+- The subject is cut from its sister wherever it ends up: [Spec, TP] with T′, or [Spec, vP] with v′ in a verb-first clause, where the verb has moved to T⁰. The cut is always at the subject's right edge; a cut at its left edge in a verb-first clause is level 5's, between T⁰ and vP.
 - Cantillation isn't used.
 
 ### Changed from the rule below
@@ -41,9 +42,7 @@ Options kept in case this is revisited:
 
 ### Still open
 
-- A subject that follows its verb. Level 4.1 cuts between [Spec, TP] and T′, which assumes the subject comes before T′. In a verb-first clause, common in the Tanakh, the subject follows the verb (it stays in Spec, vP, or the verb moves past it), so the cut isn't at the subject's edge in the word order. The rule doesn't say whether to cut at the subject's left edge instead. In Hamalach Hagoel ("and my name and the name of my fathers … will be called on them") that cut would leave 2 words, so it makes no difference there.
-
-The texts are still to be re-split by the new rule.
+Nothing. The texts are still to be re-split by the new rule.
 
 ## Replaced: a clause rule without commas
 
