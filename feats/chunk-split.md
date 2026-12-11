@@ -41,7 +41,9 @@ Options kept in case this is revisited:
 
 ### Still open
 
-Nothing. The texts are still to be re-split by the new rule.
+- A subject that follows its verb. Level 4.1 cuts between [Spec, TP] and T′, which assumes the subject comes before T′. In a verb-first clause, common in the Tanakh, the subject follows the verb (it stays in Spec, vP, or the verb moves past it), so the cut isn't at the subject's edge in the word order. The rule doesn't say whether to cut at the subject's left edge instead. In Hamalach Hagoel ("and my name and the name of my fathers … will be called on them") that cut would leave 2 words, so it makes no difference there.
+
+The texts are still to be re-split by the new rule.
 
 ## Replaced: a clause rule without commas
 

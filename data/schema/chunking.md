@@ -27,7 +27,7 @@ These lines are split by the rules below, not by the algorithm.
 3. **Phrasal Adjuncts (PP / AdvP Adjoined to VP, PredP, or DP)**
    - Split at the left edge of adjoined PP or AdvP modifiers, keeping the P⁰ head attached to its DP complement.
 4. **Core Clausal Spine ([Spec, TP] / T′ and Head / Complement)**
-   - **4.1 Subject–Predicate Split:** Split between **[Spec, TP]** and **T′** (at the left edge of T⁰, or at the left edge of PredP when T⁰ is phonologically null in nominal/verbless clauses) when [Spec, TP] is **Heavy** and T′ contains ≥ 3 terminals.
+   - **4.1 Subject–Predicate Split:** Split between **[Spec, TP]** and **T′** when [Spec, TP] is **Heavy** and T′ contains ≥ 3 terminals.
    - **4.2 Head–Complement Split:** Split between V⁰ (or overt copular T⁰/Pred⁰) and its internal DP/CP/AP/PP complement when the complement is **Heavy**, keeping functional case/determiner heads (K⁰ / D⁰) with the complement.
    - **4.3 Embedded CP Modifiers:** Split at the left edge of restrictive relative CPs ([Spec, CP] / C⁰) inside a DP.
 5. **Internal Phrasal Branching (Fallback)**
