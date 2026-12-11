@@ -13,6 +13,8 @@ These lines are split by the rules below, not by the algorithm.
 - **Heavy Constituent (XP_heavy):** Any phrase XP that either **(a)** spans ≥ **4 terminals**, or **(b)** embeds a **PP**, **CP**, **TP**, or **coordinated projection (&P)**. All other constituents are **Light**.
 - **Halt Condition:** Stop splitting any constituent containing ≤ **5 terminals**.
 - **Floor Constraint:** Reject any cut that leaves a substring of **< 3 terminals**.
+- **Flat Coordination:** A coordination whose conjuncts are all joined by the same conjunction, or all by none, is one &P whose conjuncts are sisters.
+- **Cut Selection:** Take a level's cuts from the highest node down. At each height, keep the largest set of its cuts that the Floor Constraint allows together with the cuts already kept; between such sets, the one whose longest and shortest substrings differ least; on a remaining tie, the one whose first substring is longer.
 - **Traversal Order:** Apply the splitting hierarchy top-down from **Level 1 to Level 5**, advancing to the next level only if a resulting node still exceeds 5 terminals.
 
 ## Splitting hierarchy (loosest to tightest attachment)
