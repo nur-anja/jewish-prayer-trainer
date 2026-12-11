@@ -17,6 +17,7 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 - An address or interjection outside the clause (a VocP or InterjP of the SAP layer) is split off at the loosest level, with the clause boundaries.
 - A level's cuts are kept from the highest node down, as many as the 3-word minimum allows; cuts at the same height are chosen for the most even parts, then the longer part first. A list joined throughout by the same conjunction, or by none, counts as flat.
 - Any complement of a noun except a genitive one (construct state or with של) can be cut off its noun, whatever its category.
+- Every part of more than 5 words that a cut leaves starts again from level 1.
 - Cantillation isn't used.
 
 ### Changed from the rule below
@@ -29,7 +30,7 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 
 ### Still open
 
-- Whether a part made by a cut goes back through the levels from level 1 or only on to the levels below the one that made it, and what to do with a part that isn't a constituent. Going back can cut such a part across a clause boundary, joining words of two clauses in one chunk.
+- What to do with a part that isn't a constituent. Starting it again from level 1 can cut it across a clause boundary, joining words of two clauses in one chunk.
 
 ## Replaced: a clause rule without commas
 
