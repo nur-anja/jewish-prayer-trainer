@@ -14,7 +14,7 @@ These lines are split by the rules below, not by the algorithm.
 - **Halt Condition:** Stop splitting any constituent containing ≤ **5 terminals**.
 - **Floor Constraint:** Reject any cut that leaves a substring of **< 3 terminals**.
 - **Flat Coordination:** A coordination whose conjuncts are all joined by the same conjunction, or all by none, is one &P whose conjuncts are sisters.
-- **Cut Selection:** Take a level's cuts from the highest node down. At each height, keep the largest set of its cuts that the Floor Constraint allows together with the cuts already kept; between such sets, the one whose longest and shortest substrings differ least; on a remaining tie, the one whose first substring is longer.
+- **Cut Selection:** A level keeps only its cuts at the highest node where the Floor Constraint allows any. Of those, it keeps the largest set the Floor Constraint allows; between such sets, the one whose longest and shortest substrings differ least; on a remaining tie, the one whose first substring is longer.
 - **Traversal Order:** Apply the splitting hierarchy to the line top-down from **Level 1 to Level 5**, advancing to the next level only when the current level makes no cut. Every substring a cut leaves that still exceeds 5 terminals starts again from **Level 1**.
 
 ## Splitting hierarchy (loosest to tightest attachment)
