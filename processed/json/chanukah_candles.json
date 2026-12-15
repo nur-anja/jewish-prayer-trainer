@@ -11,8 +11,8 @@
           "translation": "B.A.A.E.M.H, who has sanctified us with His commandments and commanded us to light the light of Chanukah.",
           "chunks": [
             {
-              "hebrew": "אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לְהַדְלִיק נֵר שֶׁל חֲנֻכָּה",
-              "translation": "who has sanctified us with His commandments and commanded us to light the light of Chanukah",
+              "hebrew": "אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ",
+              "translation": "who has sanctified us with His commandments and commanded us",
               "words": [
                 {
                   "hebrew": "אֲשֶׁר",
@@ -106,7 +106,13 @@
                     }
                   ],
                   "root": "צ-ו-ה"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "לְהַדְלִיק נֵר שֶׁל חֲנֻכָּה",
+              "translation": "to light the light of Chanukah",
+              "words": [
                 {
                   "hebrew": "לְהַדְלִיק",
                   "meaning": "to light",
@@ -175,8 +181,8 @@
           "translation": "B.A.A.E.M.H, who did miracles for our fathers in those days, at this time.",
           "chunks": [
             {
-              "hebrew": "שֶׁעָשָׂה נִסִּים לַאֲבוֹתֵינוּ בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה",
-              "translation": "who did miracles for our fathers in those days, at this time",
+              "hebrew": "שֶׁעָשָׂה נִסִּים לַאֲבוֹתֵינוּ",
+              "translation": "who did miracles for our fathers",
               "words": [
                 {
                   "hebrew": "שֶׁעָשָׂה",
@@ -240,7 +246,13 @@
                     }
                   ],
                   "root": "א-ב-ה"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה",
+              "translation": "in those days, at this time",
+              "words": [
                 {
                   "hebrew": "בַּיָּמִים",
                   "meaning": "in the days",

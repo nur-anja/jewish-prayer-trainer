@@ -1,6 +1,6 @@
 # Punctuation style
 
-Status: decided for now: a line is punctuated as the siddur punctuates it, and where siddurim differ, as the more common one does (the rule is in the line's `hebrew` in data/schema/text.schema.json). Punctuation mattered mainly for splitting lines, and chunks are now split without it. The options below stay for a later decision on a style of our own.
+Status: decided for now: a line is punctuated as the siddur punctuates it, and where siddurim differ, as the more common one does (the rule is in the line's `hebrew` in data/schema/text.schema.json). Punctuation mattered mainly for splitting lines, and chunks are now split without it. The options below stay for a later decision on a style of our own. Hamalach Hagoel and Sim Shalom, whose commas had followed the old split, were re-punctuated from memory of the common siddurim, not checked against a source.
 
 ## Question
 

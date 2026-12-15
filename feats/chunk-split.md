@@ -2,7 +2,7 @@
 
 ## Decided: recursive constituency chunking
 
-Status: decided. The rule is in [data/schema/chunking.md](../data/schema/chunking.md), and the chunk description of data/schema/text.schema.json refers to it. The texts aren't re-split yet.
+Status: decided. The rule is in [data/schema/chunking.md](../data/schema/chunking.md), and the chunk description of data/schema/text.schema.json refers to it. The texts were re-split by it.
 
 ### Question
 
@@ -42,7 +42,11 @@ Options kept in case this is revisited:
 
 ### Still open
 
-Nothing. The texts are still to be re-split by the new rule.
+Found while re-splitting the texts:
+
+- A fronted adjunct isn't split off: level 3 cuts only at an adjunct's left edge, which for a fronted adjunct is the start of the substring. Hanerot Halalu 2 keeps "And all eight days of Chanukah these candles are holy" as one chunk of 8 words.
+- The levels rank cuts by the kind of attachment, not by depth, so an adjunct inside a relative clause (level 3) is cut before the relative clause itself (level 4.3). In Hamalach Hagoel, Shema and the Chanukah texts this leaves a chunk that joins words of two clauses, such as "from all evil bless the lads".
+- Verbs coordinated under one complementizer are a TP coordination, cut only at level 5, so a level 4 cut inside the second verb's phrase comes first. The Chanukah candle blessing splits as "who has sanctified us with His commandments and commanded us" and "to light the light of Chanukah".
 
 ## Replaced: a clause rule without commas
 

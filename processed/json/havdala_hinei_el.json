@@ -876,8 +876,8 @@
           "translation": "For the Jews there was light and gladness, joy and honor.",
           "chunks": [
             {
-              "hebrew": "לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה וְשָׂשֹׂן וִיקָר",
-              "translation": "For the Jews there was light and gladness, joy and honor",
+              "hebrew": "לַיְּהוּדִים הָיְתָה אוֹרָה",
+              "translation": "For the Jews there was light",
               "words": [
                 {
                   "hebrew": "לַיְּהוּדִים",
@@ -929,7 +929,13 @@
                     }
                   ],
                   "root": "א-ו-ר"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "וְשִׂמְחָה וְשָׂשֹׂן וִיקָר",
+              "translation": "and gladness, joy and honor",
+              "words": [
                 {
                   "hebrew": "וְשִׂמְחָה",
                   "meaning": "and gladness",

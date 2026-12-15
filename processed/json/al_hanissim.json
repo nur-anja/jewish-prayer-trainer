@@ -10,8 +10,8 @@
           "translation": "For the miracles, and for the redemption, and for the mighty deeds, and for the salvations, and for the wars, that You did for our fathers in those days, at this time.",
           "chunks": [
             {
-              "hebrew": "עַל הַנִּסִּים, וְעַל הַפֻּרְקָן, וְעַל הַגְּבוּרוֹת",
-              "translation": "For the miracles, and for the redemption, and for the mighty deeds",
+              "hebrew": "עַל הַנִּסִּים, וְעַל הַפֻּרְקָן",
+              "translation": "For the miracles, and for the redemption",
               "words": [
                 {
                   "hebrew": "עַל",
@@ -79,7 +79,13 @@
                     }
                   ],
                   "root": "פ-ר-ק"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "וְעַל הַגְּבוּרוֹת, וְעַל הַתְּשׁוּעוֹת",
+              "translation": "and for the mighty deeds, and for the salvations",
+              "words": [
                 {
                   "hebrew": "וְעַל",
                   "meaning": "and for",
@@ -115,13 +121,7 @@
                     }
                   ],
                   "root": "ג-ב-ר"
-                }
-              ]
-            },
-            {
-              "hebrew": "וְעַל הַתְּשׁוּעוֹת, וְעַל הַמִּלְחָמוֹת",
-              "translation": "and for the salvations, and for the wars",
-              "words": [
+                },
                 {
                   "hebrew": "וְעַל",
                   "meaning": "and for",
@@ -158,7 +158,13 @@
                     }
                   ],
                   "root": "י-ש-ע"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "וְעַל הַמִּלְחָמוֹת, שֶׁעָשִׂיתָ לַאֲבוֹתֵינוּ",
+              "translation": "and for the wars, that You did for our fathers",
+              "words": [
                 {
                   "hebrew": "וְעַל",
                   "meaning": "and for",
@@ -195,13 +201,7 @@
                     }
                   ],
                   "root": "ל-ח-ם"
-                }
-              ]
-            },
-            {
-              "hebrew": "שֶׁעָשִׂיתָ לַאֲבוֹתֵינוּ בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה",
-              "translation": "that You did for our fathers in those days, at this time",
-              "words": [
+                },
                 {
                   "hebrew": "שֶׁעָשִׂיתָ",
                   "meaning": "that You did",
@@ -250,7 +250,13 @@
                     }
                   ],
                   "root": "א-ב-ה"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה",
+              "translation": "in those days, at this time",
+              "words": [
                 {
                   "hebrew": "בַּיָּמִים",
                   "meaning": "in the days",

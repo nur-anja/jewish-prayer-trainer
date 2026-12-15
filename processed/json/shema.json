@@ -543,8 +543,8 @@
               ]
             },
             {
-              "hebrew": "אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם",
-              "translation": "that I command you today",
+              "hebrew": "אֲשֶׁר אָנֹכִי מְצַוְּךָ",
+              "translation": "that I command you",
               "words": [
                 {
                   "hebrew": "אֲשֶׁר",
@@ -594,7 +594,13 @@
                     }
                   ],
                   "root": "צ-ו-ה"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "הַיּוֹם עַל־לְבָבֶךָ",
+              "translation": "today, upon your heart",
+              "words": [
                 {
                   "hebrew": "הַיּוֹם",
                   "meaning": "today",
@@ -614,13 +620,7 @@
                     }
                   ],
                   "root": "י-ו-ם"
-                }
-              ]
-            },
-            {
-              "hebrew": "עַל־לְבָבֶךָ",
-              "translation": "upon your heart",
-              "words": [
+                },
                 {
                   "hebrew": "עַל־",
                   "meaning": "upon",

@@ -84,8 +84,8 @@
               ]
             },
             {
-              "hebrew": "עַל הַנִּסִּים וְעַל הַנִּפְלָאוֹת",
-              "translation": "for the miracles and for the wonders",
+              "hebrew": "עַל הַנִּסִּים וְעַל הַנִּפְלָאוֹת וְעַל הַתְּשׁוּעוֹת",
+              "translation": "for the miracles and for the wonders and for the salvations",
               "words": [
                 {
                   "hebrew": "עַל",
@@ -156,13 +156,7 @@
                     }
                   ],
                   "root": "פ-ל-א"
-                }
-              ]
-            },
-            {
-              "hebrew": "וְעַל הַתְּשׁוּעוֹת וְעַל הַמִּלְחָמוֹת",
-              "translation": "and for the salvations and for the wars",
-              "words": [
+                },
                 {
                   "hebrew": "וְעַל",
                   "meaning": "and for",
@@ -199,7 +193,13 @@
                     }
                   ],
                   "root": "י-ש-ע"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "וְעַל הַמִּלְחָמוֹת, שֶׁעָשִׂיתָ לַאֲבוֹתֵינוּ",
+              "translation": "and for the wars that You did for our fathers",
+              "words": [
                 {
                   "hebrew": "וְעַל",
                   "meaning": "and for",
@@ -236,13 +236,7 @@
                     }
                   ],
                   "root": "ל-ח-ם"
-                }
-              ]
-            },
-            {
-              "hebrew": "שֶׁעָשִׂיתָ לַאֲבוֹתֵינוּ בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה",
-              "translation": "that You did for our fathers in those days at this time",
-              "words": [
+                },
                 {
                   "hebrew": "שֶׁעָשִׂיתָ",
                   "meaning": "that You did",
@@ -291,7 +285,13 @@
                     }
                   ],
                   "root": "א-ב-ה"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה",
+              "translation": "in those days at this time",
+              "words": [
                 {
                   "hebrew": "בַּיָּמִים",
                   "meaning": "in the days",
@@ -454,8 +454,8 @@
           "translation": "And all eight days of Chanukah these candles are holy, and we have no permission to make use of them, but only to look at them, in order to thank and praise Your great Name for Your miracles and for Your wonders and for Your salvation.",
           "chunks": [
             {
-              "hebrew": "וְכָל שְׁמוֹנַת יְמֵי חֲנֻכָּה",
-              "translation": "And all eight days of Chanukah",
+              "hebrew": "וְכָל שְׁמוֹנַת יְמֵי חֲנֻכָּה הַנֵּרוֹת הַלָּלוּ קֹדֶשׁ הֵם",
+              "translation": "And all eight days of Chanukah these candles are holy",
               "words": [
                 {
                   "hebrew": "וְכָל",
@@ -520,13 +520,7 @@
                     }
                   ],
                   "root": "ח-נ-ך"
-                }
-              ]
-            },
-            {
-              "hebrew": "הַנֵּרוֹת הַלָּלוּ קֹדֶשׁ הֵם",
-              "translation": "these candles are holy",
-              "words": [
+                },
                 {
                   "hebrew": "הַנֵּרוֹת",
                   "meaning": "the candles",
