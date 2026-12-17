@@ -43,9 +43,7 @@ Options kept in case this is revisited:
 
 ### Still open
 
-Found while re-splitting the texts:
-
-- The levels rank cuts by the kind of attachment, not by depth, so an adjunct inside a relative clause (level 3) can be cut before the relative clause itself (level 4.3). In Shema this leaves the chunk "today, upon your heart", which joins words of two clauses.
+Nothing. The levels rank cuts by the kind of attachment, not by depth, so an adjunct inside a relative clause (level 3) can be cut before the relative clause itself (level 4.3). In Shema this leaves the chunk "today, upon your heart", which joins words of two clauses; it is kept, as decided for [a part that isn't a constituent](#a-part-that-isnt-a-constituent), and the breakdown report lists such chunks.
 
 ## Replaced: a clause rule without commas
 
