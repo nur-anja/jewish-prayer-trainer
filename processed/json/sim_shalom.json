@@ -238,8 +238,8 @@
           "translation": "Bless us, our Father, all of us as one, with the light of Your face, for by the light of Your face You gave to us, the LORD our God, the Torah of life and love of kindness and righteousness and blessing and mercy and life and peace.",
           "chunks": [
             {
-              "hebrew": "בָּרְכֵנוּ אָבִינוּ, כֻּלָּנוּ",
-              "translation": "Bless us, our Father, all of us",
+              "hebrew": "בָּרְכֵנוּ אָבִינוּ, כֻּלָּנוּ כְּאֶחָד, בְּאוֹר פָּנֶיךָ",
+              "translation": "Bless us, our Father, all of us as one, with the light of Your face",
               "words": [
                 {
                   "hebrew": "בָּרְכֵנוּ",
@@ -308,13 +308,7 @@
                     }
                   ],
                   "root": "כ-ל-ל"
-                }
-              ]
-            },
-            {
-              "hebrew": "כְּאֶחָד, בְּאוֹר פָּנֶיךָ",
-              "translation": "as one, with the light of Your face",
-              "words": [
+                },
                 {
                   "hebrew": "כְּאֶחָד",
                   "meaning": "as one",
