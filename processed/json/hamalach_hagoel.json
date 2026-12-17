@@ -10,8 +10,8 @@
           "translation": "May the angel who redeems me from all evil bless the lads, and may my name be called upon them, and the name of my fathers Abraham and Isaac, and may they multiply abundantly in the midst of the land.",
           "chunks": [
             {
-              "hebrew": "הַמַּלְאָךְ הַגֹּאֵל אֹתִי",
-              "translation": "May the angel who redeems me",
+              "hebrew": "הַמַּלְאָךְ הַגֹּאֵל אֹתִי מִכָּל־רָע",
+              "translation": "May the angel who redeems me from all evil",
               "words": [
                 {
                   "hebrew": "הַמַּלְאָךְ",
@@ -72,13 +72,7 @@
                       "number": "sg"
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "hebrew": "מִכָּל־רָע יְבָרֵךְ אֶת־הַנְּעָרִים",
-              "translation": "from all evil bless the lads",
-              "words": [
+                },
                 {
                   "hebrew": "מִכָּל־",
                   "meaning": "from all of",
@@ -113,7 +107,13 @@
                     }
                   ],
                   "root": "ר-ע-ע"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "יְבָרֵךְ אֶת־הַנְּעָרִים",
+              "translation": "bless the lads",
+              "words": [
                 {
                   "hebrew": "יְבָרֵךְ",
                   "meaning": "may he bless",

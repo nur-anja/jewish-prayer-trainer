@@ -379,8 +379,8 @@
               ]
             },
             {
-              "hebrew": "כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ, יְיָ אֱלֹהֵינוּ",
-              "translation": "for by the light of Your face You gave to us, the LORD our God",
+              "hebrew": "כִּי בְאוֹר פָּנֶיךָ",
+              "translation": "for by the light of Your face",
               "words": [
                 {
                   "hebrew": "כִּי",
@@ -435,7 +435,13 @@
                     }
                   ],
                   "root": "פ-נ-ה"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "נָתַתָּ לָּנוּ, יְיָ אֱלֹהֵינוּ",
+              "translation": "You gave to us, the LORD our God",
+              "words": [
                 {
                   "hebrew": "נָתַתָּ",
                   "meaning": "You gave",

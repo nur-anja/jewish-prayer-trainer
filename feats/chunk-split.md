@@ -19,6 +19,7 @@ The rule below ("a clause rule without commas") split lines by predicates and ch
 - Any complement of a noun except a genitive one (construct state or with של) can be cut off its noun, whatever its category.
 - Every part of more than 5 words that a cut leaves starts again from level 1.
 - The subject is cut from its sister wherever it ends up: [Spec, TP] with T′, or [Spec, vP] with v′ in a verb-first clause, where the verb has moved to T⁰. The cut is always at the subject's right edge; a cut at its left edge in a verb-first clause is level 5's, between T⁰ and vP.
+- A split at a constituent cuts at each of its edges, so a fronted adjunct is cut off at its right edge. An edge shared with larger constituents is cut at the level of the smallest one: in Hamalach Hagoel the end of the relative clause's adjunct is also the end of the subject, and in the Chanukah candle blessing the end of the first verb's adjunct is also the boundary between the two coordinated verbs.
 - Cantillation isn't used.
 
 ### Changed from the rule below
@@ -44,9 +45,7 @@ Options kept in case this is revisited:
 
 Found while re-splitting the texts:
 
-- A fronted adjunct isn't split off: level 3 cuts only at an adjunct's left edge, which for a fronted adjunct is the start of the substring. Hanerot Halalu 2 keeps "And all eight days of Chanukah these candles are holy" as one chunk of 8 words.
-- The levels rank cuts by the kind of attachment, not by depth, so an adjunct inside a relative clause (level 3) is cut before the relative clause itself (level 4.3). In Hamalach Hagoel, Shema and the Chanukah texts this leaves a chunk that joins words of two clauses, such as "from all evil bless the lads".
-- Verbs coordinated under one complementizer are a TP coordination, cut only at level 5, so a level 4 cut inside the second verb's phrase comes first. The Chanukah candle blessing splits as "who has sanctified us with His commandments and commanded us" and "to light the light of Chanukah".
+- The levels rank cuts by the kind of attachment, not by depth, so an adjunct inside a relative clause (level 3) can be cut before the relative clause itself (level 4.3). In Shema this leaves the chunk "today, upon your heart", which joins words of two clauses.
 
 ## Replaced: a clause rule without commas
 
