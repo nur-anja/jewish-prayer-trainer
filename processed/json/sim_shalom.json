@@ -6,12 +6,12 @@
     {
       "lines": [
         {
-          "hebrew": "שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶסֶד וְרַחֲמִים, עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּךָ.",
+          "hebrew": "שִׂים שָׁלוֹם, טוֹבָה וּבְרָכָה, חֵן וָחֶסֶד וְרַחֲמִים, עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּךָ.",
           "translation": "Place peace, goodness and blessing, grace and kindness and mercy, upon us and upon all of Israel Your people.",
-          "clauses": [
+          "chunks": [
             {
-              "hebrew": "שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶסֶד וְרַחֲמִים",
-              "translation": "Place peace, goodness and blessing, grace and kindness and mercy",
+              "hebrew": "שִׂים שָׁלוֹם, טוֹבָה וּבְרָכָה",
+              "translation": "Place peace, goodness and blessing",
               "words": [
                 {
                   "hebrew": "שִׂים",
@@ -76,7 +76,13 @@
                     }
                   ],
                   "root": "ב-ר-ך"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "חֵן וָחֶסֶד וְרַחֲמִים",
+              "translation": "grace and kindness and mercy",
+              "words": [
                 {
                   "hebrew": "חֵן",
                   "meaning": "grace",
@@ -228,11 +234,11 @@
           ]
         },
         {
-          "hebrew": "בָּרְכֵנוּ אָבִינוּ כֻּלָּנוּ כְּאֶחָד בְּאוֹר פָּנֶיךָ, כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ יְיָ אֱלֹהֵינוּ, תּוֹרַת חַיִּים וְאַהֲבַת חֶסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם.",
+          "hebrew": "בָּרְכֵנוּ אָבִינוּ, כֻּלָּנוּ כְּאֶחָד, בְּאוֹר פָּנֶיךָ, כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ, יְיָ אֱלֹהֵינוּ, תּוֹרַת חַיִּים וְאַהֲבַת חֶסֶד, וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם.",
           "translation": "Bless us, our Father, all of us as one, with the light of Your face, for by the light of Your face You gave to us, the LORD our God, the Torah of life and love of kindness and righteousness and blessing and mercy and life and peace.",
-          "clauses": [
+          "chunks": [
             {
-              "hebrew": "בָּרְכֵנוּ אָבִינוּ כֻּלָּנוּ כְּאֶחָד בְּאוֹר פָּנֶיךָ",
+              "hebrew": "בָּרְכֵנוּ אָבִינוּ, כֻּלָּנוּ כְּאֶחָד, בְּאוֹר פָּנֶיךָ",
               "translation": "Bless us, our Father, all of us as one, with the light of Your face",
               "words": [
                 {
@@ -367,8 +373,8 @@
               ]
             },
             {
-              "hebrew": "כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ יְיָ אֱלֹהֵינוּ",
-              "translation": "for by the light of Your face You gave to us, the LORD our God",
+              "hebrew": "כִּי בְאוֹר פָּנֶיךָ",
+              "translation": "for by the light of Your face",
               "words": [
                 {
                   "hebrew": "כִּי",
@@ -423,7 +429,13 @@
                     }
                   ],
                   "root": "פ-נ-ה"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "נָתַתָּ לָּנוּ, יְיָ אֱלֹהֵינוּ",
+              "translation": "You gave to us, the LORD our God",
+              "words": [
                 {
                   "hebrew": "נָתַתָּ",
                   "meaning": "You gave",
@@ -498,7 +510,7 @@
               ]
             },
             {
-              "hebrew": "תּוֹרַת חַיִּים וְאַהֲבַת חֶסֶד וּצְדָקָה",
+              "hebrew": "תּוֹרַת חַיִּים וְאַהֲבַת חֶסֶד, וּצְדָקָה",
               "translation": "the Torah of life and love of kindness and righteousness",
               "words": [
                 {
@@ -673,7 +685,7 @@
         {
           "hebrew": "וְטוֹב בְּעֵינֶיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל, בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶךָ.",
           "translation": "And it is good in Your eyes to bless Your people Israel at every time and at every hour with Your peace.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "וְטוֹב בְּעֵינֶיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל",
               "translation": "And it is good in Your eyes to bless Your people Israel",
@@ -901,7 +913,7 @@
         {
           "hebrew": "בָּרוּךְ אַתָּה יְיָ, הַמְבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם.",
           "translation": "Blessed are You, the LORD, Who blesses His people Israel with peace.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "בָּרוּךְ אַתָּה יְיָ",
               "translation": "Blessed are You, the LORD",

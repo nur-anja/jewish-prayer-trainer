@@ -1,23 +1,23 @@
 // The Anki note types: their fields, card templates and styling. Used by deck.mjs.
 //
 //   Word   Recognize   (turned off for now, see RECOGNIZE_WORDS)
-//                      front: the word, its standard spelling (if any), its clause below it with the word in bold
-//                      back:  meaning, grammar links for the whole word, the clause's translation, one "**part** - meaning (label) → grammar note
+//                      front: the word, its standard spelling (if any), its chunk below it with the word in bold
+//                      back:  meaning, grammar links for the whole word, the chunk's translation, one "**part** - meaning (label) → grammar note
 //                             link(s)" per part, root and root meaning, related root words
-//          Produce     front: the meaning, the clause with the word blanked out
+//          Produce     front: the meaning, the chunk with the word blanked out
 //                      back:  the meaning, the word with its standard spelling (if any) and grammar links under it, then the same as Recognize
 // The Standard field holds the word's standard spelling when it has one, shown in a small line under the word.
 // The Meaning field holds the meaning followed by "(lit. ...)" when the word has a literal meaning. The Grammar
 // field holds the links to the grammar notes for the word as a whole, shown on the back under the meaning
 // (Recognize) or under the word (Produce).
-// The Clause field holds the clause the word is in, with the word in bold, and ClauseTranslation holds the
-// clause's translation.
+// The Chunk field holds the chunk the word is in, with the word in bold, and ChunkTranslation holds the
+// chunk's translation.
 //   Line   Produce     front: the line's translation (English to Hebrew)   back: the Hebrew line
 //          Next line   front: the line before it (or "Start of ...")   back: the line and its translation
-//   Clause Produce     front: the clause's translation   back: the Hebrew clause
-//          Next clause front: the clause before it in the text (or "Start of ...")   back: the clause and its
+//   Chunk Produce     front: the chunk's translation   back: the Hebrew chunk
+//          Next chunk front: the chunk before it in the text (or "Start of ...")   back: the chunk and its
 //                      translation
-// Clause notes exist only for lines of more than one clause; a one-clause line has its Line note.
+// Chunk notes exist only for lines of more than one chunk; a one-chunk line has its Line note.
 //
 // The ids must never change: Anki recognizes a note type by its id, so changing one makes a re-import add
 // a second copy of every note. Fields and templates can be changed freely as a change needs: after adding,
@@ -78,7 +78,7 @@ a.grammar::before { content: "→ "; }
 `;
 
 const DETAILS = `
-<div dir="ltr" class="en context-en">{{ClauseTranslation}}</div>
+<div dir="ltr" class="en context-en">{{ChunkTranslation}}</div>
 <div dir="ltr" class="details">
 <div class="parts">{{Parts}}</div>
 {{#Root}}<div class="root">Root <strong>{{Root}}</strong> - {{RootMeaning}}</div>{{/Root}}
@@ -98,21 +98,21 @@ const RECOGNIZE_WORDS = false;
 
 const WORD_RECOGNIZE = {
   name: "Recognize",
-  front: `<div dir="rtl" class="he big">{{Hebrew}}</div>${STANDARD}\n<div dir="rtl" class="he context">{{Clause}}</div>\n${SOURCE}`,
+  front: `<div dir="rtl" class="he big">{{Hebrew}}</div>${STANDARD}\n<div dir="rtl" class="he context">{{Chunk}}</div>\n${SOURCE}`,
   back: `{{FrontSide}}\n<hr id="answer">\n<div dir="ltr" class="meaning">{{Meaning}}</div>${GRAMMAR}${DETAILS}`,
 };
 
 const WORD_PRODUCE = {
   name: "Produce",
-  front: `<div dir="ltr" class="meaning">{{Meaning}}</div>\n<div dir="rtl" class="he context blank">{{Clause}}</div>\n${SOURCE}`,
+  front: `<div dir="ltr" class="meaning">{{Meaning}}</div>\n<div dir="rtl" class="he context blank">{{Chunk}}</div>\n${SOURCE}`,
   back: `<div dir="ltr" class="meaning">{{Meaning}}</div>\n<hr id="answer">\n<div dir="rtl" class="he big">{{Hebrew}}</div>${STANDARD}${GRAMMAR}
-<div dir="rtl" class="he context">{{Clause}}</div>${DETAILS}`,
+<div dir="rtl" class="he context">{{Chunk}}</div>${DETAILS}`,
 };
 
 export const WORD = {
   id: 1761955200001,
   name: "Prayer Trainer: Word",
-  fields: ["Hebrew", "Standard", "Meaning", "Grammar", "Parts", "Root", "RootMeaning", "Related", "Clause", "ClauseTranslation", "Text"],
+  fields: ["Hebrew", "Standard", "Meaning", "Grammar", "Parts", "Root", "RootMeaning", "Related", "Chunk", "ChunkTranslation", "Text"],
   templates: RECOGNIZE_WORDS ? [WORD_RECOGNIZE, WORD_PRODUCE] : [WORD_PRODUCE],
   css: CSS,
 };
@@ -138,9 +138,9 @@ export const LINE = {
   css: CSS,
 };
 
-export const CLAUSE = {
+export const CHUNK = {
   id: 1761955200003,
-  name: "Prayer Trainer: Clause",
+  name: "Prayer Trainer: Chunk",
   fields: ["Hebrew", "Translation", "Previous", "Section", "Text"],
   templates: [
     {
@@ -150,8 +150,8 @@ export const CLAUSE = {
       back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>`,
     },
     {
-      name: "Next clause",
-      front: `<div dir="ltr" class="prompt">What's the next clause?</div>\n<div dir="ltr" class="line context">{{Previous}}</div>
+      name: "Next chunk",
+      front: `<div dir="ltr" class="prompt">What's the next chunk?</div>\n<div dir="ltr" class="line context">{{Previous}}</div>
 <div dir="ltr" class="source">{{Text}}{{#Section}} · {{Section}}{{/Section}}</div>`,
       back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>\n<div dir="ltr" class="en">{{Translation}}</div>`,
     },
@@ -159,4 +159,4 @@ export const CLAUSE = {
   css: CSS,
 };
 
-export const NOTE_TYPES = [WORD, LINE, CLAUSE];
+export const NOTE_TYPES = [WORD, LINE, CHUNK];

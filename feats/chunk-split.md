@@ -1,8 +1,53 @@
-# Clause split
+# Chunk split
 
-## Decided: a clause rule without commas
+## Decided: recursive constituency chunking
 
-Status: decided. The rule is in the clause description of data/schema/text.schema.json. It also settles the two parked questions below (a short pasuk's main pause, a minimum clause length) and amends the ranking tests of [when a clause is long](#decided-when-a-clause-is-long).
+Status: decided. The rule is in [data/schema/chunking.md](../data/schema/chunking.md), and the chunk description of data/schema/text.schema.json refers to it. The texts were re-split by it.
+
+### Question
+
+The rule below ("a clause rule without commas") split lines by predicates and changes of subject, then cut long parts by ranking tests, with exceptions fitted to the texts processed so far. It was replaced by a general top-down algorithm from syntax: a line is split only while a part has more than 5 words, at the loosest attachment first.
+
+### Rule, in short
+
+- A part of 5 words or fewer isn't split.
+- A cut that leaves a part of fewer than 3 words is rejected.
+- A poem's verse is split into its two halves and nowhere else, whatever their length.
+- Other lines are split in order of attachment, loosest first: coordinated and subordinate clauses; non-finite and sentential adjuncts; phrase adjuncts; subject and predicate, head and heavy complement, relative clauses; then splits inside phrases, such as between list items.
+- An address or interjection outside the clause (a VocP or InterjP of the SAP layer) is split off at the loosest level, with the clause boundaries.
+- A level keeps only its cuts at the highest node where any is allowed, as many as the 3-word minimum allows; between sets of cuts, the most even parts, then the longer part first. Lower cuts come up when the parts start again from level 1. A list joined throughout by the same conjunction, or by none, counts as flat.
+- Any complement of a noun except a genitive one (construct state or with של) can be cut off its noun, whatever its category.
+- Every part of more than 5 words that a cut leaves starts again from level 1.
+- The subject is cut from its sister wherever it ends up: [Spec, TP] with T′, or [Spec, vP] with v′ in a verb-first clause, where the verb has moved to T⁰. The cut is always at the subject's right edge; a cut at its left edge in a verb-first clause is level 5's, between T⁰ and vP.
+- A split at a constituent cuts at each of its edges, so a fronted adjunct is cut off at its right edge. An edge shared with larger constituents is cut at the level of the smallest one: in Hamalach Hagoel the end of the relative clause's adjunct is also the end of the subject, and in the Chanukah candle blessing the end of the first verb's adjunct is also the boundary between the two coordinated verbs.
+- Cantillation isn't used.
+
+### Changed from the rule below
+
+- The split parts are called chunks, not clauses, so that "clause" means only the grammatical term. The JSON field `clauses`, the Anki note type Clause and its fields were renamed with it. The sections below were written before the rename: "clause" there means a chunk.
+- A line of 5 words or fewer is never split, except a poem's verse into its halves. The old rule also split short lines at a change of subject or after a relative clause.
+- The limit is 5 words, not 7, so infinitive phrases, time phrases, heavy objects and long lists are split off more often.
+- The minimum of 3 words has one exception, the split between a poem verse's halves; the old rule also allowed shorter parts after a relative clause.
+- A poem's verse is always exactly two chunks, its halves: split even when it has 5 words or fewer, and not split further when a half has more than 5, so every verse of a poem is split the same way.
+
+### A part that isn't a constituent
+
+A cut can leave a part that isn't a constituent: when a phrase of fewer than 3 words follows a relative clause, the part after the cut holds the relative clause and that phrase of the main clause. Starting such a part again from level 1 can cut it across the clause boundary, joining words of two clauses in one chunk. The Shema line ending in "on your heart" is split into "and these words shall be", "which I command you", and "today on your heart", where "today" belongs to the relative clause and "on your heart" to the main clause.
+
+Decided: accept it. Every part restarts from level 1, and the breakdown skill's report lists the chunks that aren't constituents and hold words of more than one clause, for review.
+
+Options kept in case this is revisited:
+
+- Only a part that is a constituent starts again from level 1; a part that isn't continues from the next level. The Shema line would end as 3 and 6 words ("which I command you today on your heart").
+- A part that isn't a constituent isn't split again. The same result for the Shema line, but a long part of that kind could stay long.
+
+### Still open
+
+Nothing. The levels rank cuts by the kind of attachment, not by depth, so an adjunct inside a relative clause (level 3) can be cut before the relative clause itself (level 4.3). In Shema this leaves the chunk "today, upon your heart", which joins words of two clauses; it is kept, as decided for [a part that isn't a constituent](#a-part-that-isnt-a-constituent), and the breakdown report lists such chunks.
+
+## Replaced: a clause rule without commas
+
+Status: replaced by [recursive constituency chunking](#decided-recursive-constituency-chunking). The rule was in the clause description of data/schema/text.schema.json. It also settles the two parked questions below (a short pasuk's main pause, a minimum clause length) and amends the ranking tests of [when a clause is long](#decided-when-a-clause-is-long).
 
 ### Question
 

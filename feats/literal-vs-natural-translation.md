@@ -131,7 +131,7 @@ A Hebrew pronoun or verb ending is masculine or feminine even when it refers to 
 
 A word whose meaning has "it" for such a pronoun or verb subject always gets a literal, even where its parts already show the gender. This is an exception to the literal rule, which otherwise gives a literal only for a sense the parts don't list.
 
-The rules are in `word.meaning`, `word.literal` and `part.meaning` in `data/schema/text.schema.json`. Line and clause translations keep "it", since they read as English sentences.
+The rules are in `word.meaning`, `word.literal` and `part.meaning` in `data/schema/text.schema.json`. Line and chunk translations keep "it", since they read as English sentences.
 
 The renderer used to label an "it" part with its gender in brackets, since Hebrew has no neuter. No part says "it" now, so the "it" entries in `LABELED_PRONOUNS` in `scripts/render/common.mjs` no longer match. They are marked deprecated rather than removed, in case parts go back to "it".
 
@@ -186,7 +186,7 @@ A passive participle has no tense. Should its meaning add "is" or "are" so that 
 
 ### Decision
 
-The word's meaning is the bare English participle. It doesn't add "is" or "are". The clause translation chooses the tense, and on Anki cards the Meaning field adds "(passive)" so the bare participle isn't read as an active past tense (see [anki-deck.md](anki-deck.md)).
+The word's meaning is the bare English participle. It doesn't add "is" or "are". The chunk translation chooses the tense, and on Anki cards the Meaning field adds "(passive)" so the bare participle isn't read as an active past tense (see [anki-deck.md](anki-deck.md)).
 
 Why not "is" or "are":
 
@@ -194,7 +194,7 @@ Why not "is" or "are":
 - **The "is" isn't in the word.** Hebrew leaves out the present tense of "to be", so it belongs to the sentence, not the participle. Its person and number come from the subject ("is", "are", "you are"). Adding it to the word's meaning breaks the meaning rule, which adds no English word to fit the sentence.
 - **Many passive participles aren't the main verb.** A participle that describes a noun or is used as a noun would be wrong with "is" in front of it ("the blessed name", "the chosen one").
 
-| Text | Hebrew | Meaning | With "is" or "are" | Clause translation |
+| Text | Hebrew | Meaning | With "is" or "are" | Chunk translation |
 |---|---|---|---|---|
 | Shema | בָּרוּךְ | blessed | is blessed (fits) | Blessed is the name of His glorious kingdom forever and ever. |
 | Menucha V'simcha | בְּרוּאִים | created | are created (misleading) | That in six [days] all were created and endure |

@@ -6,9 +6,9 @@
     {
       "lines": [
         {
-          "hebrew": "הַמַּלְאָךְ הַגֹּאֵל אֹתִי מִכָּל־רָע, יְבָרֵךְ אֶת־הַנְּעָרִים, וְיִקָּרֵא בָהֶם שְׁמִי וְשֵׁם אֲבֹתַי אַבְרָהָם וְיִצְחָק, וְיִדְגּוּ לָרֹב בְּקֶרֶב הָאָרֶץ׃",
+          "hebrew": "הַמַּלְאָךְ הַגֹּאֵל אֹתִי מִכָּל־רָע יְבָרֵךְ אֶת־הַנְּעָרִים, וְיִקָּרֵא בָהֶם שְׁמִי וְשֵׁם אֲבֹתַי אַבְרָהָם וְיִצְחָק, וְיִדְגּוּ לָרֹב בְּקֶרֶב הָאָרֶץ׃",
           "translation": "May the angel who redeems me from all evil bless the lads, and may my name be called upon them, and the name of my fathers Abraham and Isaac, and may they multiply abundantly in the midst of the land.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "הַמַּלְאָךְ הַגֹּאֵל אֹתִי מִכָּל־רָע",
               "translation": "May the angel who redeems me from all evil",
@@ -165,8 +165,8 @@
               ]
             },
             {
-              "hebrew": "וְיִקָּרֵא בָהֶם שְׁמִי וְשֵׁם אֲבֹתַי אַבְרָהָם וְיִצְחָק",
-              "translation": "and may my name be called upon them, and the name of my fathers Abraham and Isaac",
+              "hebrew": "וְיִקָּרֵא בָהֶם שְׁמִי",
+              "translation": "and may my name be called upon them",
               "words": [
                 {
                   "hebrew": "וְיִקָּרֵא",
@@ -232,7 +232,13 @@
                     }
                   ],
                   "root": "ש-מ-ה"
-                },
+                }
+              ]
+            },
+            {
+              "hebrew": "וְשֵׁם אֲבֹתַי אַבְרָהָם וְיִצְחָק",
+              "translation": "and the name of my fathers Abraham and Isaac",
+              "words": [
                 {
                   "hebrew": "וְשֵׁם",
                   "meaning": "and name of",

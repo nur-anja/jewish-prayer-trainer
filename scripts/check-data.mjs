@@ -10,8 +10,8 @@
 //   - no root lists the same related example twice
 //   - a related example with a phrase is one of the phrase's words
 //   - every word with a root has at least 2 related words left to show once the word itself is left out (relatedFor)
-//   - a line's clauses, in order, cover the whole line, with only punctuation, spaces and a blessing's abbreviated opening between them
-//   - a clause's words, in order, make up the whole clause, with only punctuation and spaces between them
+//   - a line's chunks, in order, cover the whole line, with only punctuation, spaces and a blessing's abbreviated opening between them
+//   - a chunk's words, in order, make up the whole chunk, with only punctuation and spaces between them
 
 import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -130,21 +130,21 @@ function checkStandard(file, word) {
   if (i < text.length) report(file, `standard spelling ${word.standard} of ${word.hebrew} leaves out letters of the word`);
 }
 
-// A blessing's opening formula, written abbreviated in the line and left out of its clauses.
+// A blessing's opening formula, written abbreviated in the line and left out of its chunks.
 const BLESSING_OPENING = "בא״י אמ״ה";
 
-// Reports a line whose clauses don't cover it, and a clause whose words don't make it up.
-function checkClauses(file, line) {
-  if (typeof line.hebrew !== "string" || !Array.isArray(line.clauses)) return;
-  const clauses = line.clauses.filter((c) => typeof c.hebrew === "string");
-  const between = leftover(line.hebrew, clauses.map((c) => c.hebrew))?.replace(BLESSING_OPENING, "") ?? null;
-  if (between === null) report(file, `the clauses of "${line.hebrew}" are not all in it, in order`);
-  else if (/[^\s,.:;!?׃]/u.test(between)) report(file, `"${between.trim()}" of "${line.hebrew}" is in none of its clauses`);
-  for (const clause of clauses) {
-    if (!Array.isArray(clause.words)) continue;
-    const rest = leftover(clause.hebrew, clause.words.map((w) => w.hebrew));
-    if (rest === null) report(file, `the words of clause "${clause.hebrew}" are not all in it, in order`);
-    else if (/[^\s,.:;!?׃]/u.test(rest)) report(file, `"${rest.trim()}" of clause "${clause.hebrew}" is in none of its words`);
+// Reports a line whose chunks don't cover it, and a chunk whose words don't make it up.
+function checkChunks(file, line) {
+  if (typeof line.hebrew !== "string" || !Array.isArray(line.chunks)) return;
+  const chunks = line.chunks.filter((c) => typeof c.hebrew === "string");
+  const between = leftover(line.hebrew, chunks.map((c) => c.hebrew))?.replace(BLESSING_OPENING, "") ?? null;
+  if (between === null) report(file, `the chunks of "${line.hebrew}" are not all in it, in order`);
+  else if (/[^\s,.:;!?׃]/u.test(between)) report(file, `"${between.trim()}" of "${line.hebrew}" is in none of its chunks`);
+  for (const chunk of chunks) {
+    if (!Array.isArray(chunk.words)) continue;
+    const rest = leftover(chunk.hebrew, chunk.words.map((w) => w.hebrew));
+    if (rest === null) report(file, `the words of chunk "${chunk.hebrew}" are not all in it, in order`);
+    else if (/[^\s,.:;!?׃]/u.test(rest)) report(file, `"${rest.trim()}" of chunk "${chunk.hebrew}" is in none of its words`);
   }
 }
 
@@ -155,12 +155,12 @@ for (const file of textFiles) {
   validate(file, "text.schema.json", text);
   for (const section of text.sections ?? []) {
     for (const line of section.lines ?? []) {
-      for (const word of (line.clauses ?? []).flatMap((c) => c.words ?? [])) {
+      for (const word of (line.chunks ?? []).flatMap((c) => c.words ?? [])) {
         if (word.root && !(word.root in roots)) report(file, `root ${word.root} of ${word.hebrew} is missing from ${ROOTS_FILE}`);
         else if (word.root && relatedFor(word, roots[word.root]).length < 2) report(file, `${word.hebrew} has fewer than 2 related words of ${word.root} to show besides itself`);
         checkStandard(file, word);
       }
-      checkClauses(file, line);
+      checkChunks(file, line);
     }
   }
 }

@@ -8,7 +8,7 @@
         {
           "hebrew": "מָעוֹז צוּר יְשׁוּעָתִי, לְךָ נָאֶה לְשַׁבֵּחַ,",
           "translation": "Stronghold, Rock of my salvation, to You it is fitting to praise.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "מָעוֹז צוּר יְשׁוּעָתִי",
               "translation": "Stronghold, Rock of my salvation",
@@ -125,7 +125,7 @@
         {
           "hebrew": "תִּכּוֹן בֵּית תְּפִלָּתִי, וְשָׁם תּוֹדָה נְזַבֵּחַ,",
           "translation": "May there be established the house of my prayer, and there a thanksgiving offering we will sacrifice.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "תִּכּוֹן בֵּית תְּפִלָּתִי",
               "translation": "May there be established the house of my prayer",
@@ -246,7 +246,7 @@
         {
           "hebrew": "לְעֵת תָּכִין מַטְבֵּחַ, מִצָּר הַמְנַבֵּחַ,",
           "translation": "When You prepare a slaughter of the barking foe,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "לְעֵת תָּכִין מַטְבֵּחַ",
               "translation": "When You prepare a slaughter",
@@ -360,7 +360,7 @@
         {
           "hebrew": "אָז אֶגְמֹר בְּשִׁיר מִזְמוֹר, חֲנֻכַּת הַמִּזְבֵּחַ.",
           "translation": "then I will complete with a song of psalm the dedication of the altar.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "אָז אֶגְמֹר בְּשִׁיר מִזְמוֹר",
               "translation": "then I will complete with a song of psalm",

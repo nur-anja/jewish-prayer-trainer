@@ -8,7 +8,7 @@
         {
           "hebrew": "מְנוּחָה וְשִׂמְחָה אוֹר לַיְּהוּדִים,",
           "translation": "Rest and joy, light for the Jews,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "מְנוּחָה וְשִׂמְחָה אוֹר לַיְּהוּדִים",
               "translation": "Rest and joy, light for the Jews",
@@ -87,7 +87,7 @@
         {
           "hebrew": "יוֹם שַׁבָּתוֹן יוֹם מַחֲמַדִּים,",
           "translation": "a day of complete rest, a day of delights,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "יוֹם שַׁבָּתוֹן יוֹם מַחֲמַדִּים",
               "translation": "a day of complete rest, a day of delights",
@@ -158,7 +158,7 @@
         {
           "hebrew": "שׁוֹמְרָיו וְזוֹכְרָיו הֵמָּה מְעִידִים,",
           "translation": "those who keep it and those who remember it, they testify",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "שׁוֹמְרָיו וְזוֹכְרָיו הֵמָּה מְעִידִים",
               "translation": "those who keep it and those who remember it, they testify",
@@ -258,7 +258,7 @@
         {
           "hebrew": "כִּי לְשִׁשָּׁה כֹּל בְּרוּאִים וְעוֹמְדִים.",
           "translation": "that in six [days] all were created and endure.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "כִּי לְשִׁשָּׁה כֹּל בְּרוּאִים וְעוֹמְדִים",
               "translation": "that in six [days] all were created and endure",
@@ -355,7 +355,7 @@
         {
           "hebrew": "שְׁמֵי שָׁמַיִם אֶרֶץ וְיַמִּים,",
           "translation": "The highest heavens, earth and seas,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "שְׁמֵי שָׁמַיִם אֶרֶץ וְיַמִּים",
               "translation": "The highest heavens, earth and seas",
@@ -429,7 +429,7 @@
         {
           "hebrew": "כָּל צְבָא מָרוֹם גְּבוֹהִים וְרָמִים,",
           "translation": "all the host of heaven, high and exalted,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "כָּל צְבָא מָרוֹם גְּבוֹהִים וְרָמִים",
               "translation": "all the host of heaven, high and exalted",
@@ -522,7 +522,7 @@
         {
           "hebrew": "תַּנִּין וְאָדָם וְחַיַּת רְאֵמִים,",
           "translation": "the sea monster and man, and the beasts of the wild oxen,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "תַּנִּין וְאָדָם וְחַיַּת רְאֵמִים",
               "translation": "the sea monster and man, and the beasts of the wild oxen",
@@ -601,7 +601,7 @@
         {
           "hebrew": "כִּי בְּיָהּ יְיָ צוּר עוֹלָמִים.",
           "translation": "for in Yah, the LORD, is the Rock of the worlds.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "כִּי בְּיָהּ יְיָ צוּר עוֹלָמִים",
               "translation": "for in Yah, the LORD, is the Rock of the worlds",
@@ -690,7 +690,7 @@
         {
           "hebrew": "הוּא אֲשֶׁר דִּבֶּר לְעַם סְגֻלָּתוֹ,",
           "translation": "It is He who spoke to His treasured people:",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "הוּא אֲשֶׁר דִּבֶּר לְעַם סְגֻלָּתוֹ",
               "translation": "It is He who spoke to His treasured people",
@@ -788,7 +788,7 @@
         {
           "hebrew": "שָׁמוֹר לְקַדְּשׁוֹ מִבּוֹאוֹ וְעַד צֵאתוֹ,",
           "translation": "keep it, to sanctify it, from its coming until its departure,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "שָׁמוֹר לְקַדְּשׁוֹ מִבּוֹאוֹ וְעַד צֵאתוֹ",
               "translation": "keep it, to sanctify it, from its coming until its departure",
@@ -907,7 +907,7 @@
         {
           "hebrew": "שַׁבַּת קֹדֶשׁ יוֹם חֶמְדָּתוֹ,",
           "translation": "the holy Sabbath, the day of His delight,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "שַׁבַּת קֹדֶשׁ יוֹם חֶמְדָּתוֹ",
               "translation": "the holy Sabbath, the day of His delight",
@@ -986,7 +986,7 @@
         {
           "hebrew": "כִּי בוֹ שָׁבַת אֵל מִכָּל מְלַאכְתּוֹ.",
           "translation": "for on it rested God from all His work.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "כִּי בוֹ שָׁבַת אֵל מִכָּל מְלַאכְתּוֹ",
               "translation": "for on it rested God from all His work",
@@ -1109,7 +1109,7 @@
         {
           "hebrew": "בְּמִצְוַת שַׁבָּת אֵל יַחֲלִיצָךְ,",
           "translation": "By the commandment of Shabbat, God will deliver you.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "בְּמִצְוַת שַׁבָּת אֵל יַחֲלִיצָךְ",
               "translation": "By the commandment of Shabbat, God will deliver you",
@@ -1195,7 +1195,7 @@
         {
           "hebrew": "קוּם קְרָא אֵלָיו יָחִישׁ לְאַמְּצָךְ,",
           "translation": "Arise, call out to Him; He will hasten to strengthen you.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "קוּם קְרָא אֵלָיו יָחִישׁ לְאַמְּצָךְ",
               "translation": "Arise, call out to Him; He will hasten to strengthen you",
@@ -1299,7 +1299,7 @@
         {
           "hebrew": "נִשְׁמַת כָּל חַי וְגַם נַעֲרִיצָךְ,",
           "translation": "[Say] \"the soul of every living thing,\" and also \"we will revere You.\"",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "נִשְׁמַת כָּל חַי וְגַם נַעֲרִיצָךְ",
               "translation": "[Say] \"the soul of every living thing,\" and also \"we will revere You\"",
@@ -1395,7 +1395,7 @@
         {
           "hebrew": "אֱכוֹל בְּשִׂמְחָה כִּי כְבָר רָצָךְ.",
           "translation": "Eat with joy, for already He has favored you.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "אֱכוֹל בְּשִׂמְחָה כִּי כְבָר רָצָךְ",
               "translation": "Eat with joy, for already He has favored you",
@@ -1495,7 +1495,7 @@
         {
           "hebrew": "בְּמִשְׁנֶה לֶחֶם וְקִדּוּשׁ רַבָּה,",
           "translation": "With double bread and the great Kiddush,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "בְּמִשְׁנֶה לֶחֶם וְקִדּוּשׁ רַבָּה",
               "translation": "With double bread and the great Kiddush",
@@ -1576,7 +1576,7 @@
         {
           "hebrew": "בְּרֹב מַטְעַמִּים וְרוּחַ נְדִיבָה,",
           "translation": "with an abundance of delicacies and a generous spirit,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "בְּרֹב מַטְעַמִּים וְרוּחַ נְדִיבָה",
               "translation": "with an abundance of delicacies and a generous spirit",
@@ -1656,7 +1656,7 @@
         {
           "hebrew": "יִזְכּוּ לְרַב טוּב הַמִּתְעַנְּגִים בָּהּ,",
           "translation": "they will merit much good, those who delight in it,",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "יִזְכּוּ לְרַב טוּב הַמִּתְעַנְּגִים בָּהּ",
               "translation": "they will merit much good, those who delight in it",
@@ -1759,7 +1759,7 @@
         {
           "hebrew": "בְּבִיאַת גּוֹאֵל לְחַיֵּי הָעוֹלָם הַבָּא.",
           "translation": "with the coming of the Redeemer, for the life of the World to Come.",
-          "clauses": [
+          "chunks": [
             {
               "hebrew": "בְּבִיאַת גּוֹאֵל לְחַיֵּי הָעוֹלָם הַבָּא",
               "translation": "with the coming of the Redeemer, for the life of the World to Come",
