@@ -70,7 +70,7 @@ export function buildDeck(text, roots, file) {
 
   text.sections.forEach((section, s) => {
     const sectionTags = section.title ? [`section::${tag(section.title)}`] : [];
-    // Show the section on the card only when it tells the sections apart:
+    // Show the section (on the back of the card, see templates.mjs) only when it tells the sections apart:
     // not for a one-section text ("Havdala: Hinei El · Hinei El"), nor when it repeats the title ("Shema · Shema").
     const sectionField =
       section.title && text.sections.length > 1 && section.title !== text.title ? escape(section.title) : "";

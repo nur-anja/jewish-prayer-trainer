@@ -18,6 +18,7 @@
 //          Next chunk front: the chunk before it in the text (or "Start of ...")   back: the chunk and its
 //                      translation
 // Chunk notes exist only for lines of more than one chunk; a one-chunk line has its Line note.
+// Line and Chunk cards show the section's name (if any) on the back, under the answer, never on the front.
 //
 // The ids must never change: Anki recognizes a note type by its id, so changing one makes a re-import add
 // a second copy of every note. Fields and templates can be changed freely as a change needs: after adding,
@@ -91,6 +92,10 @@ const STANDARD = `{{#Standard}}\n<div dir="rtl" class="he standard">{{Standard}}
 
 const SOURCE = `<div dir="ltr" class="source">{{Text}}</div>`;
 
+// The section's name, shown on the back of Line and Chunk cards only: a section is usually named after its
+// opening words, so on the front the name would give away the Hebrew being asked for.
+const SECTION = `{{#Section}}\n<div dir="ltr" class="source">{{Section}}</div>{{/Section}}`;
+
 // The Recognize card of words (Hebrew to English) is turned off for now: set this to true to add it back to
 // the Word note type. Turning it off or on changes the note type's templates, so the next import needs
 // "Merge note types".
@@ -125,14 +130,14 @@ export const LINE = {
     {
       name: "Produce",
       front: `<div dir="ltr" class="en verse-en">{{Translation}}</div>
-<div dir="ltr" class="source">{{Text}}{{#Section}} · {{Section}}{{/Section}}</div>`,
-      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>`,
+${SOURCE}`,
+      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>${SECTION}`,
     },
     {
       name: "Next line",
       front: `<div dir="ltr" class="prompt">What's the next line?</div>\n<div dir="ltr" class="line context">{{Previous}}</div>
-<div dir="ltr" class="source">{{Text}}{{#Section}} · {{Section}}{{/Section}}</div>`,
-      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>\n<div dir="ltr" class="en">{{Translation}}</div>`,
+${SOURCE}`,
+      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>\n<div dir="ltr" class="en">{{Translation}}</div>${SECTION}`,
     },
   ],
   css: CSS,
@@ -146,14 +151,14 @@ export const CHUNK = {
     {
       name: "Produce",
       front: `<div dir="ltr" class="en verse-en">{{Translation}}</div>
-<div dir="ltr" class="source">{{Text}}{{#Section}} · {{Section}}{{/Section}}</div>`,
-      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>`,
+${SOURCE}`,
+      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>${SECTION}`,
     },
     {
       name: "Next chunk",
       front: `<div dir="ltr" class="prompt">What's the next chunk?</div>\n<div dir="ltr" class="line context">{{Previous}}</div>
-<div dir="ltr" class="source">{{Text}}{{#Section}} · {{Section}}{{/Section}}</div>`,
-      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>\n<div dir="ltr" class="en">{{Translation}}</div>`,
+${SOURCE}`,
+      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>\n<div dir="ltr" class="en">{{Translation}}</div>${SECTION}`,
     },
   ],
   css: CSS,
