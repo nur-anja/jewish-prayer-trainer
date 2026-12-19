@@ -18,7 +18,8 @@
 //          Next chunk front: the chunk before it in the text (or "Start of ...")   back: the chunk and its
 //                      translation
 // Chunk notes exist only for lines of more than one chunk; a one-chunk line has its Line note.
-// Line and Chunk cards show the section's name (if any) on the back, under the answer, never on the front.
+// No card shows the name of the text or of its section: those names are mostly transliterations of the
+// opening words, so they would give away the Hebrew being asked for. The deck name says which text it is.
 //
 // The ids must never change: Anki recognizes a note type by its id, so changing one makes a re-import add
 // a second copy of every note. Fields and templates can be changed freely as a change needs: after adding,
@@ -53,7 +54,7 @@ const CSS = `
 .en { font-style: italic; margin-top: 8px; }
 .verse-en { font-size: 22px; }
 .context-en { font-size: 16px; color: var(--dim); }
-.source, .prompt { font-size: 14px; color: var(--dim); margin-top: 14px; }
+.prompt { font-size: 14px; color: var(--dim); margin-top: 14px; }
 .prompt { margin: 0 0 10px; }
 .start { font-style: italic; color: var(--dim); }
 .meaning { font-size: 26px; font-weight: bold; }
@@ -90,11 +91,6 @@ const GRAMMAR = `{{#Grammar}}\n<div dir="ltr" class="word-notes">{{Grammar}}</di
 
 const STANDARD = `{{#Standard}}\n<div dir="rtl" class="he standard">{{Standard}}</div>{{/Standard}}`;
 
-const SOURCE = `<div dir="ltr" class="source">{{Text}}</div>`;
-
-// The section's name, shown on the back of Line and Chunk cards only: a section is usually named after its
-// opening words, so on the front the name would give away the Hebrew being asked for.
-const SECTION = `{{#Section}}\n<div dir="ltr" class="source">{{Section}}</div>{{/Section}}`;
 
 // The Recognize card of words (Hebrew to English) is turned off for now: set this to true to add it back to
 // the Word note type. Turning it off or on changes the note type's templates, so the next import needs
@@ -103,13 +99,13 @@ const RECOGNIZE_WORDS = false;
 
 const WORD_RECOGNIZE = {
   name: "Recognize",
-  front: `<div dir="rtl" class="he big">{{Hebrew}}</div>${STANDARD}\n<div dir="rtl" class="he context">{{Chunk}}</div>\n${SOURCE}`,
+  front: `<div dir="rtl" class="he big">{{Hebrew}}</div>${STANDARD}\n<div dir="rtl" class="he context">{{Chunk}}</div>`,
   back: `{{FrontSide}}\n<hr id="answer">\n<div dir="ltr" class="meaning">{{Meaning}}</div>${GRAMMAR}${DETAILS}`,
 };
 
 const WORD_PRODUCE = {
   name: "Produce",
-  front: `<div dir="ltr" class="meaning">{{Meaning}}</div>\n<div dir="rtl" class="he context blank">{{Chunk}}</div>\n${SOURCE}`,
+  front: `<div dir="ltr" class="meaning">{{Meaning}}</div>\n<div dir="rtl" class="he context blank">{{Chunk}}</div>`,
   back: `<div dir="ltr" class="meaning">{{Meaning}}</div>\n<hr id="answer">\n<div dir="rtl" class="he big">{{Hebrew}}</div>${STANDARD}${GRAMMAR}
 <div dir="rtl" class="he context">{{Chunk}}</div>${DETAILS}`,
 };
@@ -117,7 +113,7 @@ const WORD_PRODUCE = {
 export const WORD = {
   id: 1761955200001,
   name: "Prayer Trainer: Word",
-  fields: ["Hebrew", "Standard", "Meaning", "Grammar", "Parts", "Root", "RootMeaning", "Related", "Chunk", "ChunkTranslation", "Text"],
+  fields: ["Hebrew", "Standard", "Meaning", "Grammar", "Parts", "Root", "RootMeaning", "Related", "Chunk", "ChunkTranslation"],
   templates: RECOGNIZE_WORDS ? [WORD_RECOGNIZE, WORD_PRODUCE] : [WORD_PRODUCE],
   css: CSS,
 };
@@ -125,19 +121,17 @@ export const WORD = {
 export const LINE = {
   id: 1761955200002,
   name: "Prayer Trainer: Line",
-  fields: ["Hebrew", "Translation", "Previous", "Section", "Text"],
+  fields: ["Hebrew", "Translation", "Previous"],
   templates: [
     {
       name: "Produce",
-      front: `<div dir="ltr" class="en verse-en">{{Translation}}</div>
-${SOURCE}`,
-      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>${SECTION}`,
+      front: `<div dir="ltr" class="en verse-en">{{Translation}}</div>`,
+      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>`,
     },
     {
       name: "Next line",
-      front: `<div dir="ltr" class="prompt">What's the next line?</div>\n<div dir="ltr" class="line context">{{Previous}}</div>
-${SOURCE}`,
-      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>\n<div dir="ltr" class="en">{{Translation}}</div>${SECTION}`,
+      front: `<div dir="ltr" class="prompt">What's the next line?</div>\n<div dir="ltr" class="line context">{{Previous}}</div>`,
+      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>\n<div dir="ltr" class="en">{{Translation}}</div>`,
     },
   ],
   css: CSS,
@@ -146,19 +140,17 @@ ${SOURCE}`,
 export const CHUNK = {
   id: 1761955200003,
   name: "Prayer Trainer: Chunk",
-  fields: ["Hebrew", "Translation", "Previous", "Section", "Text"],
+  fields: ["Hebrew", "Translation", "Previous"],
   templates: [
     {
       name: "Produce",
-      front: `<div dir="ltr" class="en verse-en">{{Translation}}</div>
-${SOURCE}`,
-      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>${SECTION}`,
+      front: `<div dir="ltr" class="en verse-en">{{Translation}}</div>`,
+      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>`,
     },
     {
       name: "Next chunk",
-      front: `<div dir="ltr" class="prompt">What's the next chunk?</div>\n<div dir="ltr" class="line context">{{Previous}}</div>
-${SOURCE}`,
-      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>\n<div dir="ltr" class="en">{{Translation}}</div>${SECTION}`,
+      front: `<div dir="ltr" class="prompt">What's the next chunk?</div>\n<div dir="ltr" class="line context">{{Previous}}</div>`,
+      back: `{{FrontSide}}\n<hr id="answer">\n<div dir="rtl" class="he line">{{Hebrew}}</div>\n<div dir="ltr" class="en">{{Translation}}</div>`,
     },
   ],
   css: CSS,

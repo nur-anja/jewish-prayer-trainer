@@ -64,16 +64,13 @@ export function buildDeck(text, roots, file) {
   const deck = { id: deckId(`Prayer Trainer::${text.title}`), name: `Prayer Trainer::${text.title}` };
   const notes = [];
   const words = new Map(); // spelling -> [{ signature, ... }]
-  const start = `<div dir="ltr" class="start">Start of ${escape(text.title)}</div>`;
+  // Not "Start of <title>": the title would give away the opening words (see templates.mjs).
+  const start = `<div dir="ltr" class="start">Start of the text</div>`;
   let previous = start;
   let previousChunk = start; // the chunk before, across lines, for the Next chunk card
 
   text.sections.forEach((section, s) => {
     const sectionTags = section.title ? [`section::${tag(section.title)}`] : [];
-    // Show the section (on the back of the card, see templates.mjs) only when it tells the sections apart:
-    // not for a one-section text ("Havdala: Hinei El · Hinei El"), nor when it repeats the title ("Shema · Shema").
-    const sectionField =
-      section.title && text.sections.length > 1 && section.title !== text.title ? escape(section.title) : "";
 
     section.lines.forEach((line, l) => {
       line.chunks.forEach((chunk, c) => {
@@ -107,7 +104,6 @@ export function buildDeck(text, roots, file) {
               root ? relatedFor(word, root).map(relatedHtml).join("") : "",
               context,
               escape(chunk.translation),
-              escape(text.title),
             ],
           });
         }
@@ -122,8 +118,6 @@ export function buildDeck(text, roots, file) {
               escape(chunk.hebrew),
               escape(chunk.translation),
               previousChunk,
-              sectionField,
-              escape(text.title),
             ],
           });
         }
@@ -139,8 +133,6 @@ export function buildDeck(text, roots, file) {
           escape(line.hebrew),
           escape(line.translation),
           previous,
-          sectionField,
-          escape(text.title),
         ],
       });
       previous = `<div dir="rtl" class="he">${escape(line.hebrew)}</div>`;
