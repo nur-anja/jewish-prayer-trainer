@@ -59,11 +59,6 @@ const star = (x, y, r) => {
 
 const starOfDavid = star(0, -2, 17);
 
-// Chanukah menorah
-const menorah =
-  [4.5, 9, 13.5, 18].map((r) => line(`M${-r} -5A${r} ${r} 0 0 0 ${r} -5`, 1.2) + candle(-r, -5, 4) + candle(r, -5, 4)).join("") +
-  line("M0 19V-10", 1.4) + candle(0, -10, 4) + solid("M-8 21.5C-8 19 -3 19 0 17C3 19 8 19 8 21.5Z");
-
 const MOTIFS = {
   // Oil jug
   al_hanissim:
@@ -76,7 +71,10 @@ const MOTIFS = {
     solid("M-10 6A10 10 0 0 1 10 6Z") +
     range(9, (i) => at(0, 6, -80 + i * 20, line(i % 2 ? "M0 -13V-17" : "M0 -13V-21", 1.1))) +
     line("M-20 6H20") + line("M-15 10.5H15") + line("M-10 15H10") + line("M-5 19.5H5"),
-  chanukah_candles: menorah,
+  // Chanukah menorah
+  chanukah_candles:
+    [4.5, 9, 13.5, 18].map((r) => line(`M${-r} -5A${r} ${r} 0 0 0 ${r} -5`, 1.2) + candle(-r, -5, 4) + candle(r, -5, 4)).join("") +
+    line("M0 19V-10", 1.4) + candle(0, -10, 4) + solid("M-8 21.5C-8 19 -3 19 0 17C3 19 8 19 8 21.5Z"),
   // String of pearls: "her worth is far beyond pearls"
   eshet_chayil:
     range(17, (i) => {
@@ -94,7 +92,15 @@ const MOTIFS = {
             `<path d="M0 0C-3.4 ${-length * 0.4} -2.6 ${-length * 0.85} 0 ${-length}C2.6 ${-length * 0.85} 3.4 ${-length * 0.4} 0 0Z" fill="#fff" stroke="#000" stroke-width=".6"/>`);
         }) + `</g>`)
       .join("") + star(0, -19, 3.2) + dot(-9, -20, 0.5) + dot(9, -20, 0.5),
-  hanerot_halalu: menorah,
+  // Lit clay oil lamp: "these lights are holy"
+  hanerot_halalu:
+    `<g transform="translate(1.3 1) scale(.9)">` +
+    solid("M-14.5 3.5C-14.5 2.4 -8 2.4 -7.4 3.5C-5.5 5.6 -3 5 0 4.4C3 3.6 9 3.6 12 5.4C14.5 12 9 16.5 5 17.5V19.5H7.5V21.5H-5.5V19.5H-3V17.5C-9 16 -13.5 10 -14.5 3.5Z") +
+    line("M12.5 7C16 2.5 21 6 18.5 10C17 12.4 14 13 11.5 13", 1.8) +
+    line("M-.5 7.6C3 6.6 7 6.6 9.5 7.8").replace("#fff", "#000") +
+    flame(-11, 2, 2.1) +
+    range(7, (i) => at(-11, -4, -84 + i * 28, line(i % 2 ? "M0 -9.5V-12.5" : "M0 -9.5V-11.5", 1.1))) +
+    `</g>`,
   // Braided havdala candle
   havdala_hinei_el:
     [0, 1, 2]
