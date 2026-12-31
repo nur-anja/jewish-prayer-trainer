@@ -222,6 +222,26 @@
       }
     ]
   },
+  "א-י-ש": {
+    "meaning": "man, person",
+    "related": [
+      {
+        "example": "אִישִׁי",
+        "meaning": "personal",
+        "type": "modern"
+      },
+      {
+        "example": "אִישִׁיּוּת",
+        "meaning": "personality",
+        "type": "modern"
+      },
+      {
+        "example": "אִישׁוֹן",
+        "meaning": "pupil (of the eye)",
+        "type": "modern"
+      }
+    ]
+  },
   "א-כ-ל": {
     "meaning": "to eat",
     "related": [
@@ -270,6 +290,41 @@
       {
         "example": "אֱלֹהִי",
         "meaning": "divine",
+        "type": "modern"
+      }
+    ]
+  },
+  "א-מ-ן": {
+    "meaning": "faithful, to believe",
+    "related": [
+      {
+        "example": "אָמֵן",
+        "meaning": "so be it",
+        "type": "jewish",
+        "transliteration": "Amen",
+        "explanation": "Said in response to a blessing"
+      },
+      {
+        "example": "אֱמוּנָה",
+        "meaning": "faith",
+        "type": "jewish",
+        "transliteration": "Emunah",
+        "explanation": "Faith in God"
+      },
+      {
+        "example": "מַאֲמִין",
+        "meaning": "believe",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "אֲנִי מַאֲמִין",
+          "meaning": "I believe"
+        },
+        "transliteration": "Ani Maamin",
+        "explanation": "The statement of the principles of faith, often sung"
+      },
+      {
+        "example": "נֶאֱמָן",
+        "meaning": "faithful",
         "type": "modern"
       }
     ]
@@ -447,6 +502,32 @@
       }
     ]
   },
+  "ב-ג-ד": {
+    "meaning": "clothing; to betray",
+    "related": [
+      {
+        "example": "בָּגַדְנוּ",
+        "meaning": "we have betrayed",
+        "type": "text",
+        "source": "Ashamnu"
+      },
+      {
+        "example": "בְּגָדִים",
+        "meaning": "clothes",
+        "type": "modern"
+      },
+      {
+        "example": "בֶּגֶד",
+        "meaning": "garment",
+        "type": "modern"
+      },
+      {
+        "example": "בְּגִידָה",
+        "meaning": "betrayal",
+        "type": "modern"
+      }
+    ]
+  },
   "ב-ד-ד": {
     "meaning": "alone, separate",
     "related": [
@@ -510,6 +591,27 @@
       {
         "example": "תְּבוּאָה",
         "meaning": "crop",
+        "type": "modern"
+      }
+    ]
+  },
+  "ב-ו-ש": {
+    "meaning": "to be ashamed",
+    "related": [
+      {
+        "example": "נֵבוֹשׁ",
+        "meaning": "we will be ashamed",
+        "type": "text",
+        "source": "Ahavah Rabbah"
+      },
+      {
+        "example": "בּוּשָׁה",
+        "meaning": "shame",
+        "type": "modern"
+      },
+      {
+        "example": "הִתְבַּיֵּשׁ",
+        "meaning": "was embarrassed",
         "type": "modern"
       }
     ]
@@ -627,6 +729,48 @@
         "example": "בַּיְתָה",
         "meaning": "home (to)",
         "type": "modern"
+      }
+    ]
+  },
+  "ב-כ-ה": {
+    "meaning": "to weep",
+    "related": [
+      {
+        "example": "בָּכִינוּ",
+        "meaning": "we wept",
+        "type": "text",
+        "source": "Psalms 137:1"
+      },
+      {
+        "example": "בּוֹכֶה",
+        "meaning": "cries",
+        "type": "modern"
+      },
+      {
+        "example": "בְּכִי",
+        "meaning": "crying",
+        "type": "modern"
+      }
+    ]
+  },
+  "ב-ל-ע": {
+    "meaning": "to swallow",
+    "related": [
+      {
+        "example": "בָּלַע",
+        "meaning": "swallowed",
+        "type": "modern"
+      },
+      {
+        "example": "בְּלִיעָה",
+        "meaning": "swallowing",
+        "type": "modern"
+      },
+      {
+        "example": "בִּלַּע",
+        "meaning": "He will swallow up",
+        "type": "text",
+        "source": "Isaiah 25:8"
       }
     ]
   },
@@ -1098,6 +1242,42 @@
       }
     ]
   },
+  "ד-ו-ד": {
+    "meaning": "beloved; uncle",
+    "related": [
+      {
+        "example": "דָּוִד",
+        "meaning": "David",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "דָּוִד מֶלֶךְ יִשְׂרָאֵל",
+          "meaning": "David, king of Israel"
+        },
+        "transliteration": "David Melech Yisrael",
+        "explanation": "Song about King David, also said at the blessing of the new moon"
+      },
+      {
+        "example": "לְדוֹדִי",
+        "meaning": "to my beloved",
+        "type": "text",
+        "phrase": {
+          "hebrew": "אֲנִי לְדוֹדִי",
+          "meaning": "I am my beloved's"
+        },
+        "source": "Song of Songs 6:3"
+      },
+      {
+        "example": "דּוֹד",
+        "meaning": "uncle",
+        "type": "modern"
+      },
+      {
+        "example": "דּוֹדָה",
+        "meaning": "aunt",
+        "type": "modern"
+      }
+    ]
+  },
   "ד-י-י": {
     "meaning": "enough",
     "related": [
@@ -1345,6 +1525,37 @@
       {
         "example": "הוֹמֶה",
         "meaning": "bustling",
+        "type": "modern"
+      }
+    ]
+  },
+  "ה-פ-ך": {
+    "meaning": "to turn over, to turn into",
+    "related": [
+      {
+        "example": "וְנַהֲפוֹךְ",
+        "meaning": "and it was turned over",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "וְנַהֲפוֹךְ הוּא",
+          "meaning": "and it was turned over"
+        },
+        "transliteration": "V'nahafoch Hu",
+        "explanation": "The reversal of fortune in the Purim story"
+      },
+      {
+        "example": "הָפוּךְ",
+        "meaning": "upside down",
+        "type": "modern"
+      },
+      {
+        "example": "הֶפֶךְ",
+        "meaning": "opposite",
+        "type": "modern"
+      },
+      {
+        "example": "מַהְפֵּכָה",
+        "meaning": "revolution",
         "type": "modern"
       }
     ]
@@ -1898,6 +2109,39 @@
       }
     ]
   },
+  "ח-ל-ל": {
+    "meaning": "to begin; to profane; hollow",
+    "related": [
+      {
+        "example": "חִלּוּל",
+        "meaning": "profaning",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "חִלּוּל הַשֵּׁם",
+          "meaning": "profaning of the Name"
+        },
+        "transliteration": "Chillul Hashem",
+        "explanation": "An act that brings disgrace on God's name"
+      },
+      {
+        "example": "לְכַתְּחִלָּה",
+        "meaning": "from the beginning",
+        "type": "jewish",
+        "transliteration": "L'chatchila",
+        "explanation": "The proper way to do something from the outset, in Jewish law"
+      },
+      {
+        "example": "חָלָל",
+        "meaning": "space, hollow",
+        "type": "modern"
+      },
+      {
+        "example": "הֵחֵל",
+        "meaning": "began",
+        "type": "modern"
+      }
+    ]
+  },
   "ח-ל-ץ": {
     "meaning": "to draw out, to rescue; to strengthen",
     "related": [
@@ -1948,6 +2192,28 @@
           "meaning": "most desirable of days"
         },
         "source": "Yismechu"
+      }
+    ]
+  },
+  "ח-מ-ל": {
+    "meaning": "to have compassion, to spare",
+    "related": [
+      {
+        "example": "חֲמוֹל",
+        "meaning": "have compassion",
+        "type": "text",
+        "source": "Avinu Malkeinu"
+      },
+      {
+        "example": "חֶמְלָה",
+        "meaning": "compassion",
+        "type": "modern"
+      },
+      {
+        "example": "וַתַּחְמֹל",
+        "meaning": "and she had compassion",
+        "type": "text",
+        "source": "Exodus 2:6"
       }
     ]
   },
@@ -2061,6 +2327,27 @@
       }
     ]
   },
+  "ח-ס-ה": {
+    "meaning": "to take shelter",
+    "related": [
+      {
+        "example": "מַחֲסֶה",
+        "meaning": "refuge",
+        "type": "text",
+        "source": "Psalms 46:2"
+      },
+      {
+        "example": "חָסוּת",
+        "meaning": "protection, patronage",
+        "type": "modern"
+      },
+      {
+        "example": "חוֹסֶה",
+        "meaning": "takes shelter",
+        "type": "modern"
+      }
+    ]
+  },
   "ח-ס-ר": {
     "meaning": "to lack",
     "related": [
@@ -2134,6 +2421,60 @@
       {
         "example": "חָקוּק",
         "meaning": "engraved",
+        "type": "modern"
+      }
+    ]
+  },
+  "ח-ש-ב": {
+    "meaning": "to think, to consider",
+    "related": [
+      {
+        "example": "חָשׁוּב",
+        "meaning": "important",
+        "type": "modern"
+      },
+      {
+        "example": "חוֹשֵׁב",
+        "meaning": "thinks",
+        "type": "modern"
+      },
+      {
+        "example": "מַחְשֵׁב",
+        "meaning": "computer",
+        "type": "modern"
+      },
+      {
+        "example": "חֶשְׁבּוֹן",
+        "meaning": "calculation; bill",
+        "type": "modern"
+      }
+    ]
+  },
+  "ח-ת-ן": {
+    "meaning": "groom, to marry",
+    "related": [
+      {
+        "example": "חָתָן",
+        "meaning": "groom",
+        "type": "jewish",
+        "transliteration": "Chatan",
+        "explanation": "A groom; also the man honored with the last or first Torah reading on Simchat Torah"
+      },
+      {
+        "example": "חֲתֻנָּה",
+        "meaning": "wedding",
+        "type": "jewish",
+        "transliteration": "Chasunah",
+        "explanation": "A wedding"
+      },
+      {
+        "example": "הִתְחַתֵּן",
+        "meaning": "got married",
+        "type": "modern"
+      },
+      {
+        "example": "חוֹתֵן",
+        "meaning": "father-in-law",
         "type": "modern"
       }
     ]
@@ -2378,6 +2719,38 @@
       }
     ]
   },
+  "י-ח-ד": {
+    "meaning": "together, one, single",
+    "related": [
+      {
+        "example": "יָחַד",
+        "meaning": "together",
+        "type": "text",
+        "phrase": {
+          "hebrew": "גַּם יָחַד",
+          "meaning": "all together"
+        },
+        "source": "Psalms 133:1"
+      },
+      {
+        "example": "יִחוּד",
+        "meaning": "being alone together",
+        "type": "jewish",
+        "transliteration": "Yichud",
+        "explanation": "The time a bride and groom spend alone right after the wedding ceremony"
+      },
+      {
+        "example": "יָחִיד",
+        "meaning": "single; only",
+        "type": "modern"
+      },
+      {
+        "example": "בְּיַחַד",
+        "meaning": "together",
+        "type": "modern"
+      }
+    ]
+  },
   "י-מ-ם": {
     "meaning": "sea; west",
     "related": [
@@ -2406,6 +2779,36 @@
       {
         "example": "יַמִּי",
         "meaning": "maritime",
+        "type": "modern"
+      }
+    ]
+  },
+  "י-מ-ן": {
+    "meaning": "right (side); south",
+    "related": [
+      {
+        "example": "מִימִינִי",
+        "meaning": "at my right",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מִימִינִי מִיכָאֵל",
+          "meaning": "at my right Michael"
+        },
+        "source": "Bedtime Shema"
+      },
+      {
+        "example": "יָמִין",
+        "meaning": "right",
+        "type": "modern"
+      },
+      {
+        "example": "יְמִינָה",
+        "meaning": "to the right",
+        "type": "modern"
+      },
+      {
+        "example": "תֵּימָן",
+        "meaning": "Yemen",
         "type": "modern"
       }
     ]
@@ -2832,7 +3235,7 @@
     ]
   },
   "כ-ל-ל": {
-    "meaning": "whole, all, to include",
+    "meaning": "whole, all, to include; bride",
     "related": [
       {
         "example": "שֶׁהַכֹּל",
@@ -2862,6 +3265,26 @@
       {
         "example": "כְּלָלִי",
         "meaning": "general",
+        "type": "modern"
+      }
+    ]
+  },
+  "כ-ל-ם": {
+    "meaning": "to humiliate",
+    "related": [
+      {
+        "example": "כְּלִמָּה",
+        "meaning": "disgrace",
+        "type": "modern"
+      },
+      {
+        "example": "נִכְלַם",
+        "meaning": "was humiliated",
+        "type": "modern"
+      },
+      {
+        "example": "הִכְלִים",
+        "meaning": "humiliated",
         "type": "modern"
       }
     ]
@@ -3650,6 +4073,27 @@
       }
     ]
   },
+  "נ-ס-ך": {
+    "meaning": "to pour; to anoint",
+    "related": [
+      {
+        "example": "וְנִסְכּוֹ",
+        "meaning": "and its drink offering",
+        "type": "text",
+        "source": "Numbers 28:7"
+      },
+      {
+        "example": "נָסִיךְ",
+        "meaning": "prince",
+        "type": "modern"
+      },
+      {
+        "example": "נְסִיכָה",
+        "meaning": "princess",
+        "type": "modern"
+      }
+    ]
+  },
   "נ-ס-ס": {
     "meaning": "banner, sign; miracle",
     "related": [
@@ -3700,7 +4144,7 @@
     ]
   },
   "נ-ע-ר": {
-    "meaning": "youth",
+    "meaning": "youth; to shake off",
     "related": [
       {
         "example": "נַעַר",
@@ -3903,6 +4347,36 @@
       {
         "example": "הִסְתַּגְּלוּת",
         "meaning": "adaptation",
+        "type": "modern"
+      }
+    ]
+  },
+  "ס-ו-ף": {
+    "meaning": "end; reeds; storm",
+    "related": [
+      {
+        "example": "סוּף",
+        "meaning": "reeds",
+        "type": "text",
+        "phrase": {
+          "hebrew": "יַם סוּף",
+          "meaning": "Sea of Reeds"
+        },
+        "source": "Exodus 15:4"
+      },
+      {
+        "example": "סוֹף",
+        "meaning": "end",
+        "type": "modern"
+      },
+      {
+        "example": "סוֹפִי",
+        "meaning": "final",
+        "type": "modern"
+      },
+      {
+        "example": "סוּפָה",
+        "meaning": "storm",
         "type": "modern"
       }
     ]
@@ -4184,6 +4658,37 @@
       }
     ]
   },
+  "ע-י-ר": {
+    "meaning": "city",
+    "related": [
+      {
+        "example": "עִיר",
+        "meaning": "city of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "עִיר הַקֹּדֶשׁ",
+          "meaning": "city of holiness"
+        },
+        "transliteration": "Ir Hakodesh",
+        "explanation": "The Holy City, Jerusalem"
+      },
+      {
+        "example": "עֲיָרָה",
+        "meaning": "small town",
+        "type": "modern"
+      },
+      {
+        "example": "עִירִיָּה",
+        "meaning": "city hall",
+        "type": "modern"
+      },
+      {
+        "example": "עִירוֹנִי",
+        "meaning": "urban",
+        "type": "modern"
+      }
+    ]
+  },
   "ע-ל-ה": {
     "meaning": "to go up",
     "related": [
@@ -4317,6 +4822,36 @@
       }
     ]
   },
+  "ע-מ-ק": {
+    "meaning": "deep; valley",
+    "related": [
+      {
+        "example": "מִמַּעֲמַקִּים",
+        "meaning": "from the depths",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מִמַּעֲמַקִּים קְרָאתִיךָ",
+          "meaning": "from the depths I called You"
+        },
+        "source": "Psalms 130:1"
+      },
+      {
+        "example": "עֵמֶק",
+        "meaning": "valley",
+        "type": "modern"
+      },
+      {
+        "example": "עָמֹק",
+        "meaning": "deep",
+        "type": "modern"
+      },
+      {
+        "example": "עֹמֶק",
+        "meaning": "depth",
+        "type": "modern"
+      }
+    ]
+  },
   "ע-נ-ג": {
     "meaning": "pleasure, delight",
     "related": [
@@ -4374,6 +4909,31 @@
       {
         "example": "עוֹנֶה",
         "meaning": "answers",
+        "type": "modern"
+      }
+    ]
+  },
+  "ע-פ-ר": {
+    "meaning": "dust; lead (metal)",
+    "related": [
+      {
+        "example": "עָפָר",
+        "meaning": "dust",
+        "type": "text",
+        "phrase": {
+          "hebrew": "עָפָר וָאֵפֶר",
+          "meaning": "dust and ashes"
+        },
+        "source": "Genesis 18:27"
+      },
+      {
+        "example": "עִפָּרוֹן",
+        "meaning": "pencil",
+        "type": "modern"
+      },
+      {
+        "example": "עוֹפֶרֶת",
+        "meaning": "lead (metal)",
         "type": "modern"
       }
     ]
@@ -4816,6 +5376,32 @@
       }
     ]
   },
+  "פ-ר-ץ": {
+    "meaning": "to break out, to break through",
+    "related": [
+      {
+        "example": "וּפָרַצְתָּ",
+        "meaning": "and you shall spread out",
+        "type": "text",
+        "source": "Genesis 28:14"
+      },
+      {
+        "example": "פִּרְצָה",
+        "meaning": "breach",
+        "type": "modern"
+      },
+      {
+        "example": "הִתְפָּרְצוּת",
+        "meaning": "outburst",
+        "type": "modern"
+      },
+      {
+        "example": "פּוֹרֵץ",
+        "meaning": "burglar",
+        "type": "modern"
+      }
+    ]
+  },
   "פ-ר-ק": {
     "meaning": "to break off, take apart; to rescue",
     "related": [
@@ -4920,6 +5506,32 @@
         "example": "צוֹדֵק",
         "meaning": "right",
         "type": "modern"
+      }
+    ]
+  },
+  "צ-ה-ל": {
+    "meaning": "to rejoice; to neigh",
+    "related": [
+      {
+        "example": "מִצְהֲלוֹת",
+        "meaning": "sounds of jubilation of",
+        "type": "text",
+        "phrase": {
+          "hebrew": "מִצְהֲלוֹת חֲתָנִים",
+          "meaning": "sounds of jubilation of grooms"
+        },
+        "source": "Sheva Brachot"
+      },
+      {
+        "example": "צוֹהֵל",
+        "meaning": "jubilant",
+        "type": "modern"
+      },
+      {
+        "example": "צַהֲלִי",
+        "meaning": "cry out with joy",
+        "type": "text",
+        "source": "Isaiah 12:6"
       }
     ]
   },
@@ -5123,6 +5735,69 @@
       }
     ]
   },
+  "ק-ב-ל": {
+    "meaning": "to receive, to accept",
+    "related": [
+      {
+        "example": "קַבָּלַת",
+        "meaning": "receiving of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "קַבָּלַת שַׁבָּת",
+          "meaning": "receiving of Shabbat"
+        },
+        "transliteration": "Kabbalat Shabbat",
+        "explanation": "The Friday evening service that welcomes Shabbat"
+      },
+      {
+        "example": "קַבָּלָה",
+        "meaning": "receiving; tradition",
+        "type": "jewish",
+        "transliteration": "Kabbalah",
+        "explanation": "The Jewish mystical tradition"
+      },
+      {
+        "example": "מְקַבֵּל",
+        "meaning": "receives",
+        "type": "modern"
+      },
+      {
+        "example": "מְקֻבָּל",
+        "meaning": "accepted",
+        "type": "modern"
+      }
+    ]
+  },
+  "ק-ד-ם": {
+    "meaning": "before, front; east",
+    "related": [
+      {
+        "example": "כְּקֶדֶם",
+        "meaning": "as of old",
+        "type": "text",
+        "phrase": {
+          "hebrew": "חַדֵּשׁ יָמֵינוּ כְּקֶדֶם",
+          "meaning": "renew our days as of old"
+        },
+        "source": "Lamentations 5:21"
+      },
+      {
+        "example": "קוֹדֵם",
+        "meaning": "previous",
+        "type": "modern"
+      },
+      {
+        "example": "קָדִימָה",
+        "meaning": "forward",
+        "type": "modern"
+      },
+      {
+        "example": "הִתְקַדְּמוּת",
+        "meaning": "progress",
+        "type": "modern"
+      }
+    ]
+  },
   "ק-ד-ש": {
     "meaning": "holy, to sanctify",
     "related": [
@@ -5187,8 +5862,29 @@
       }
     ]
   },
+  "ק-ו-ר": {
+    "meaning": "to dig for water; source",
+    "related": [
+      {
+        "example": "מָקוֹר",
+        "meaning": "source",
+        "type": "modern"
+      },
+      {
+        "example": "מְקוֹרִי",
+        "meaning": "original",
+        "type": "modern"
+      },
+      {
+        "example": "קַרְתִּי",
+        "meaning": "I dug",
+        "type": "text",
+        "source": "2 Kings 19:24"
+      }
+    ]
+  },
   "ק-ר-א": {
-    "meaning": "to call, to read",
+    "meaning": "to call, to read; to meet",
     "related": [
       {
         "example": "קְרִיאַת",
@@ -5292,6 +5988,42 @@
       {
         "example": "מַרְאָה",
         "meaning": "mirror",
+        "type": "modern"
+      }
+    ]
+  },
+  "ר-א-ש": {
+    "meaning": "head, beginning",
+    "related": [
+      {
+        "example": "רֹאשׁ",
+        "meaning": "head",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "רֹאשׁ הַשָּׁנָה",
+          "meaning": "head of the year"
+        },
+        "transliteration": "Rosh Hashanah",
+        "explanation": "The Jewish new year"
+      },
+      {
+        "example": "בְּרֵאשִׁית",
+        "meaning": "in the beginning",
+        "type": "text",
+        "phrase": {
+          "hebrew": "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+          "meaning": "in the beginning God created"
+        },
+        "source": "Genesis 1:1"
+      },
+      {
+        "example": "רִאשׁוֹן",
+        "meaning": "first",
+        "type": "modern"
+      },
+      {
+        "example": "רָאשִׁי",
+        "meaning": "main",
         "type": "modern"
       }
     ]
@@ -5862,6 +6594,28 @@
       }
     ]
   },
+  "ש-ח-ח": {
+    "meaning": "to be bowed down",
+    "related": [
+      {
+        "example": "שָׁחוּחַ",
+        "meaning": "bent over",
+        "type": "modern"
+      },
+      {
+        "example": "וְשַׁח",
+        "meaning": "and it shall be bowed down",
+        "type": "text",
+        "source": "Isaiah 2:17"
+      },
+      {
+        "example": "שְׁחוֹחַ",
+        "meaning": "bowing down",
+        "type": "text",
+        "source": "Isaiah 60:14"
+      }
+    ]
+  },
   "ש-י-ם": {
     "meaning": "to put, place",
     "related": [
@@ -6042,6 +6796,32 @@
       {
         "example": "מוּשְׁלָם",
         "meaning": "perfect",
+        "type": "modern"
+      }
+    ]
+  },
+  "ש-מ-א-ל": {
+    "meaning": "left (side)",
+    "related": [
+      {
+        "example": "וּמִשְּׂמֹאלִי",
+        "meaning": "and at my left",
+        "type": "text",
+        "source": "Bedtime Shema"
+      },
+      {
+        "example": "שְׂמֹאל",
+        "meaning": "left",
+        "type": "modern"
+      },
+      {
+        "example": "שְׂמֹאלָה",
+        "meaning": "to the left",
+        "type": "modern"
+      },
+      {
+        "example": "שְׂמָאלִי",
+        "meaning": "left, left-handed",
         "type": "modern"
       }
     ]
@@ -6348,6 +7128,27 @@
       }
     ]
   },
+  "ש-ס-ה": {
+    "meaning": "to plunder; to incite",
+    "related": [
+      {
+        "example": "שִׁסָּה",
+        "meaning": "incited",
+        "type": "modern"
+      },
+      {
+        "example": "שִׁסּוּי",
+        "meaning": "incitement",
+        "type": "modern"
+      },
+      {
+        "example": "שֹׁסִים",
+        "meaning": "plunderers",
+        "type": "text",
+        "source": "Judges 2:14"
+      }
+    ]
+  },
   "ש-ע-ה": {
     "meaning": "to turn, regard; hour",
     "related": [
@@ -6454,6 +7255,67 @@
       {
         "example": "שִׁשִּׁים",
         "meaning": "sixty",
+        "type": "modern"
+      }
+    ]
+  },
+  "ת-ו-ך": {
+    "meaning": "middle, inside",
+    "related": [
+      {
+        "example": "בְּתוֹכָם",
+        "meaning": "among them",
+        "type": "text",
+        "phrase": {
+          "hebrew": "וְשָׁכַנְתִּי בְּתוֹכָם",
+          "meaning": "and I will dwell among them"
+        },
+        "source": "Exodus 25:8"
+      },
+      {
+        "example": "תּוֹךְ",
+        "meaning": "inside",
+        "type": "modern"
+      },
+      {
+        "example": "תִּיכוֹן",
+        "meaning": "high school",
+        "type": "modern"
+      },
+      {
+        "example": "תִּוּוּךְ",
+        "meaning": "mediation",
+        "type": "modern"
+      }
+    ]
+  },
+  "ת-ל-ל": {
+    "meaning": "mound, heap",
+    "related": [
+      {
+        "example": "תֵּל",
+        "meaning": "mound of",
+        "type": "jewish",
+        "phrase": {
+          "hebrew": "תֵּל אָבִיב",
+          "meaning": "mound of spring"
+        },
+        "transliteration": "Tel Aviv",
+        "explanation": "The city in Israel"
+      },
+      {
+        "example": "תָּלוּל",
+        "meaning": "steep",
+        "type": "modern"
+      },
+      {
+        "example": "תְּלוּלִית",
+        "meaning": "small mound",
+        "type": "modern"
+      },
+      {
+        "example": "תַּלְתַּלִּים",
+        "meaning": "curls",
         "type": "modern"
       }
     ]
