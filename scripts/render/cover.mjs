@@ -4,6 +4,9 @@
 // below it. A Hebrew title of the form "Prayer: Part" puts the prayer on a smaller line above the part.
 // Black and white only, so it stays sharp on an e-ink screen.
 //
+// The tall cover is the picture an EPUB shows in the Kindle library: Amazon's recommended shape, 1.6 times as high as
+// wide, with the frame at its very edge, since a white margin would disappear into the library's white background.
+//
 // A text gets the drawing that MOTIFS has under its id, or a Star of David when there is none.
 
 import { escape } from "./common.mjs";
@@ -22,16 +25,21 @@ export const COVER_CSS = `
 .cover .hebrew.long { font-size: 32pt; }
 .cover .rule { width: 14mm; border-top: 1pt solid #000; margin: 1.5mm 0 2mm; }
 .cover h1 { font-size: 18pt; font-weight: normal; line-height: 1.25; margin: 0; }
+.cover.tall { height: 144mm; }
+.cover.tall .titles { left: 8mm; right: 8mm; top: 71mm; bottom: 7mm; }
+.cover.tall .prayer { font-size: 28pt; }
+.cover.tall .hebrew { font-size: 48pt; }
+.cover.tall .hebrew.long { font-size: 36pt; }
+.cover.tall .rule { margin: 2.5mm 0 3mm; }
+.cover.tall h1 { font-size: 22pt; }
 `;
 
 // ---------------------------------------------------------------------------------------------
 // DRAWINGS
 //
 // In units around (0, 0), the middle of the window, white on black. The window is 50 wide and 58 high:
-// straight up to y = -6 and a half circle of radius 25 above it. The cover shows it at WINDOW_SCALE mm per unit.
+// straight up to y = -6 and a half circle of radius 25 above it. The cover scales it down (see SHAPES).
 // ---------------------------------------------------------------------------------------------
-
-const WINDOW_SCALE = 0.76;
 
 const line = (d, width = 0.9) =>
   `<path d="${d}" fill="none" stroke="#fff" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;
@@ -153,15 +161,23 @@ const MOTIFS = {
     solid("M.6 2C1 4 3 5 3 7.4A3 3 0 0 1 -3 7.4C-3 5.4 0 4.6 .6 2Z", "#000"),
 };
 
-export function coverHtml({ id, title, hebrewTitle }) {
+// In mm: the cover's height, the distance of the frame's two lines from the edge, the top of the window and its scale.
+const SHAPES = {
+  page: { height: 120, frame: [4, 5.6], top: 12, scale: 0.76 },
+  tall: { height: 144, frame: [0.5, 2.3], top: 13, scale: 0.92 },
+};
+
+export function coverHtml({ id, title, hebrewTitle }, shape = "page") {
+  const { height, frame, top, scale } = SHAPES[shape];
+  const border = (inset, width) =>
+    `<rect x="${inset}" y="${inset}" width="${90 - 2 * inset}" height="${height - 2 * inset}" stroke-width="${width}"/>`;
   const [part, prayer] = hebrewTitle.split(": ").reverse();
   const motif = Object.hasOwn(MOTIFS, id) ? MOTIFS[id] : starOfDavid;
   const arch = (gap) => `M${20 - gap} ${69 + gap}V37A${25 + gap} ${25 + gap} 0 0 1 ${70 + gap} 37V${69 + gap}Z`;
   return (
-    `<div class="cover"><svg viewBox="0 0 90 120" aria-hidden="true">` +
-    `<g fill="none" stroke="#000"><rect x="4" y="4" width="82" height="112" stroke-width="1"/>` +
-    `<rect x="5.6" y="5.6" width="78.8" height="108.8" stroke-width=".3"/></g>` +
-    `<g transform="translate(45 12) scale(${WINDOW_SCALE}) translate(-45 -12)">` +
+    `<div class="cover ${shape}"><svg viewBox="0 0 90 ${height}" aria-hidden="true">` +
+    `<g fill="none" stroke="#000">${border(frame[0], 1)}${border(frame[1], 0.3)}</g>` +
+    `<g transform="translate(45 ${top}) scale(${scale}) translate(-45 -12)">` +
     `<path d="${arch(1.5)}" fill="none" stroke="#000" stroke-width=".5"/><path d="${arch(0)}"/>` +
     `<g transform="translate(45 43)">${motif}</g></g></svg>` +
     `<div class="titles">` +

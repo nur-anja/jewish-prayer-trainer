@@ -12,7 +12,7 @@ import { PDFDocument, PDFName } from "pdf-lib";
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const JSON_DIR = join(ROOT, "processed", "json");
 const ROOTS_FILE = join(JSON_DIR, "roots.json");
-const CHROME = process.env.CHROME_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+export const CHROME = process.env.CHROME_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 
 // ---------------------------------------------------------------------------------------------
 // GRAMMAR LABELS

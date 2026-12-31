@@ -1,16 +1,19 @@
 // Test version of one text for the Kindle, to find out what it supports:
 //   <name>-epub-test.epub  an EPUB with a library cover and links between the full text and the breakdown
 //
-// Usage: node test/kindle/build.mjs <name> <cover image, png>
+// Usage: node test/kindle/build.mjs <name>   (CHROME_PATH as for scripts/render/)
 
-import { readFileSync, writeFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { strToU8, zipSync } from "fflate";
-import { chunkTexts, escape, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "../../scripts/render/common.mjs";
+import { CHROME, chunkTexts, escape, htmlPage, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "../../scripts/render/common.mjs";
+import { COVER_CSS, coverHtml } from "../../scripts/render/cover.mjs";
 
 const OUT = dirname(fileURLToPath(import.meta.url));
-const [name, coverFile] = process.argv.slice(2);
+const [name] = process.argv.slice(2);
 const json = (n) => JSON.parse(readFileSync(join(ROOT, "processed/json", `${n}.json`), "utf8"));
 
 // --- EPUB ---
@@ -18,7 +21,7 @@ const text = json(name);
 const roots = json("roots");
 const file = `${name}.json`;
 const FONTS = ["NotoSerifHebrew-Regular.ttf", "NotoSerifHebrew-Bold.ttf"];
-const title = `${text.title} (EPUB test 2)`;
+const title = `${text.title} (EPUB test 3)`;
 // Sizes are the Kindle PDF's, relative to its 10pt text. Laid out for what the Kindle supports: tables and floats, no
 // flexbox. Colors are left to the Kindle where the PDF uses black, so that dark mode works.
 const CSS = `
@@ -97,7 +100,22 @@ const breakdown = text.sections.map((s) =>
   }).join("\n")).join("\n");
 if (number !== total) throw new Error("chunk numbers differ");
 
-const id = `jewish-prayer-trainer-${name}-epub-test-2`;
+// The cover as a 1600 x 2560 picture; it is laid out 90 mm wide.
+function coverImage() {
+  const dir = mkdtempSync(join(tmpdir(), "cover-"));
+  try {
+    const [html, png] = [join(dir, "cover.html"), join(dir, "cover.png")];
+    const css = `html { zoom: ${1600 / ((90 / 25.4) * 96)}; } body { margin: 0; font-family: "Noto Serif Hebrew", serif; }`;
+    writeFileSync(html, htmlPage(text.title, css + COVER_CSS, coverHtml(text, "tall")));
+    execFileSync(CHROME, ["--headless", "--disable-gpu", "--hide-scrollbars", "--window-size=1600,2560",
+      "--virtual-time-budget=10000", `--screenshot=${png}`, pathToFileURL(html).href], { stdio: "pipe" });
+    return readFileSync(png);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+const id = `jewish-prayer-trainer-${name}-epub-test-3`;
 const files = {
   mimetype: [strToU8("application/epub+zip"), { level: 0 }],
   "META-INF/container.xml": strToU8(`<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`),
@@ -114,7 +132,7 @@ ${FONTS.map((f, i) => `<item id="font${i}" href="${f}" media-type="font/ttf"/>`)
   "OEBPS/toc.ncx": strToU8(`<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1"><head><meta name="dtb:uid" content="${id}"/></head><docTitle><text>${escape(title)}</text></docTitle><navMap><navPoint id="n1" playOrder="1"><navLabel><text>Full text</text></navLabel><content src="text.xhtml"/></navPoint><navPoint id="n2" playOrder="2"><navLabel><text>Breakdown</text></navLabel><content src="breakdown.xhtml"/></navPoint></navMap></ncx>`),
   "OEBPS/style.css": strToU8(CSS),
   ...Object.fromEntries(FONTS.map((f) => [`OEBPS/${f}`, readFileSync(join(OUT, f))])),
-  "OEBPS/cover.png": readFileSync(coverFile),
+  "OEBPS/cover.png": coverImage(),
   "OEBPS/text.xhtml": strToU8(page(text.title, `<h1>${escape(text.title)}</h1>\n${pairs.join("\n")}`)),
   "OEBPS/breakdown.xhtml": strToU8(page("Breakdown", breakdown)),
 };
