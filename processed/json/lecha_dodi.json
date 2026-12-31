@@ -710,15 +710,11 @@
                 {
                   "hebrew": "תְּחִלָּה",
                   "meaning": "first",
-                  "literal": "beginning",
                   "parts": [
                     {
                       "hebrew": "תְּחִלָּה",
-                      "meaning": "beginning",
-                      "pos": "noun",
-                      "pattern": "tav-prefix",
-                      "gender": "fem",
-                      "number": "sg"
+                      "meaning": "first",
+                      "pos": "adverb"
                     }
                   ],
                   "root": "ח-ל-ל"
@@ -1890,7 +1886,7 @@
                     {
                       "hebrew": "עֲנִיֵּי",
                       "meaning": "poor of",
-                      "pos": "adjective",
+                      "pos": "noun",
                       "gender": "masc",
                       "number": "pl",
                       "construct": true
