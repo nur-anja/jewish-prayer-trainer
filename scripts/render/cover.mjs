@@ -59,22 +59,19 @@ const star = (x, y, r) => {
 
 const starOfDavid = star(0, -2, 17);
 
+// Chanukah menorah
+const menorah =
+  [4.5, 9, 13.5, 18].map((r) => line(`M${-r} -5A${r} ${r} 0 0 0 ${r} -5`, 1.2) + candle(-r, -5, 4) + candle(r, -5, 4)).join("") +
+  line("M0 19V-10", 1.4) + candle(0, -10, 4) + solid("M-8 21.5C-8 19 -3 19 0 17C3 19 8 19 8 21.5Z");
+
 const MOTIFS = {
-  // Oil jug
-  al_hanissim:
-    solid("M-4 -13H4V-10.5H2.8V-6C9 -4 12 1 12 7C12 13 8.5 17 5 19V21H-5V19C-8.5 17 -12 13 -12 7C-12 1 -9 -4 -2.8 -6V-10.5H-4Z") +
-    line("M3.5 -8.5C11 -12 16.5 -4 11.5 1.5", 1.4) +
-    `<path d="M0 0C1.6 4 4.4 6 4.4 9.4A4.4 4.4 0 0 1 -4.4 9.4C-4.4 6 -1.6 4 0 0Z" fill="#000"/>` +
-    dot(0, -21, 0.7) + dot(-9, -17, 0.5) + dot(9, -19, 0.5),
+  al_hanissim: menorah,
   // Sunrise
   birkot_hashachar:
     solid("M-10 6A10 10 0 0 1 10 6Z") +
     range(9, (i) => at(0, 6, -80 + i * 20, line(i % 2 ? "M0 -13V-17" : "M0 -13V-21", 1.1))) +
     line("M-20 6H20") + line("M-15 10.5H15") + line("M-10 15H10") + line("M-5 19.5H5"),
-  // Chanukah menorah
-  chanukah_candles:
-    [4.5, 9, 13.5, 18].map((r) => line(`M${-r} -5A${r} ${r} 0 0 0 ${r} -5`, 1.2) + candle(-r, -5, 4) + candle(r, -5, 4)).join("") +
-    line("M0 19V-10", 1.4) + candle(0, -10, 4) + solid("M-8 21.5C-8 19 -3 19 0 17C3 19 8 19 8 21.5Z"),
+  chanukah_candles: menorah,
   // String of pearls: "her worth is far beyond pearls"
   eshet_chayil:
     range(17, (i) => {
