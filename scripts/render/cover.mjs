@@ -65,7 +65,12 @@ const menorah =
   line("M0 19V-10", 1.4) + candle(0, -10, 4) + solid("M-8 21.5C-8 19 -3 19 0 17C3 19 8 19 8 21.5Z");
 
 const MOTIFS = {
-  al_hanissim: menorah,
+  // Oil jug
+  al_hanissim:
+    solid("M-4 -13H4V-10.5H2.8V-6C9 -4 12 1 12 7C12 13 8.5 17 5 19V21H-5V19C-8.5 17 -12 13 -12 7C-12 1 -9 -4 -2.8 -6V-10.5H-4Z") +
+    line("M3.5 -8.5C11 -12 16.5 -4 11.5 1.5", 1.4) +
+    `<path d="M0 0C1.6 4 4.4 6 4.4 9.4A4.4 4.4 0 0 1 -4.4 9.4C-4.4 6 -1.6 4 0 0Z" fill="#000"/>` +
+    dot(0, -21, 0.7) + dot(-9, -17, 0.5) + dot(9, -19, 0.5),
   // Sunrise
   birkot_hashachar:
     solid("M-10 6A10 10 0 0 1 10 6Z") +
@@ -89,10 +94,7 @@ const MOTIFS = {
             `<path d="M0 0C-3.4 ${-length * 0.4} -2.6 ${-length * 0.85} 0 ${-length}C2.6 ${-length * 0.85} 3.4 ${-length * 0.4} 0 0Z" fill="#fff" stroke="#000" stroke-width=".6"/>`);
         }) + `</g>`)
       .join("") + star(0, -19, 3.2) + dot(-9, -20, 0.5) + dot(9, -20, 0.5),
-  // Eight lights in a row, and the shamash above them
-  hanerot_halalu:
-    range(8, (i) => candle((i < 4 ? -17.4 : -14.8) + i * 4.6, 10, 9, 2)) +
-    line("M-19.5 11H19.5", 1.6) + line("M-17 14.5H17") + line("M0 -8V21", 1.4) + line("M-7 21H7", 1.6) + candle(0, -9, 6, 2) + line("M-3 -8.4H3", 1.2),
+  hanerot_halalu: menorah,
   // Braided havdala candle
   havdala_hinei_el:
     [0, 1, 2]
