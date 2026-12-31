@@ -42,3 +42,9 @@ After the report, go through it with the user one part at a time, in the order a
 - For the decisions, take them one at a time. For each, explain in more detail what you did and where, which other answers would also have matched every rule and what each would change, and whether it should become a rule. Then ask the user what to do, apply their decision, and only then move to the next decision.
 - Assume the user's Hebrew is limited. When a change they ask for would make the breakdown wrong, break a rule, or be worse than what is there, say so and explain why before doing it.
 - When the user asks why you made a choice, change nothing. Explain your reasons, then ask whether they want it changed, and change it only after they confirm.
+
+When every part is done, and `MOTIFS` in `scripts/render/cover.mjs` has no drawing under the text's id, give the text a drawing for its Kindle cover:
+
+- Suggest three subjects, each with the reason it fits the text: an image from the text itself, or an object of the occasion or practice the text belongs to. A subject must be recognizable as a small black-and-white silhouette and must differ from the drawings already in `MOTIFS`. Never depict God. Ask the user to choose one, name another, or keep the default drawing.
+- Draw the chosen subject in `MOTIFS` under the text's id, with a comment naming it, using the helpers and the coordinates described there and matching the line weight and level of detail of the other drawings.
+- Render only the cover, to an image outside the repository, and check that nothing overlaps by accident or touches the window's edge. Then show it to the user, and change it until they approve it. If they decide to keep the default drawing, remove the entry.
