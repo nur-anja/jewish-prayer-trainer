@@ -2,10 +2,14 @@
 //
 // Page layout:
 //   1. Title.
-//   2. Full text: every line, Hebrew on the left and translation on the right, one block per section.
-//   3. Breakdown, starting on a new page. For every section, its title (if it has one), then for every line:
-//        - header: the Hebrew line (bold) next to its translation (italic)
+//   2. Full text, one block per section: every chunk on its own row, Hebrew on the left and translation on the
+//      right, both with the line's punctuation (chunkTexts). The chunks of a line stand closer together than the
+//      lines do. Between the two is the number of the page the chunk's breakdown starts on, which is also a link to it.
+//   3. Breakdown, starting on a new page. For every section, its title (if it has one), then for every chunk:
+//        - header: the Hebrew chunk (bold) next to its translation (italic)
 //        - table:  Hebrew | Meaning | Word Breakdown | Root | Root Meaning | Other Root Words
+//
+// Every page has its number at the bottom (needs Chrome 131 or later).
 //
 // Table cells:
 //   Hebrew            **word**, with its standard spelling in small type under it when it has one
@@ -24,14 +28,18 @@
 // value with no readable name in common.mjs (e.g. one newly added to the schema).
 
 import { join } from "node:path";
-import { escape, htmlPage, lineWords, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
+import { chunkTexts, escape, htmlPage, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
 
 // ---------------------------------------------------------------------------------------------
 // HTML
 // ---------------------------------------------------------------------------------------------
 
 const CSS = `
-@page { size: A4 landscape; margin: 12mm; }
+@page {
+  size: A4 landscape;
+  margin: 12mm 12mm 15mm;
+  @bottom-center { content: counter(page); font-family: "Noto Serif Hebrew", serif; font-size: 11pt; }
+}
 body {
   font-family: "Noto Serif Hebrew", "Times New Roman", serif;
   font-size: 11pt;
@@ -41,38 +49,40 @@ body {
 h1 { font-size: 20pt; text-align: center; margin: 0 0 8mm; }
 /* Keep a section title on the same page as the start of its section. */
 h2 { font-size: 15pt; text-align: center; margin: 8mm 0 2mm; break-after: avoid; }
-/* Line header: Hebrew on the left, translation on the right, meeting in the middle. */
-div.verse-row {
+/* Chunk header: Hebrew on the left, translation on the right, meeting in the middle. */
+div.chunk-row {
   display: flex;
   align-items: baseline;
   gap: 8mm;
   margin: 8mm 0 3mm;
   break-after: avoid;
 }
-div.verse-row .verse {
+div.chunk-row .verse {
   flex: 1;
   direction: rtl;
   text-align: right;
   font-size: 18pt;
   margin: 0;
 }
-div.verse-row .translation {
+div.chunk-row .translation {
   flex: 1;
   font-size: 12pt;
   color: #444;
   margin: 0;
 }
-/* Whole text up front: Hebrew left, translation right, then the breakdown starts on a new page. */
+/* Whole text up front: Hebrew left, page number in the middle, translation right, then the breakdown starts on a new page. */
 section.full-text { break-after: page; }
-.full-text .stanza {
+.full-text .stanza { margin-bottom: 6mm; break-inside: avoid; }
+/* The page column has a fixed width, so that filling in the numbers doesn't move anything. */
+.full-text .line {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: 8mm;
+  grid-template-columns: 1fr 14mm 1fr;
+  column-gap: 4mm;
   row-gap: 0.5mm;
   align-items: baseline;
-  margin-bottom: 4mm;
-  break-inside: avoid;
+  margin-bottom: 2.5mm;
 }
+.full-text .page { font-size: 11pt; color: #111; text-align: center; white-space: nowrap; }
 .full-text .he { direction: rtl; text-align: right; font-size: 15pt; }
 .full-text .en { font-size: 12pt; font-style: italic; color: #444; }
 table { width: 100%; border-collapse: collapse; margin-bottom: 4mm; }
@@ -115,35 +125,50 @@ function wordRow(word, roots, file) {
   return `<tr>${cells.map((c) => `<td>${c}</td>`).join("")}</tr>`;
 }
 
-function lineBreakdown(line, roots, file) {
-  const header =
-    `<div class="verse-row"><p class="verse" dir="rtl"><strong>${escape(line.hebrew)}</strong></p>` +
-    `<p class="translation"><em>${escape(line.translation)}</em></p></div>`;
-  const head = `<tr>${COLUMNS.map((c) => `<th>${c}</th>`).join("")}</tr>`;
-  const rows = lineWords(line).map((w) => wordRow(w, roots, file)).join("");
-  return `${header}<table><thead>${head}</thead><tbody>${rows}</tbody></table>`;
-}
-
-function fullText(sections) {
+function fullText(sections, file, pages) {
+  let number = 0;
+  const row = ({ hebrew, translation }) => {
+    const id = `chunk-${++number}`;
+    return (
+      `<div class="he" dir="rtl">${escape(hebrew)}</div>` +
+      `<a class="page" href="#${id}">p. ${pages?.get(id) ?? "0"}</a>` +
+      `<div class="en">${escape(translation)}</div>`
+    );
+  };
   const stanzas = sections.map((section) => {
-    const rows = section.lines
-      .map((l) => `<div class="he" dir="rtl">${escape(l.hebrew)}</div><div class="en">${escape(l.translation)}</div>`)
-      .join("");
-    return `<div class="stanza">${rows}</div>`;
+    const lines = section.lines.map((l) => `<div class="line">${chunkTexts(l, file).map(row).join("")}</div>`);
+    return `<div class="stanza">${lines.join("")}</div>`;
   });
   return `<section class="full-text">${stanzas.join("")}</section>`;
 }
 
-function toHtml(text, roots, file) {
-  const breakdown = text.sections
+// The breakdown's chunks are numbered in the same order as the full text's, so each link leads to its own chunk.
+function breakdown(sections, roots, file) {
+  let number = 0;
+  const head = `<tr>${COLUMNS.map((c) => `<th>${c}</th>`).join("")}</tr>`;
+  const chunkBreakdown = (chunk) => {
+    const rows = chunk.words.map((w) => wordRow(w, roots, file)).join("");
+    return (
+      `<div class="chunk-row" id="chunk-${++number}"><p class="verse" dir="rtl"><strong>${escape(chunk.hebrew)}</strong></p>` +
+      `<p class="translation"><em>${escape(chunk.translation)}</em></p></div>` +
+      `<table><thead>${head}</thead><tbody>${rows}</tbody></table>`
+    );
+  };
+  return sections
     .map(
       (section) =>
         (section.title ? `<h2>${escape(section.title)}</h2>` : "") +
-        section.lines.map((line) => lineBreakdown(line, roots, file)).join(""),
+        section.lines.flatMap((line) => line.chunks).map(chunkBreakdown).join(""),
     )
     .join("");
-
-  return htmlPage(text.title, CSS, `<h1>${escape(text.title)}</h1>${fullText(text.sections)}${breakdown}`);
 }
 
-export default { outDir: join(ROOT, "processed", "pdf"), toHtml };
+function toHtml(text, roots, file, pages) {
+  return htmlPage(
+    text.title,
+    CSS,
+    `<h1>${escape(text.title)}</h1>${fullText(text.sections, file, pages)}${breakdown(text.sections, roots, file)}`,
+  );
+}
+
+export default { outDir: join(ROOT, "processed", "pdf"), toHtml, printsPageNumbers: true };

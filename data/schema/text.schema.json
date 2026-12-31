@@ -76,7 +76,7 @@
       }
     },
     "chunk": {
-      "description": "A part of the line, shown on the Anki cards of its words instead of the whole line. A line is split into chunks by the algorithm in data/schema/chunking.md; a line it doesn't split is one chunk.",
+      "description": "A part of the line, shown with its words instead of the whole line on the Anki cards and in the PDFs. A line is split into chunks by the algorithm in data/schema/chunking.md; a line it doesn't split is one chunk.",
       "type": "object",
       "additionalProperties": false,
       "required": ["hebrew", "translation", "words"],
