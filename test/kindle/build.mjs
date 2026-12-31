@@ -21,9 +21,10 @@ const text = json(name);
 const roots = json("roots");
 const file = `${name}.json`;
 const FONTS = ["NotoSerifHebrew-Regular.ttf", "NotoSerifHebrew-Bold.ttf"];
-const title = `${text.title} (EPUB test 3)`;
-// Sizes are the Kindle PDF's, relative to its 10pt text. Laid out for what the Kindle supports: tables and floats, no
-// flexbox. Colors are left to the Kindle where the PDF uses black, so that dark mode works.
+const title = `${text.title} (EPUB test 4)`;
+// Sizes are the Kindle PDF's, relative to its 10pt text. Whatever stands side by side is a table with a single row: the
+// Kindle ignores floats and flexbox. It also ignores page-break-inside and page-break-after, so every chunk starts a
+// new page, to keep its header with its first word. Colors are left to the Kindle where the PDF uses black, so that dark mode works.
 const CSS = `
 @font-face { font-family: "Noto Serif Hebrew"; src: url(NotoSerifHebrew-Regular.ttf); font-weight: normal; }
 @font-face { font-family: "Noto Serif Hebrew"; src: url(NotoSerifHebrew-Bold.ttf); font-weight: bold; }
@@ -35,23 +36,26 @@ a { color: inherit; }
 .he, strong { font-family: "Noto Serif Hebrew", serif; }
 .he { text-align: right; }
 .en { font-style: italic; }
-.number { float: left; font-weight: bold; font-size: 1.1em; }
+table { width: 100%; border-collapse: collapse; }
+td { padding: 0; border: none; }
+.number { width: 15%; font-weight: bold; font-size: 1.1em; text-align: left; vertical-align: top; white-space: nowrap; }
+.body { width: 85%; vertical-align: top; }
 /* Full text: the number at the left, the chunk beside it. */
 .pair { margin: 0 0 0.45em; page-break-inside: avoid; }
 .last { margin-bottom: 1.5em; }
-.pair .number { width: 2em; padding: 0.3em 0; }
-.pair .body { margin-left: 2.5em; }
+.pair .number { padding: 0.3em 0; }
 .pair .he { font-size: 1.4em; }
 /* Chunk header, kept with its first word. */
-.chunk { border-top: 2px solid; border-bottom: 2px solid; padding: 0.4em 0; margin: 1.2em 0 0; page-break-inside: avoid; page-break-after: avoid; }
-.chunk .number { padding: 0.2em 1em 0.2em 0; }
+.chunk { border-top: 2px solid; border-bottom: 2px solid; padding: 0.4em 0; page-break-before: always; page-break-inside: avoid; page-break-after: avoid; }
+/* The first chunk of a section stands under the section's title, or starts the file. */
+.chunk-first { page-break-before: auto; }
+.chunk .number { padding: 0.2em 0; }
 .chunk .he { font-size: 1.5em; font-weight: bold; }
-.chunk .en { clear: left; margin-top: 0.4em; }
+.chunk .en { margin-top: 0.4em; }
 /* Words, separated by thin rules. */
 .word { border-bottom: 1px solid #888; padding: 0.5em 0; page-break-inside: avoid; }
 .word-last { border-bottom: none; }
-.head { width: 100%; border-collapse: collapse; }
-.head td { padding: 0; border: none; vertical-align: bottom; }
+.head td { vertical-align: bottom; }
 .head .meaning { font-weight: bold; text-align: left; padding-right: 0.8em; }
 .head .he { font-size: 1.7em; font-weight: bold; white-space: nowrap; }
 .standard { display: block; font-size: 0.65em; font-weight: normal; }
@@ -70,13 +74,17 @@ const page = (heading, body) => `<?xml version="1.0" encoding="utf-8"?>
 <head><meta charset="utf-8"/><title>${escape(heading)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head>
 <body>${body}</body></html>`;
 
+// A chunk with its number, a link, at the left.
+const numbered = (link, hebrew, translation) =>
+  `<table><tr><td class="number">${link}</td><td class="body"><p class="he" dir="rtl">${escape(hebrew)}</p>` +
+  `<p class="en">${escape(translation)}</p></td></tr></table>`;
+
 let number = 0;
 const pairs = text.sections.flatMap((s) => s.lines).map((l) => {
   const chunks = chunkTexts(l, file);
   return chunks.map(({ hebrew, translation }, i) => {
     number++;
-    return `<div id="text-${number}" class="pair${i === chunks.length - 1 ? " last" : ""}"><div class="number"><a href="breakdown.xhtml#chunk-${number}">${number}</a></div>` +
-      `<div class="body"><p class="he" dir="rtl">${escape(hebrew)}</p><p class="en">${escape(translation)}</p></div></div>`;
+    return `<div id="text-${number}" class="pair${i === chunks.length - 1 ? " last" : ""}">${numbered(`<a href="breakdown.xhtml#chunk-${number}">${number}</a>`, hebrew, translation)}</div>`;
   }).join("\n");
 });
 const total = number;
@@ -93,10 +101,11 @@ const word = (w, i, words) => {
 };
 const breakdown = text.sections.map((s) =>
   (s.title ? `<h2>${escape(s.title)}</h2>` : "") +
-  s.lines.flatMap((l) => l.chunks).map((c) => {
+  s.lines.flatMap((l) => l.chunks).map((c, i) => {
     number++;
-    return `<div class="chunk" id="chunk-${number}"><div class="number"><a href="text.xhtml#text-${number}">‹ ${number}</a></div>` +
-      `<p class="he" dir="rtl">${escape(c.hebrew)}</p><p class="en">${escape(c.translation)}</p></div>\n${c.words.map(word).join("\n")}`;
+    const first = i === 0 && (s.title || number === 1);
+    return `<div class="chunk${first ? " chunk-first" : ""}" id="chunk-${number}">` +
+      `${numbered(`<a href="text.xhtml#text-${number}">‹ ${number}</a>`, c.hebrew, c.translation)}</div>\n${c.words.map(word).join("\n")}`;
   }).join("\n")).join("\n");
 if (number !== total) throw new Error("chunk numbers differ");
 
@@ -115,7 +124,7 @@ function coverImage() {
   }
 }
 
-const id = `jewish-prayer-trainer-${name}-epub-test-3`;
+const id = `jewish-prayer-trainer-${name}-epub-test-4`;
 const files = {
   mimetype: [strToU8("application/epub+zip"), { level: 0 }],
   "META-INF/container.xml": strToU8(`<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`),
