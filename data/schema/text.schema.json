@@ -120,7 +120,7 @@
           "minLength": 1
         },
         "literal": {
-          "description": "The literal meaning, given only where the context picks a sense for the word that its parts' meanings don't list, or where the word's meaning has \"it\" for a masculine or feminine pronoun or verb subject: the literal then has \"he\" or \"she\" (him, his, her) by the Hebrew gender. After a vav consecutive, the literal meaning is in the tense the vav gives the verb, not the tense of its written form. A future verb that expresses a wish has its meaning with \"may\" and its literal in the future tense. The literal differs from the meaning only in what calls for a literal; everything else is the same in both. Left out for a pronoun with the article, meaning this, that, these or those: its grammar note explains how it is built.",
+          "description": "The literal meaning, given only where the context picks a sense for the word that its parts' meanings don't list, or where the word's meaning has \"it\" for a masculine or feminine pronoun or verb subject: the literal then has \"he\" or \"she\" (him, his, her) by the Hebrew gender. After a vav consecutive, the literal meaning is in the tense the vav gives the verb, not the tense of its written form. A future verb that expresses a wish has its meaning with \"may\" and its literal in the future tense. A name that comes from a regular word with the same spelling, nikud included, has that word's meaning as its literal. In a name of several words, this applies to each word separately. The literal differs from the meaning only in what calls for a literal; everything else is the same in both. Left out for a pronoun with the article, meaning this, that, these or those: its grammar note explains how it is built.",
           "type": "string",
           "minLength": 1
         },
@@ -153,7 +153,7 @@
           "minLength": 1
         },
         "pos": {
-          "description": "A name is the name of a person, a people, a place or God. The name of a day or festival is a noun, even where English treats it as a proper noun: the part's meaning is the noun's own meaning, the word's meaning is the day's name, and the word's literal is the noun's own meaning where it differs from the name. Particles are words that fit no other part of speech, such as the relative אֲשֶׁר (that), the object marker אֵת, הִנֵּה (behold) and סֶלָה (Selah); the object marker's meaning is \"(marks the direct object)\".",
+          "description": "A name is the name of a person, a people, a place or God. The name of a day or festival is a noun, even where English treats it as a proper noun: the part's meaning is the noun's own meaning, and the word's meaning is the day's name. Particles are words that fit no other part of speech, such as the relative אֲשֶׁר (that), the object marker אֵת, הִנֵּה (behold) and סֶלָה (Selah); the object marker's meaning is \"(marks the direct object)\".",
           "enum": [
             "noun",
             "verb",
