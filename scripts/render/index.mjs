@@ -10,4 +10,4 @@ import a4 from "./a4.mjs";
 import { main } from "./common.mjs";
 import kindle from "./kindle.mjs";
 
-main([a4, kindle]);
+await main([a4, kindle]);

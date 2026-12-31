@@ -3,10 +3,11 @@
 // this file has the grammar labels, the HTML helpers and the command-line driver used by index.mjs.
 
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { PDFDocument, PDFName } from "pdf-lib";
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const JSON_DIR = join(ROOT, "processed", "json");
@@ -143,8 +144,31 @@ export function partsHtml(parts, after = () => "") {
     .join("");
 }
 
-// All the words of a line, in order, across its chunks.
-export const lineWords = (line) => line.chunks.flatMap((c) => c.words);
+// The pieces of a line's text that hold its chunks, in order: each chunk with the punctuation after it, the first
+// also with whatever comes before it (a blessing's abbreviated opening, which is in no chunk). Undefined when the
+// chunks aren't all in the text, in order.
+function split(text, chunks) {
+  const starts = [];
+  let from = 0;
+  for (const chunk of chunks) {
+    const at = text.indexOf(chunk, from);
+    if (at < 0) return undefined;
+    starts.push(at);
+    from = at + chunk.length;
+  }
+  return chunks.map((_, i) => text.slice(i ? starts[i] : 0, starts[i + 1]).trim());
+}
+
+// The Hebrew and translation of each chunk of a line as the full text shows them, with the line's punctuation.
+// The line's translation can't always be divided, since English may order the words differently or put the final
+// punctuation inside a closing quotation mark; the chunks' own translations are used then.
+export function chunkTexts(line, file) {
+  const hebrew = split(line.hebrew, line.chunks.map((c) => c.hebrew));
+  if (!hebrew) throw new Error(`${file}: the chunks of "${line.hebrew}" are not all in it, in order`);
+  const translations = line.chunks.map((c) => c.translation);
+  const english = split(line.translation, translations) ?? translations;
+  return hebrew.map((he, i) => ({ hebrew: he, translation: english[i] }));
+}
 
 // The word's entry in roots.json, or undefined for a word without a root. Fails on a root missing from roots.json.
 export function wordRoot(word, roots, file) {
@@ -202,11 +226,14 @@ export function htmlPage(title, css, body) {
 //
 // Renders every text in processed/json/, or the files given as arguments, in every layout.
 // (The Anki deck in scripts/anki/ isn't printed with Chrome, so it shares only loadTexts.)
-// A layout is { outDir, toHtml }: toHtml(text, roots, fileName) returns the whole HTML document of one text,
-// rendered to <outDir>/<name>.pdf.
+// A layout is { outDir, toHtml, printsPageNumbers }: toHtml(text, roots, fileName, pages) returns the whole HTML
+// document of one text, rendered to <outDir>/<name>.pdf.
+// A layout with printsPageNumbers prints the page numbers its links lead to. They are known only once the text is
+// laid out, so it is rendered twice: first without pages, then with pages, a Map from each link's target id to its
+// page number. The numbers must not change the layout; it fails, without writing the PDF, when they do.
 // ---------------------------------------------------------------------------------------------
 
-export function main(layouts) {
+export async function main(layouts) {
   if (!existsSync(CHROME)) {
     console.error(`Google Chrome not found at ${CHROME}. Set CHROME_PATH to its executable.`);
     process.exit(1);
@@ -216,7 +243,7 @@ export function main(layouts) {
   for (const { outDir } of layouts) mkdirSync(outDir, { recursive: true });
   const workDir = mkdtempSync(join(tmpdir(), "render-"));
   try {
-    for (const file of files) for (const layout of layouts) convert(file, roots, workDir, layout);
+    for (const file of files) for (const layout of layouts) await convert(file, roots, workDir, layout);
   } finally {
     rmSync(workDir, { recursive: true, force: true });
   }
@@ -239,13 +266,30 @@ export function loadTexts(args) {
   return { files, roots: JSON.parse(readFileSync(ROOTS_FILE, "utf8")) };
 }
 
-function convert(jsonFile, roots, workDir, { outDir, toHtml }) {
+async function convert(jsonFile, roots, workDir, { outDir, toHtml, printsPageNumbers }) {
   const name = basename(jsonFile, ".json");
-  const htmlFile = join(workDir, `${name}.html`);
+  const file = basename(jsonFile);
+  const workFile = join(workDir, `${name}.pdf`);
   const pdfFile = join(outDir, `${name}.pdf`);
   const text = JSON.parse(readFileSync(jsonFile, "utf8"));
 
-  writeFileSync(htmlFile, toHtml(text, roots, basename(jsonFile)));
+  print(toHtml(text, roots, file), workFile);
+  if (printsPageNumbers) {
+    const pages = await linkPages(workFile);
+    print(toHtml(text, roots, file, pages), workFile);
+    const printed = await linkPages(workFile);
+    for (const [id, page] of pages) {
+      if (printed.get(id) !== page) throw new Error(`${file}: ${id} moved from page ${page} to ${printed.get(id)}`);
+    }
+  }
+  copyFileSync(workFile, pdfFile);
+  console.log(`✓ ${pdfFile.replace(ROOT + "/", "")}`);
+}
+
+// Prints an HTML document to a PDF file with Chrome.
+function print(html, pdfFile) {
+  const htmlFile = `${pdfFile}.html`;
+  writeFileSync(htmlFile, html);
   execFileSync(
     CHROME,
     [
@@ -258,5 +302,14 @@ function convert(jsonFile, roots, workDir, { outDir, toHtml }) {
     ],
     { stdio: "pipe" },
   );
-  console.log(`✓ ${pdfFile.replace(ROOT + "/", "")}`);
+}
+
+// The page number, from 1, of every element of a printed PDF that a link leads to, by the element's id.
+async function linkPages(pdfFile) {
+  const pdf = await PDFDocument.load(readFileSync(pdfFile));
+  const pageRefs = pdf.getPages().map((p) => p.ref);
+  const targets = pdf.catalog.lookup(PDFName.of("Dests"));
+  return new Map(
+    targets.entries().map(([id, target]) => [id.decodeText(), pageRefs.indexOf(pdf.context.lookup(target).get(0)) + 1]),
+  );
 }

@@ -23,7 +23,7 @@
 // value with no readable name in common.mjs (e.g. one newly added to the schema).
 
 import { join } from "node:path";
-import { escape, htmlPage, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
+import { chunkTexts, escape, htmlPage, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
 
 // ---------------------------------------------------------------------------------------------
 // HTML
@@ -105,32 +105,6 @@ function wordCard(word, roots, file) {
       : "") +
     `</div>`
   );
-}
-
-// The pieces of a line's text that hold its chunks, in order: each chunk with the punctuation after it, the first
-// also with whatever comes before it (a blessing's abbreviated opening, which is in no chunk). Undefined when the
-// chunks aren't all in the text, in order.
-function split(text, chunks) {
-  const starts = [];
-  let from = 0;
-  for (const chunk of chunks) {
-    const at = text.indexOf(chunk, from);
-    if (at < 0) return undefined;
-    starts.push(at);
-    from = at + chunk.length;
-  }
-  return chunks.map((_, i) => text.slice(i ? starts[i] : 0, starts[i + 1]).trim());
-}
-
-// The Hebrew and translation of each chunk of a line as the full text shows them, with the line's punctuation.
-// The line's translation can't always be divided, since English may order the words differently or put the final
-// punctuation inside a closing quotation mark; the chunks' own translations are used then.
-function chunkTexts(line, file) {
-  const hebrew = split(line.hebrew, line.chunks.map((c) => c.hebrew));
-  if (!hebrew) throw new Error(`${file}: the chunks of "${line.hebrew}" are not all in it, in order`);
-  const translations = line.chunks.map((c) => c.translation);
-  const english = split(line.translation, translations) ?? translations;
-  return hebrew.map((he, i) => ({ hebrew: he, translation: english[i] }));
 }
 
 function fullText(sections, file) {
