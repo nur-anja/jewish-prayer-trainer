@@ -1340,8 +1340,8 @@
                   "parts": [
                     {
                       "hebrew": "חַי",
-                      "meaning": "living",
-                      "pos": "adjective",
+                      "meaning": "living thing",
+                      "pos": "noun",
                       "gender": "masc",
                       "number": "sg"
                     }

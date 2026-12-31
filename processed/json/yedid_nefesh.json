@@ -942,7 +942,7 @@
                     {
                       "hebrew": "וָתִיק",
                       "meaning": "veteran, venerable",
-                      "pos": "adjective",
+                      "pos": "noun",
                       "gender": "masc",
                       "number": "sg"
                     }
@@ -1721,7 +1721,7 @@
                 {
                   "hebrew": "בָא",
                   "meaning": "it has come",
-                  "literal": "he came",
+                  "literal": "he has come",
                   "parts": [
                     {
                       "hebrew": "בָּא",
