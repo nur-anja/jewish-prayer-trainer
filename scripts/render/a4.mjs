@@ -22,7 +22,7 @@
 //   Other Root Words  the first 3 related words from roots.json that aren't the word itself (relatedFor),
 //                     each as relatedHtml in common.mjs lays it out
 //
-// Not rendered: id, kind.
+// Not rendered: id, hebrewTitle, kind.
 //
 // Fails, without writing that text's PDF, on a word whose root is missing from roots.json or on a grammar
 // value with no readable name in common.mjs (e.g. one newly added to the schema).

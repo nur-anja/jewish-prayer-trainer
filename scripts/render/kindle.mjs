@@ -2,7 +2,7 @@
 //
 // The page is 90 x 120 mm, the 3:4 screen of a 7" Kindle, so the Kindle shows it without shrinking.
 // The text is laid out chunk by chunk, stacked to fit the narrow page. Chunks are numbered through the whole text:
-//   1. Title.
+//   1. Cover (cover.mjs): a drawing, the Hebrew title and the title.
 //   2. Full text, one block per section: every chunk on its own line, Hebrew with its translation below it, both
 //      with the line's punctuation (chunkTexts). The chunks of a line stand closer together than the lines do.
 //      At the left of each chunk is its number, a link to the chunk's header in the breakdown.
@@ -17,13 +17,14 @@
 //            the first 3 related words from roots.json that aren't the word itself (relatedFor), each as
 //            relatedHtml in common.mjs lays it out
 //
-// Not rendered: id, kind.
+// Not rendered: kind.
 //
 // Fails, without writing that text's PDF, on a word whose root is missing from roots.json or on a grammar
 // value with no readable name in common.mjs (e.g. one newly added to the schema).
 
 import { join } from "node:path";
 import { chunkTexts, escape, htmlPage, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "./common.mjs";
+import { COVER_CSS, coverHtml } from "./cover.mjs";
 
 // ---------------------------------------------------------------------------------------------
 // HTML
@@ -39,7 +40,6 @@ body {
   background: #fff;
   margin: 0;
 }
-h1 { font-size: 20pt; text-align: center; margin: 30mm 0 0; break-after: page; }
 /* Keep a section title on the same page as the start of its section. */
 h2 { font-size: 14pt; text-align: center; margin: 0 0 3mm; break-before: page; break-after: avoid; }
 .he { direction: rtl; text-align: right; }
@@ -148,8 +148,8 @@ function breakdown(sections, roots, file) {
 function toHtml(text, roots, file) {
   return htmlPage(
     text.title,
-    CSS,
-    `<h1>${escape(text.title)}</h1>${fullText(text.sections, file)}${breakdown(text.sections, roots, file)}`,
+    CSS + COVER_CSS,
+    `${coverHtml(text)}${fullText(text.sections, file)}${breakdown(text.sections, roots, file)}`,
   );
 }
 
