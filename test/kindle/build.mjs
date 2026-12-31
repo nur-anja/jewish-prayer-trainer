@@ -17,26 +17,48 @@ const json = (n) => JSON.parse(readFileSync(join(ROOT, "processed/json", `${n}.j
 const text = json(name);
 const roots = json("roots");
 const file = `${name}.json`;
-const title = `${text.title} (EPUB test)`;
-// No flexbox: the Kindle doesn't lay it out.
+const FONTS = ["NotoSerifHebrew-Regular.ttf", "NotoSerifHebrew-Bold.ttf"];
+const title = `${text.title} (EPUB test 2)`;
+// Sizes are the Kindle PDF's, relative to its 10pt text. Laid out for what the Kindle supports: tables and floats, no
+// flexbox. Colors are left to the Kindle where the PDF uses black, so that dark mode works.
 const CSS = `
-@font-face { font-family: "Noto Serif Hebrew"; src: url(hebrew.ttf); }
+@font-face { font-family: "Noto Serif Hebrew"; src: url(NotoSerifHebrew-Regular.ttf); font-weight: normal; }
+@font-face { font-family: "Noto Serif Hebrew"; src: url(NotoSerifHebrew-Bold.ttf); font-weight: bold; }
+body { font-family: "Noto Serif Hebrew", serif; line-height: 1.3; margin: 0; }
+h1 { font-size: 1.6em; text-align: center; margin: 0 0 1em; }
+h2 { font-size: 1.4em; text-align: center; margin: 0 0 0.6em; page-break-before: always; page-break-after: avoid; }
+p { margin: 0; text-indent: 0; }
+a { color: inherit; }
 .he, strong { font-family: "Noto Serif Hebrew", serif; }
-h1, h2 { text-align: center; }
-.he { text-align: right; margin: 0; }
-.pair { margin: 0 0 0.6em; page-break-inside: avoid; }
+.he { text-align: right; }
+.en { font-style: italic; }
+.number { float: left; font-weight: bold; font-size: 1.1em; }
+/* Full text: the number at the left, the chunk beside it. */
+.pair { margin: 0 0 0.45em; page-break-inside: avoid; }
 .last { margin-bottom: 1.5em; }
+.pair .number { width: 2em; padding: 0.3em 0; }
+.pair .body { margin-left: 2.5em; }
 .pair .he { font-size: 1.4em; }
-.en { font-style: italic; margin: 0; }
-.note { font-style: normal; font-weight: bold; }
-.chunk { border-top: 2px solid; border-bottom: 2px solid; padding: 0.4em 0; margin: 1.5em 0 0; page-break-inside: avoid; page-break-after: avoid; }
+/* Chunk header, kept with its first word. */
+.chunk { border-top: 2px solid; border-bottom: 2px solid; padding: 0.4em 0; margin: 1.2em 0 0; page-break-inside: avoid; page-break-after: avoid; }
+.chunk .number { padding: 0.2em 1em 0.2em 0; }
 .chunk .he { font-size: 1.5em; font-weight: bold; }
+.chunk .en { clear: left; margin-top: 0.4em; }
+/* Words, separated by thin rules. */
 .word { border-bottom: 1px solid #888; padding: 0.5em 0; page-break-inside: avoid; }
-.word .he { font-size: 1.7em; font-weight: bold; }
+.word-last { border-bottom: none; }
+.head { width: 100%; border-collapse: collapse; }
+.head td { padding: 0; border: none; vertical-align: bottom; }
+.head .meaning { font-weight: bold; text-align: left; padding-right: 0.8em; }
+.head .he { font-size: 1.7em; font-weight: bold; white-space: nowrap; }
 .standard { display: block; font-size: 0.65em; font-weight: normal; }
-.meaning { font-weight: bold; }
-.nested, .sub { margin-left: 1em; font-size: 0.9em; }
-.related { font-size: 0.9em; margin-top: 0.3em; }
+.parts, .root, .related { margin-top: 0.25em; }
+.parts div, .root, .example { padding-left: 1em; text-indent: -1em; }
+.word strong { font-size: 1.2em; }
+.parts .nested { padding-left: 1em; text-indent: 0; font-size: 0.85em; }
+.related { font-size: 0.9em; }
+.example { margin-top: 0.2em; }
+.example .sub { font-size: 0.9em; text-indent: 0; padding-left: 0; }
 .src, .tag { font-style: italic; }
 `;
 const page = (heading, body) => `<?xml version="1.0" encoding="utf-8"?>
@@ -50,31 +72,32 @@ const pairs = text.sections.flatMap((s) => s.lines).map((l) => {
   const chunks = chunkTexts(l, file);
   return chunks.map(({ hebrew, translation }, i) => {
     number++;
-    return `<div id="text-${number}" class="pair${i === chunks.length - 1 ? " last" : ""}"><p class="he" dir="rtl">${escape(hebrew)}</p>` +
-      `<p class="en"><a class="note" href="breakdown.xhtml#chunk-${number}">[${number}]</a> ${escape(translation)}</p></div>`;
+    return `<div id="text-${number}" class="pair${i === chunks.length - 1 ? " last" : ""}"><div class="number"><a href="breakdown.xhtml#chunk-${number}">${number}</a></div>` +
+      `<div class="body"><p class="he" dir="rtl">${escape(hebrew)}</p><p class="en">${escape(translation)}</p></div></div>`;
   }).join("\n");
 });
 const total = number;
 
 number = 0;
-const word = (w) => {
+const word = (w, i, words) => {
   const root = wordRoot(w, roots, file);
   const related = relatedFor(w, root);
-  return `<div class="word"><div class="he" dir="rtl">${escape(w.hebrew)}${standardHtml(w)}</div>` +
-    `<div class="meaning">${escape(meaningText(w))}</div><div>${partsHtml(w.parts)}</div>` +
-    (root ? `<div>Root <strong>${escape(w.root)}</strong> - ${escape(root.meaning)}</div>` : "") +
+  return `<div class="word${i === words.length - 1 ? " word-last" : ""}"><table class="head"><tr><td class="meaning">${escape(meaningText(w))}</td>` +
+    `<td class="he" dir="rtl">${escape(w.hebrew)}${standardHtml(w)}</td></tr></table>` +
+    `<div class="parts">${partsHtml(w.parts)}</div>` +
+    (root ? `<div class="root">Root <strong>${escape(w.root)}</strong> - ${escape(root.meaning)}</div>` : "") +
     (related.length ? `<div class="related">${related.map(relatedHtml).join("")}</div>` : "") + `</div>`;
 };
 const breakdown = text.sections.map((s) =>
   (s.title ? `<h2>${escape(s.title)}</h2>` : "") +
   s.lines.flatMap((l) => l.chunks).map((c) => {
     number++;
-    return `<div class="chunk" id="chunk-${number}"><div class="he" dir="rtl">${escape(c.hebrew)}</div>` +
-      `<div class="en"><a class="note" href="text.xhtml#text-${number}">[↩ ${number}]</a> ${escape(c.translation)}</div></div>\n${c.words.map(word).join("\n")}`;
+    return `<div class="chunk" id="chunk-${number}"><div class="number"><a href="text.xhtml#text-${number}">‹ ${number}</a></div>` +
+      `<p class="he" dir="rtl">${escape(c.hebrew)}</p><p class="en">${escape(c.translation)}</p></div>\n${c.words.map(word).join("\n")}`;
   }).join("\n")).join("\n");
 if (number !== total) throw new Error("chunk numbers differ");
 
-const id = `jewish-prayer-trainer-${name}-epub-test`;
+const id = `jewish-prayer-trainer-${name}-epub-test-2`;
 const files = {
   mimetype: [strToU8("application/epub+zip"), { level: 0 }],
   "META-INF/container.xml": strToU8(`<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`),
@@ -83,17 +106,17 @@ const files = {
 <dc:identifier id="id">${id}</dc:identifier><dc:title>${escape(title)}</dc:title><dc:language>en</dc:language><dc:creator>Prayer Trainer</dc:creator>
 <meta property="dcterms:modified">${new Date().toISOString().slice(0, 19)}Z</meta><meta name="cover" content="cover"/></metadata>
 <manifest><item id="cover" href="cover.png" media-type="image/png" properties="cover-image"/><item id="css" href="style.css" media-type="text/css"/>
-<item id="font" href="hebrew.ttf" media-type="font/ttf"/><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+${FONTS.map((f, i) => `<item id="font${i}" href="${f}" media-type="font/ttf"/>`).join("")}<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
 <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
 <item id="text" href="text.xhtml" media-type="application/xhtml+xml"/><item id="breakdown" href="breakdown.xhtml" media-type="application/xhtml+xml"/></manifest>
 <spine toc="ncx"><itemref idref="text"/><itemref idref="breakdown"/></spine></package>`),
   "OEBPS/nav.xhtml": strToU8(page("Contents", `<nav epub:type="toc"><h1>Contents</h1><ol><li><a href="text.xhtml">Full text</a></li><li><a href="breakdown.xhtml">Breakdown</a></li></ol></nav>`)),
   "OEBPS/toc.ncx": strToU8(`<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1"><head><meta name="dtb:uid" content="${id}"/></head><docTitle><text>${escape(title)}</text></docTitle><navMap><navPoint id="n1" playOrder="1"><navLabel><text>Full text</text></navLabel><content src="text.xhtml"/></navPoint><navPoint id="n2" playOrder="2"><navLabel><text>Breakdown</text></navLabel><content src="breakdown.xhtml"/></navPoint></navMap></ncx>`),
   "OEBPS/style.css": strToU8(CSS),
-  "OEBPS/hebrew.ttf": readFileSync(join(ROOT, "scripts/anki/NotoSerifHebrew.ttf")),
+  ...Object.fromEntries(FONTS.map((f) => [`OEBPS/${f}`, readFileSync(join(OUT, f))])),
   "OEBPS/cover.png": readFileSync(coverFile),
   "OEBPS/text.xhtml": strToU8(page(text.title, `<h1>${escape(text.title)}</h1>\n${pairs.join("\n")}`)),
-  "OEBPS/breakdown.xhtml": strToU8(page("Breakdown", `<h1>Breakdown</h1>\n${breakdown}`)),
+  "OEBPS/breakdown.xhtml": strToU8(page("Breakdown", breakdown)),
 };
 writeFileSync(join(OUT, `${name}-epub-test.epub`), zipSync(files));
 console.log(`EPUB: ${total} links`);
