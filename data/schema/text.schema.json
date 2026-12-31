@@ -5,7 +5,7 @@
   "description": "One prayer, blessing or poem with its word-by-word breakdown. Stored in processed/json/<id>.json.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "title", "kind", "sections"],
+  "required": ["id", "title", "hebrewTitle", "kind", "sections"],
   "properties": {
     "id": {
       "description": "Matches the file name, which is the input file's name: menucha_vsimcha for texts/menucha_vsimcha.txt.",
@@ -14,6 +14,11 @@
     },
     "title": {
       "description": "The text's commonly used name, transliterated, e.g. \"Menucha V'simcha\". For part of a prayer: \"Prayer: Part\", e.g. \"Havdala: Hinei El\".",
+      "type": "string",
+      "minLength": 1
+    },
+    "hebrewTitle": {
+      "description": "The text's commonly used name in Hebrew, with nikud. For part of a prayer: the prayer and the part, separated by a colon and a space, as in title.",
       "type": "string",
       "minLength": 1
     },
