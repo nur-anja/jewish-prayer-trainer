@@ -13,23 +13,25 @@ export const COVER_CSS = `
 .cover { page: cover; position: relative; width: 90mm; height: 120mm; break-after: page; overflow: hidden; }
 .cover svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .cover .titles {
-  position: absolute; left: 9mm; right: 9mm; top: 73mm; bottom: 8mm;
+  position: absolute; left: 9mm; right: 9mm; top: 61mm; bottom: 9mm;
   display: flex; flex-direction: column; justify-content: center; align-items: center;
   text-align: center; text-wrap: balance;
 }
-.cover .prayer { font-size: 15pt; line-height: 1.3; }
-.cover .hebrew { font-size: 27pt; font-weight: bold; line-height: 1.3; }
-.cover .hebrew.long { font-size: 20pt; padding: 0 8mm; }
+.cover .prayer { font-size: 20pt; line-height: 1.3; }
+.cover .hebrew { font-size: 34pt; font-weight: bold; line-height: 1.25; }
+.cover .hebrew.long { font-size: 28pt; }
 .cover .rule { width: 14mm; border-top: 1pt solid #000; margin: 2.5mm 0; }
-.cover h1 { font-size: 13pt; font-weight: normal; line-height: 1.25; margin: 0; }
+.cover h1 { font-size: 15pt; font-weight: normal; line-height: 1.25; margin: 0; }
 `;
 
 // ---------------------------------------------------------------------------------------------
 // DRAWINGS
 //
-// In mm around (0, 0), the middle of the window, white on black. The window is 50 wide and 58 high:
-// straight up to y = -6 and a half circle of radius 25 above it.
+// In units around (0, 0), the middle of the window, white on black. The window is 50 wide and 58 high:
+// straight up to y = -6 and a half circle of radius 25 above it. The cover shows it at WINDOW_SCALE mm per unit.
 // ---------------------------------------------------------------------------------------------
+
+const WINDOW_SCALE = 0.76;
 
 const line = (d, width = 0.9) =>
   `<path d="${d}" fill="none" stroke="#fff" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;
@@ -152,8 +154,10 @@ export function coverHtml({ id, title, hebrewTitle }) {
   return (
     `<div class="cover"><svg viewBox="0 0 90 120" aria-hidden="true">` +
     `<g fill="none" stroke="#000"><rect x="4" y="4" width="82" height="112" stroke-width="1"/>` +
-    `<rect x="5.6" y="5.6" width="78.8" height="108.8" stroke-width=".3"/><path d="${arch(1.5)}" stroke-width=".4"/></g>` +
-    `<path d="${arch(0)}"/><g transform="translate(45 43)">${motif}</g></svg>` +
+    `<rect x="5.6" y="5.6" width="78.8" height="108.8" stroke-width=".3"/></g>` +
+    `<g transform="translate(45 15) scale(${WINDOW_SCALE}) translate(-45 -12)">` +
+    `<path d="${arch(1.5)}" fill="none" stroke="#000" stroke-width=".5"/><path d="${arch(0)}"/>` +
+    `<g transform="translate(45 43)">${motif}</g></g></svg>` +
     `<div class="titles">` +
     (prayer ? `<div class="prayer" dir="rtl">${escape(prayer)}</div>` : "") +
     `<div class="hebrew${part.split(" ").length > 2 ? " long" : ""}" dir="rtl">${escape(part)}</div>` +
