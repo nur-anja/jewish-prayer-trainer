@@ -7,7 +7,8 @@
 //      with the line's punctuation (chunkTexts). The chunks of a line stand closer together than the lines do.
 //      At the left of each chunk is its number, a link to the chunk's header in the breakdown.
 //   3. Breakdown, starting on a new page. For every section, its title (if it has one), then for every chunk:
-//        - header: the chunk's number, the Hebrew chunk (bold) and its translation (italic) below it
+//        - header: the chunk's number with an arrow, a link back to the chunk in the full text, the Hebrew chunk
+//          (bold) and its translation (italic) below it
 //        - a card per word, never split across pages:
 //            **word** (right)                 meaning (left), followed by "(lit. ...)" when it has one
 //            standard spelling, small, under the word, when it has one
@@ -63,7 +64,8 @@ section.full-text { break-after: page; }
   break-after: avoid;
 }
 h2 + .chunk { margin-top: 0; }
-.chunk .number { float: left; font-size: 11pt; font-weight: bold; margin-right: 3mm; }
+/* Padded, to be easy to tap. */
+.chunk .number { float: left; color: #000; font-size: 11pt; font-weight: bold; padding: 1mm 4mm 1mm 0; }
 .chunk .he { font-size: 15pt; font-weight: bold; }
 .chunk .en { clear: left; font-style: italic; margin-top: 1.5mm; }
 /* Word cards, separated by thin rules. */
@@ -112,7 +114,7 @@ function fullText(sections, file) {
   const pair = ({ hebrew, translation }) => {
     number++;
     return (
-      `<div class="pair"><a class="note" href="#chunk-${number}">${number}</a>` +
+      `<div class="pair" id="text-${number}"><a class="note" href="#chunk-${number}">${number}</a>` +
       `<div><div class="he" dir="rtl">${escape(hebrew)}</div>` +
       `<div class="en">${escape(translation)}</div></div></div>`
     );
@@ -130,7 +132,7 @@ function breakdown(sections, roots, file) {
   const chunkBreakdown = (chunk) => {
     number++;
     return (
-      `<div class="chunk" id="chunk-${number}"><span class="number">${number}</span>` +
+      `<div class="chunk" id="chunk-${number}"><a class="number" href="#text-${number}">↩ ${number}</a>` +
       `<div class="he" dir="rtl">${escape(chunk.hebrew)}</div>` +
       `<div class="en">${escape(chunk.translation)}</div></div>` +
       chunk.words.map((w) => wordCard(w, roots, file)).join("")
@@ -153,4 +155,4 @@ function toHtml(text, roots, file) {
   );
 }
 
-export default { outDir: join(ROOT, "processed", "kindle"), toHtml };
+export default { outDir: join(ROOT, "processed", "kindle"), toHtml, directLinks: true };

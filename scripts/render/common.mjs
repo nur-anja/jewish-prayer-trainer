@@ -226,11 +226,13 @@ export function htmlPage(title, css, body) {
 //
 // Renders every text in processed/json/, or the files given as arguments, in every layout.
 // (The Anki deck in scripts/anki/ isn't printed with Chrome, so it shares only loadTexts.)
-// A layout is { outDir, toHtml, printsPageNumbers }: toHtml(text, roots, fileName, pages) returns the whole HTML
+// A layout is { outDir, toHtml, printsPageNumbers, directLinks }: toHtml(text, roots, fileName, pages) returns the whole HTML
 // document of one text, rendered to <outDir>/<name>.pdf.
 // A layout with printsPageNumbers prints the page numbers its links lead to. They are known only once the text is
 // laid out, so it is rendered twice: first without pages, then with pages, a Map from each link's target id to its
 // page number. The numbers must not change the layout; it fails, without writing the PDF, when they do.
+// A layout with directLinks gets links that hold their target's page and position. Chrome's links hold only the
+// target's name, which the Kindle doesn't follow.
 // ---------------------------------------------------------------------------------------------
 
 export async function main(layouts) {
@@ -266,7 +268,7 @@ export function loadTexts(args) {
   return { files, roots: JSON.parse(readFileSync(ROOTS_FILE, "utf8")) };
 }
 
-async function convert(jsonFile, roots, workDir, { outDir, toHtml, printsPageNumbers }) {
+async function convert(jsonFile, roots, workDir, { outDir, toHtml, printsPageNumbers, directLinks }) {
   const name = basename(jsonFile, ".json");
   const file = basename(jsonFile);
   const workFile = join(workDir, `${name}.pdf`);
@@ -282,6 +284,7 @@ async function convert(jsonFile, roots, workDir, { outDir, toHtml, printsPageNum
       if (printed.get(id) !== page) throw new Error(`${file}: ${id} moved from page ${page} to ${printed.get(id)}`);
     }
   }
+  if (directLinks) await makeLinksDirect(workFile);
   copyFileSync(workFile, pdfFile);
   console.log(`✓ ${pdfFile.replace(ROOT + "/", "")}`);
 }
@@ -302,6 +305,20 @@ function print(html, pdfFile) {
     ],
     { stdio: "pipe" },
   );
+}
+
+// Replaces the target name in every link of a printed PDF with the target itself.
+async function makeLinksDirect(pdfFile) {
+  const pdf = await PDFDocument.load(readFileSync(pdfFile), { updateMetadata: false });
+  const targets = pdf.catalog.lookup(PDFName.of("Dests"));
+  for (const page of pdf.getPages()) {
+    for (const ref of page.node.Annots()?.asArray() ?? []) {
+      const link = pdf.context.lookup(ref);
+      const name = link.get(PDFName.of("Dest"));
+      if (name instanceof PDFName) link.set(PDFName.of("Dest"), targets.lookup(name).clone());
+    }
+  }
+  writeFileSync(pdfFile, await pdf.save({ useObjectStreams: false }));
 }
 
 // The page number, from 1, of every element of a printed PDF that a link leads to, by the element's id.

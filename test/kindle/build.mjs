@@ -1,6 +1,5 @@
-// Test versions of one text for the Kindle, to find out what it supports:
-//   <name>-pdf-test.pdf    the Kindle PDF with links that point straight at a page instead of at a name
-//   <name>-epub-test.epub  an EPUB with a library cover and links from the full text to the breakdown
+// Test version of one text for the Kindle, to find out what it supports:
+//   <name>-epub-test.epub  an EPUB with a library cover and links between the full text and the breakdown
 //
 // Usage: node test/kindle/build.mjs <name> <cover image, png>
 
@@ -8,34 +7,11 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { strToU8, zipSync } from "fflate";
-import { PDFDocument, PDFName } from "pdf-lib";
 import { chunkTexts, escape, meaningText, partsHtml, relatedFor, relatedHtml, ROOT, standardHtml, wordRoot } from "../../scripts/render/common.mjs";
 
 const OUT = dirname(fileURLToPath(import.meta.url));
 const [name, coverFile] = process.argv.slice(2);
 const json = (n) => JSON.parse(readFileSync(join(ROOT, "processed/json", `${n}.json`), "utf8"));
-
-// --- PDF ---
-{
-  const pdf = await PDFDocument.load(readFileSync(join(ROOT, "processed/kindle", `${name}.pdf`)));
-  const key = PDFName.of("Dest");
-  const dests = pdf.catalog.lookup(PDFName.of("Dests"));
-  let links = 0;
-  for (const page of pdf.getPages()) {
-    const annots = page.node.Annots();
-    for (let i = 0; i < (annots?.size() ?? 0); i++) {
-      const link = annots.lookup(i);
-      const target = link.get(key);
-      if (!(target instanceof PDFName)) continue;
-      link.set(key, dests.lookup(target).clone());
-      links++;
-    }
-  }
-  pdf.catalog.delete(PDFName.of("Dests"));
-  pdf.setTitle(`${json(name).title} (PDF test)`, { showInWindowTitleBar: true });
-  writeFileSync(join(OUT, `${name}-pdf-test.pdf`), await pdf.save({ useObjectStreams: false }));
-  console.log(`PDF: ${links} links`);
-}
 
 // --- EPUB ---
 const text = json(name);
@@ -74,7 +50,7 @@ const pairs = text.sections.flatMap((s) => s.lines).map((l) => {
   const chunks = chunkTexts(l, file);
   return chunks.map(({ hebrew, translation }, i) => {
     number++;
-    return `<div class="pair${i === chunks.length - 1 ? " last" : ""}"><p class="he" dir="rtl">${escape(hebrew)}</p>` +
+    return `<div id="text-${number}" class="pair${i === chunks.length - 1 ? " last" : ""}"><p class="he" dir="rtl">${escape(hebrew)}</p>` +
       `<p class="en"><a class="note" href="breakdown.xhtml#chunk-${number}">[${number}]</a> ${escape(translation)}</p></div>`;
   }).join("\n");
 });
@@ -94,7 +70,7 @@ const breakdown = text.sections.map((s) =>
   s.lines.flatMap((l) => l.chunks).map((c) => {
     number++;
     return `<div class="chunk" id="chunk-${number}"><div class="he" dir="rtl">${escape(c.hebrew)}</div>` +
-      `<div class="en"><span class="note">${number}</span> ${escape(c.translation)}</div></div>\n${c.words.map(word).join("\n")}`;
+      `<div class="en"><a class="note" href="text.xhtml#text-${number}">[↩ ${number}]</a> ${escape(c.translation)}</div></div>\n${c.words.map(word).join("\n")}`;
   }).join("\n")).join("\n");
 if (number !== total) throw new Error("chunk numbers differ");
 
