@@ -1,9 +1,9 @@
-// Shared by the layouts that render the text breakdowns in processed/json/ to PDFs with headless Google Chrome:
-// a4.mjs (A4 tables) and kindle.mjs (Kindle-sized cards). Each layout supplies its own HTML;
+// Shared by the layouts that render the text breakdowns in processed/json/: a4.mjs (A4 tables, a PDF printed with
+// headless Google Chrome) and kindle.mjs (an EPUB for the Kindle). Each layout supplies its own HTML;
 // this file has the grammar labels, the HTML helpers and the command-line driver used by index.mjs.
 
 import { execFileSync } from "node:child_process";
-import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -226,8 +226,10 @@ export function htmlPage(title, css, body) {
 //
 // Renders every text in processed/json/, or the files given as arguments, in every layout.
 // (The Anki deck in scripts/anki/ isn't printed with Chrome, so it shares only loadTexts.)
-// A layout is { outDir, toHtml, printsPageNumbers }: toHtml(text, roots, fileName, pages) returns the whole HTML
-// document of one text, rendered to <outDir>/<name>.pdf.
+// A layout writes <outDir>/<name>.<extension> for every text, in one of two ways:
+//   { outDir, extension, toFile }           toFile(text, roots, fileName, workDir) returns the file's contents
+//   { outDir, toHtml, printsPageNumbers }   toHtml(text, roots, fileName, pages) returns the whole HTML document,
+//                                           printed to a PDF with Chrome
 // A layout with printsPageNumbers prints the page numbers its links lead to. They are known only once the text is
 // laid out, so it is rendered twice: first without pages, then with pages, a Map from each link's target id to its
 // page number. The numbers must not change the layout; it fails, without writing the PDF, when they do.
@@ -266,43 +268,51 @@ export function loadTexts(args) {
   return { files, roots: JSON.parse(readFileSync(ROOTS_FILE, "utf8")) };
 }
 
-async function convert(jsonFile, roots, workDir, { outDir, toHtml, printsPageNumbers }) {
-  const name = basename(jsonFile, ".json");
+async function convert(jsonFile, roots, workDir, layout) {
   const file = basename(jsonFile);
-  const workFile = join(workDir, `${name}.pdf`);
-  const pdfFile = join(outDir, `${name}.pdf`);
   const text = JSON.parse(readFileSync(jsonFile, "utf8"));
+  const outFile = join(layout.outDir, `${basename(jsonFile, ".json")}.${layout.extension ?? "pdf"}`);
+  const contents = layout.toFile ? layout.toFile(text, roots, file, workDir) : await toPdf(text, roots, file, workDir, layout);
+  writeFileSync(outFile, contents);
+  console.log(`✓ ${outFile.replace(ROOT + "/", "")}`);
+}
 
-  print(toHtml(text, roots, file), workFile);
+async function toPdf(text, roots, file, workDir, { toHtml, printsPageNumbers }) {
+  const pdfFile = join(workDir, `${file}.pdf`);
+  print(toHtml(text, roots, file), pdfFile);
   if (printsPageNumbers) {
-    const pages = await linkPages(workFile);
-    print(toHtml(text, roots, file, pages), workFile);
-    const printed = await linkPages(workFile);
+    const pages = await linkPages(pdfFile);
+    print(toHtml(text, roots, file, pages), pdfFile);
+    const printed = await linkPages(pdfFile);
     for (const [id, page] of pages) {
       if (printed.get(id) !== page) throw new Error(`${file}: ${id} moved from page ${page} to ${printed.get(id)}`);
     }
   }
-  copyFileSync(workFile, pdfFile);
-  console.log(`✓ ${pdfFile.replace(ROOT + "/", "")}`);
+  return readFileSync(pdfFile);
 }
 
-// Prints an HTML document to a PDF file with Chrome.
-function print(html, pdfFile) {
-  const htmlFile = `${pdfFile}.html`;
+// Opens an HTML document in Chrome, which writes outFile as the options say.
+function chrome(html, outFile, options) {
+  const htmlFile = `${outFile}.html`;
   writeFileSync(htmlFile, html);
   execFileSync(
     CHROME,
     [
       "--headless",
       "--disable-gpu",
-      "--no-pdf-header-footer",
       "--virtual-time-budget=10000", // give the web font time to load
-      `--print-to-pdf=${pdfFile}`,
+      ...options,
       pathToFileURL(htmlFile).href,
     ],
     { stdio: "pipe" },
   );
 }
+
+const print = (html, pdfFile) => chrome(html, pdfFile, ["--no-pdf-header-footer", `--print-to-pdf=${pdfFile}`]);
+
+// Writes an HTML document to a PNG of the given size in pixels.
+export const screenshot = (html, pngFile, width, height) =>
+  chrome(html, pngFile, ["--hide-scrollbars", `--window-size=${width},${height}`, `--screenshot=${pngFile}`]);
 
 // The page number, from 1, of every element of a printed PDF that a link leads to, by the element's id.
 async function linkPages(pdfFile) {

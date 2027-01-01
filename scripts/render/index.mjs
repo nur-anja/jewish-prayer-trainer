@@ -1,6 +1,6 @@
-// Render the text breakdowns in processed/json/ to PDFs in every layout, using headless Google Chrome:
+// Render the text breakdowns in processed/json/ in every layout, using headless Google Chrome:
 //   processed/pdf/<name>.pdf      A4 landscape tables (a4.mjs)
-//   processed/kindle/<name>.pdf   cards sized for a 7" Kindle (kindle.mjs)
+//   processed/kindle/<name>.epub  book for the Kindle (kindle.mjs)
 //
 // Usage:
 //   node scripts/render/index.mjs                   # every text in processed/json/

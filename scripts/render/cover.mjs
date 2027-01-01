@@ -1,37 +1,41 @@
-// Cover of the Kindle layout: the first page of every PDF, printed to the page's edges.
+// Cover of the Kindle layout: the picture the Kindle shows in the library.
 //
 // Inside a double frame, an arched black window with a white drawing (MOTIFS), then the Hebrew title and the title
 // below it. A Hebrew title of the form "Prayer: Part" puts the prayer on a smaller line above the part.
-// Black and white only, so it stays sharp on an e-ink screen.
+// Black and white only, so it stays sharp on an e-ink screen. It has Amazon's recommended shape, 1.6 times as high as
+// wide, and the frame at its very edge, since a white margin would disappear into the library's white background.
 //
 // A text gets the drawing that MOTIFS has under its id, or a Star of David when there is none.
 
-import { escape } from "./common.mjs";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { escape, htmlPage, screenshot } from "./common.mjs";
 
-export const COVER_CSS = `
-@page cover { margin: 0; }
-.cover { page: cover; position: relative; width: 90mm; height: 120mm; break-after: page; overflow: hidden; }
+// Laid out 90 x 144 mm, enlarged to the picture's size in pixels.
+const [WIDTH, HEIGHT] = [1600, 2560];
+const CSS = `
+html { zoom: ${WIDTH / ((90 / 25.4) * 96)}; }
+body { margin: 0; font-family: "Noto Serif Hebrew", serif; }
+.cover { position: relative; width: 90mm; height: 144mm; overflow: hidden; }
 .cover svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .cover .titles {
-  position: absolute; left: 11mm; right: 11mm; top: 58mm; bottom: 8mm;
+  position: absolute; left: 8mm; right: 8mm; top: 71mm; bottom: 7mm;
   display: flex; flex-direction: column; justify-content: center; align-items: center;
   text-align: center; text-wrap: balance;
 }
-.cover .prayer { font-size: 24pt; line-height: 1.3; }
-.cover .hebrew { font-size: 42pt; font-weight: bold; line-height: 1.28; }
-.cover .hebrew.long { font-size: 32pt; }
-.cover .rule { width: 14mm; border-top: 1pt solid #000; margin: 1.5mm 0 2mm; }
-.cover h1 { font-size: 18pt; font-weight: normal; line-height: 1.25; margin: 0; }
+.cover .prayer { font-size: 28pt; line-height: 1.3; }
+.cover .hebrew { font-size: 48pt; font-weight: bold; line-height: 1.28; }
+.cover .hebrew.long { font-size: 36pt; }
+.cover .rule { width: 14mm; border-top: 1pt solid #000; margin: 2.5mm 0 3mm; }
+.cover h1 { font-size: 22pt; font-weight: normal; line-height: 1.25; margin: 0; }
 `;
 
 // ---------------------------------------------------------------------------------------------
 // DRAWINGS
 //
 // In units around (0, 0), the middle of the window, white on black. The window is 50 wide and 58 high:
-// straight up to y = -6 and a half circle of radius 25 above it. The cover shows it at WINDOW_SCALE mm per unit.
+// straight up to y = -6 and a half circle of radius 25 above it. The cover scales it down a little.
 // ---------------------------------------------------------------------------------------------
-
-const WINDOW_SCALE = 0.76;
 
 const line = (d, width = 0.9) =>
   `<path d="${d}" fill="none" stroke="#fff" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;
@@ -153,15 +157,15 @@ const MOTIFS = {
     solid("M.6 2C1 4 3 5 3 7.4A3 3 0 0 1 -3 7.4C-3 5.4 0 4.6 .6 2Z", "#000"),
 };
 
-export function coverHtml({ id, title, hebrewTitle }) {
+function coverHtml({ id, title, hebrewTitle }) {
   const [part, prayer] = hebrewTitle.split(": ").reverse();
   const motif = Object.hasOwn(MOTIFS, id) ? MOTIFS[id] : starOfDavid;
   const arch = (gap) => `M${20 - gap} ${69 + gap}V37A${25 + gap} ${25 + gap} 0 0 1 ${70 + gap} 37V${69 + gap}Z`;
   return (
-    `<div class="cover"><svg viewBox="0 0 90 120" aria-hidden="true">` +
-    `<g fill="none" stroke="#000"><rect x="4" y="4" width="82" height="112" stroke-width="1"/>` +
-    `<rect x="5.6" y="5.6" width="78.8" height="108.8" stroke-width=".3"/></g>` +
-    `<g transform="translate(45 12) scale(${WINDOW_SCALE}) translate(-45 -12)">` +
+    `<div class="cover"><svg viewBox="0 0 90 144" aria-hidden="true">` +
+    `<g fill="none" stroke="#000"><rect x=".5" y=".5" width="89" height="143" stroke-width="1"/>` +
+    `<rect x="2.3" y="2.3" width="85.4" height="139.4" stroke-width=".3"/></g>` +
+    `<g transform="translate(45 13) scale(.92) translate(-45 -12)">` +
     `<path d="${arch(1.5)}" fill="none" stroke="#000" stroke-width=".5"/><path d="${arch(0)}"/>` +
     `<g transform="translate(45 43)">${motif}</g></g></svg>` +
     `<div class="titles">` +
@@ -169,4 +173,11 @@ export function coverHtml({ id, title, hebrewTitle }) {
     `<div class="hebrew${part.split(" ").length > 2 ? " long" : ""}" dir="rtl">${escape(part)}</div>` +
     `<div class="rule"></div><h1>${escape(title)}</h1></div></div>`
   );
+}
+
+// The cover of a text as a PNG.
+export function coverImage(text, workDir) {
+  const pngFile = join(workDir, `${text.id}-cover.png`);
+  screenshot(htmlPage(text.title, CSS, coverHtml(text)), pngFile, WIDTH, HEIGHT);
+  return readFileSync(pngFile);
 }
