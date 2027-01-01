@@ -21,7 +21,7 @@ const text = json(name);
 const roots = json("roots");
 const file = `${name}.json`;
 const FONTS = ["NotoSerifHebrew-Regular.ttf", "NotoSerifHebrew-Bold.ttf"];
-const title = `${text.title} (EPUB test 9)`;
+const title = `${text.title} (EPUB test 10)`;
 // Sizes are the Kindle PDF's, relative to its 10pt text. Whatever stands side by side is a row of inline blocks: the
 // Kindle ignores floats and flexbox, and splits a block with a table in it across pages. Their widths add up to less
 // than 100%, or the second could drop below the first. Colors are left to the Kindle where the PDF uses black, so that
@@ -59,9 +59,11 @@ a { color: inherit; }
 .word { border-bottom: 1px solid #888; padding: 0.5em 0; page-break-inside: avoid; break-inside: avoid; }
 .word-last { border-bottom: none; }
 .head { font-size: 1.7em; }
-/* The Kindle lines up the blocks' bottoms, not their baselines; the padding raises the meaning to the Hebrew's baseline. */
-.head .left { font-size: 0.59em; font-weight: bold; vertical-align: bottom; padding-bottom: 0.23em; }
-.head .right { font-weight: bold; white-space: nowrap; vertical-align: bottom; }
+/* The Kindle lines up the blocks' edges, not their baselines. The strut, the space after the meaning's first word, is as
+   large as the Hebrew. It makes the first line as high as the Hebrew's, so that the baselines meet in any font. */
+.head .left { font-size: 0.59em; font-weight: bold; vertical-align: top; }
+.head .right { font-weight: bold; white-space: nowrap; vertical-align: top; }
+.strut { font-size: 1.7em; letter-spacing: -0.1em; }
 .standard { font-size: 1.1em; }
 .parts, .root, .related { margin-top: 0.25em; }
 .parts div, .root, .example { padding-left: 1em; text-indent: -1em; }
@@ -95,6 +97,10 @@ const pairs = text.sections.flatMap((s) => s.lines).map((l) => {
 const total = number;
 
 number = 0;
+const strutted = (meaning) => {
+  const [first, ...rest] = meaning.split(" ");
+  return `${escape(first)}<span class="strut">${rest.length ? " " : "&#160;"}</span>${escape(rest.join(" "))}`;
+};
 const word = (w, i, words) => {
   const root = wordRoot(w, roots, file);
   const related = relatedFor(w, root);
@@ -102,7 +108,7 @@ const word = (w, i, words) => {
   const letters = w.hebrew.replace(/[^א-ת]/g, "").length;
   const share = Math.min(72, Math.max(30, 3 + 8 * letters));
   return `<div class="word${i === words.length - 1 ? " word-last" : ""}"><div class="row head">` +
-    `<span class="left" style="width: ${99 - share}%">${escape(meaningText(w))}</span>` +
+    `<span class="left" style="width: ${99 - share}%">${strutted(meaningText(w))}</span>` +
     `<span class="right he" style="width: ${share}%" dir="rtl">${escape(w.hebrew)}</span></div>` +
     (w.standard ? `<p class="standard he" dir="rtl">${escape(w.standard)}</p>` : "") +
     `<div class="parts">${partsHtml(w.parts)}</div>` +
@@ -134,7 +140,7 @@ function coverImage() {
   }
 }
 
-const id = `jewish-prayer-trainer-${name}-epub-test-9`;
+const id = `jewish-prayer-trainer-${name}-epub-test-10`;
 const files = {
   mimetype: [strToU8("application/epub+zip"), { level: 0 }],
   "META-INF/container.xml": strToU8(`<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`),
