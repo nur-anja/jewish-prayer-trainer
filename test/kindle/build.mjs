@@ -21,7 +21,7 @@ const text = json(name);
 const roots = json("roots");
 const file = `${name}.json`;
 const FONTS = ["NotoSerifHebrew-Regular.ttf", "NotoSerifHebrew-Bold.ttf"];
-const title = `${text.title} (EPUB test 11)`;
+const title = `${text.title} (EPUB test 12)`;
 // Sizes are the Kindle PDF's, relative to its 10pt text. Whatever stands side by side is a row of inline blocks: the
 // Kindle ignores floats and flexbox, and splits a block with a table in it across pages. Their widths add up to less
 // than 100%, or the second could drop below the first. Colors are left to the Kindle where the PDF uses black, so that
@@ -59,12 +59,8 @@ a { color: inherit; }
 .word { border-bottom: 1px solid #888; padding: 0.5em 0; page-break-inside: avoid; break-inside: avoid; }
 .word-last { border-bottom: none; }
 .head { font-size: 1.7em; }
-/* The Kindle lines up the blocks' edges, not their baselines. The strut, the space after the meaning's first word, is as
-   large as the Hebrew. It makes the first line as high as the Hebrew's, so that the baselines meet in any font. */
-.head .left { font-size: 0.59em; font-weight: bold; vertical-align: top; }
-.head .right { font-weight: bold; white-space: nowrap; vertical-align: top; }
-.sample { font-size: 1.7em; font-weight: bold; }
-.strut { font-size: 1.7em; letter-spacing: -0.1em; }
+.head .left { font-size: 0.59em; font-weight: bold; vertical-align: baseline; }
+.head .right { font-weight: bold; white-space: nowrap; vertical-align: baseline; }
 .standard { font-size: 1.1em; }
 .parts, .root, .related { margin-top: 0.25em; }
 .parts div, .root, .example { padding-left: 1em; text-indent: -1em; }
@@ -98,10 +94,6 @@ const pairs = text.sections.flatMap((s) => s.lines).map((l) => {
 const total = number;
 
 number = 0;
-const strutted = (meaning) => {
-  const [first, ...rest] = meaning.split(" ");
-  return `${escape(first)}<span class="strut">${rest.length ? " " : "&#160;"}</span>${escape(rest.join(" "))}`;
-};
 const word = (w, i, words) => {
   const root = wordRoot(w, roots, file);
   const related = relatedFor(w, root);
@@ -109,30 +101,13 @@ const word = (w, i, words) => {
   const letters = w.hebrew.replace(/[^א-ת]/g, "").length;
   const share = Math.min(72, Math.max(30, 3 + 8 * letters));
   return `<div class="word${i === words.length - 1 ? " word-last" : ""}"><div class="row head">` +
-    `<span class="left" style="width: ${99 - share}%">${strutted(meaningText(w))}</span>` +
+    `<span class="left" style="width: ${99 - share}%">${escape(meaningText(w))}</span>` +
     `<span class="right he" style="width: ${share}%" dir="rtl">${escape(w.hebrew)}</span></div>` +
     (w.standard ? `<p class="standard he" dir="rtl">${escape(w.standard)}</p>` : "") +
     `<div class="parts">${partsHtml(w.parts)}</div>` +
     (root ? `<div class="root">Root <strong>${escape(w.root)}</strong> - ${escape(root.meaning)}</div>` : "") +
     (related.length ? `<div class="related">${related.map(relatedHtml).join("")}</div>` : "") + `</div>`;
 };
-// Ways of putting the meaning on the Hebrew word's baseline that are being compared, each as the styles of the
-// meaning's block, of the text in it and of the Hebrew's block, inside a row in the Hebrew's size.
-const ALIGNMENTS = [
-  ["font-size: 0.59em; vertical-align: baseline", "", "vertical-align: baseline"],
-  ["font-size: 0.59em; padding-bottom: 0.23em", "", ""],
-  ["", "font-size: 0.59em", ""],
-  ["line-height: 1", "font-size: 0.59em", "line-height: 1"],
-  ["font-size: 0.59em", "position: relative; top: -0.23em", ""],
-  ["font-size: 0.59em", "vertical-align: 0.23em", ""],
-];
-const SAMPLES = [["to meet", "לִקְרַאת"], ["let us welcome (lit. we will welcome)", "נְקַבְּלָה"]];
-const style = (css) => (css ? ` style="${css}"` : "");
-const alignments = ALIGNMENTS.map(([left, inner, right], i) =>
-  `<div class="word"><p>Method ${i + 1}</p>` + SAMPLES.map(([meaning, hebrew]) =>
-    `<div class="row sample"><span class="left" style="width: 48%; ${left}"><span${style(inner)}>${meaning}</span></span>` +
-    `<span class="right he" style="width: 51%; ${right}" dir="rtl">${hebrew}</span></div>`).join("") + `</div>`).join("\n");
-
 const breakdown = text.sections.map((s) =>
   (s.title ? `<h2>${escape(s.title)}</h2>` : "") +
   s.lines.flatMap((l) => l.chunks).map((c) => {
@@ -158,7 +133,7 @@ function coverImage() {
   }
 }
 
-const id = `jewish-prayer-trainer-${name}-epub-test-11`;
+const id = `jewish-prayer-trainer-${name}-epub-test-12`;
 const files = {
   mimetype: [strToU8("application/epub+zip"), { level: 0 }],
   "META-INF/container.xml": strToU8(`<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`),
@@ -169,14 +144,13 @@ const files = {
 <manifest><item id="cover" href="cover.png" media-type="image/png" properties="cover-image"/><item id="css" href="style.css" media-type="text/css"/>
 ${FONTS.map((f, i) => `<item id="font${i}" href="${f}" media-type="font/ttf"/>`).join("")}<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
 <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
-<item id="align" href="align.xhtml" media-type="application/xhtml+xml"/><item id="text" href="text.xhtml" media-type="application/xhtml+xml"/><item id="breakdown" href="breakdown.xhtml" media-type="application/xhtml+xml"/></manifest>
-<spine toc="ncx"><itemref idref="align"/><itemref idref="text"/><itemref idref="breakdown"/></spine></package>`),
-  "OEBPS/nav.xhtml": strToU8(page("Contents", `<nav epub:type="toc"><h1>Contents</h1><ol><li><a href="align.xhtml">Alignment test</a></li><li><a href="text.xhtml">Full text</a></li><li><a href="breakdown.xhtml">Breakdown</a></li></ol></nav>`)),
-  "OEBPS/toc.ncx": strToU8(`<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1"><head><meta name="dtb:uid" content="${id}"/></head><docTitle><text>${escape(title)}</text></docTitle><navMap>${[{ name: "align", label: "Alignment test" }, { name: "text", label: "Full text" }, { name: "breakdown", label: "Breakdown" }].map((t, i) => `<navPoint id="n${i + 1}" playOrder="${i + 1}"><navLabel><text>${t.label}</text></navLabel><content src="${t.name}.xhtml"/></navPoint>`).join("")}</navMap></ncx>`),
+<item id="text" href="text.xhtml" media-type="application/xhtml+xml"/><item id="breakdown" href="breakdown.xhtml" media-type="application/xhtml+xml"/></manifest>
+<spine toc="ncx"><itemref idref="text"/><itemref idref="breakdown"/></spine></package>`),
+  "OEBPS/nav.xhtml": strToU8(page("Contents", `<nav epub:type="toc"><h1>Contents</h1><ol><li><a href="text.xhtml">Full text</a></li><li><a href="breakdown.xhtml">Breakdown</a></li></ol></nav>`)),
+  "OEBPS/toc.ncx": strToU8(`<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1"><head><meta name="dtb:uid" content="${id}"/></head><docTitle><text>${escape(title)}</text></docTitle><navMap>${[{ name: "text", label: "Full text" }, { name: "breakdown", label: "Breakdown" }].map((t, i) => `<navPoint id="n${i + 1}" playOrder="${i + 1}"><navLabel><text>${t.label}</text></navLabel><content src="${t.name}.xhtml"/></navPoint>`).join("")}</navMap></ncx>`),
   "OEBPS/style.css": strToU8(CSS),
   ...Object.fromEntries(FONTS.map((f) => [`OEBPS/${f}`, readFileSync(join(OUT, f))])),
   "OEBPS/cover.png": coverImage(),
-  "OEBPS/align.xhtml": strToU8(page("Alignment test", `<h2>Alignment test</h2>\n${alignments}`)),
   "OEBPS/text.xhtml": strToU8(page(text.title, `<h1>${escape(text.title)}</h1>\n${pairs.join("\n")}`)),
   "OEBPS/breakdown.xhtml": strToU8(page("Breakdown", breakdown)),
 };
