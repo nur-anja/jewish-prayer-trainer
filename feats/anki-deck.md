@@ -4,7 +4,7 @@ Status: done. Built with `npm run anki`; the code is in scripts/anki/. This note
 
 ## Goal
 
-A third output next to the A4 and Kindle PDFs: an Anki deck built from the same breakdowns in processed/json/, so the words and lines of each prayer can be learned with spaced repetition. Running one command rebuilds the deck, and importing the new deck into Anki updates the cards already there instead of adding duplicates, keeping their review history.
+A third output next to the A4 PDF and the Kindle EPUB: an Anki deck built from the same breakdowns in processed/json/, so the words and lines of each prayer can be learned with spaced repetition. Running one command rebuilds the deck, and importing the new deck into Anki updates the cards already there instead of adding duplicates, keeping their review history.
 
 ## Background
 
