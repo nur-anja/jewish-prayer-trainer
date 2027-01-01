@@ -21,10 +21,11 @@ const text = json(name);
 const roots = json("roots");
 const file = `${name}.json`;
 const FONTS = ["NotoSerifHebrew-Regular.ttf", "NotoSerifHebrew-Bold.ttf"];
-const title = `${text.title} (EPUB test 6)`;
-// Sizes are the Kindle PDF's, relative to its 10pt text. Whatever stands side by side is a table: the Kindle ignores
-// floats and flexbox. It doesn't reliably keep blocks together either, so a chunk of the full text is a single table,
-// and every chunk of the breakdown starts a new page, to keep its header with its first word. Colors are left to the Kindle where the PDF uses black, so that dark mode works.
+const title = `${text.title} (EPUB test 7)`;
+// Sizes are the Kindle PDF's, relative to its 10pt text. Whatever stands side by side is a table with a single row: the
+// Kindle ignores floats and flexbox, and adds a zoom button to a table with more rows. It doesn't reliably keep blocks
+// together, so every chunk of the breakdown starts a new page, to keep its header with its first word; for the full
+// text, LAYOUTS are being compared. Colors are left to the Kindle where the PDF uses black, so that dark mode works.
 const CSS = `
 @font-face { font-family: "Noto Serif Hebrew"; src: url(NotoSerifHebrew-Regular.ttf); font-weight: normal; }
 @font-face { font-family: "Noto Serif Hebrew"; src: url(NotoSerifHebrew-Bold.ttf); font-weight: bold; }
@@ -41,7 +42,12 @@ tr { page-break-inside: avoid; break-inside: avoid; }
 td { padding: 0; border: none; }
 .number { width: 15%; font-weight: bold; font-size: 1.1em; text-align: left; vertical-align: top; white-space: nowrap; }
 .body { width: 85%; vertical-align: top; }
-.translation { text-align: left; }
+.keep { page-break-inside: avoid; break-inside: avoid; }
+.keep table, .keep td, .keep .he { page-break-after: avoid; break-after: avoid; }
+.keep .en { page-break-before: avoid; break-before: avoid; }
+.pair .inline-number { display: inline-block; width: 15%; font-weight: bold; font-size: 0.8em; text-align: left; vertical-align: top; }
+.pair .inline-body { display: inline-block; width: 82%; vertical-align: top; text-align: right; }
+.pair .pulled { margin-left: -17.6%; }
 .pair { margin: 0 0 0.45em; page-break-inside: avoid; break-inside: avoid; }
 .last { margin-bottom: 1.5em; }
 .pair .number { padding: 0.3em 0; }
@@ -76,19 +82,40 @@ const page = (heading, body) => `<?xml version="1.0" encoding="utf-8"?>
 <body>${body}</body></html>`;
 
 // A chunk with its number, a link, at the left, and the translation below them, starting under the number.
-// One table, for the Kindle to keep on one page.
 const numbered = (link, hebrew, translation) =>
-  `<table><tr><td class="number">${link}</td><td class="body"><p class="he" dir="rtl">${escape(hebrew)}</p></td></tr>` +
-  `<tr><td class="translation" colspan="2"><p class="en">${escape(translation)}</p></td></tr></table>`;
+  `<table><tr><td class="number">${link}</td><td class="body"><p class="he" dir="rtl">${escape(hebrew)}</p></td></tr></table>` +
+  `<p class="en">${escape(translation)}</p>`;
+
+// The ways of laying out a chunk of the full text that are being compared, for one that the Kindle keeps on one page.
+const keep = (html) => `<div class="keep">${html}</div>`;
+const LAYOUTS = {
+  A: ["Breaks forbidden around the translation", (link, he, en) => keep(numbered(link, he, en))],
+  B: ["A table around the whole chunk", (link, he, en) => `<table><tr><td>${keep(numbered(link, he, en))}</td></tr></table>`],
+  C: ["No tables", (link, he, en) =>
+    keep(`<div class="he"><span class="inline-number">${link}</span><span class="inline-body" dir="rtl">${escape(he)}</span></div>` +
+      `<p class="en">${escape(en)}</p>`)],
+  D: ["Translation pulled to the left", (link, he, en) =>
+    `<table><tr><td class="number">${link}</td><td class="body"><p class="he" dir="rtl">${escape(he)}</p>` +
+    `<p class="en pulled">${escape(en)}</p></td></tr></table>`],
+  E: ["Number in front of the translation", (link, he, en) =>
+    keep(`<p class="he" dir="rtl">${escape(he)}</p><p class="en"><strong>${link}</strong>  ${escape(en)}</p>`)],
+};
 
 let number = 0;
-const pairs = text.sections.flatMap((s) => s.lines).map((l) => {
-  const chunks = chunkTexts(l, file);
-  return chunks.map(({ hebrew, translation }, i) => {
-    number++;
-    return `<div id="text-${number}" class="pair${i === chunks.length - 1 ? " last" : ""}">${numbered(`<a href="breakdown.xhtml#chunk-${number}">${number}</a>`, hebrew, translation)}</div>`;
+const fullText = (layout) => {
+  number = 0;
+  return text.sections.flatMap((s) => s.lines).map((l) => {
+    const chunks = chunkTexts(l, file);
+    return chunks.map(({ hebrew, translation }, i) => {
+      number++;
+      return `<div id="text-${number}" class="pair${i === chunks.length - 1 ? " last" : ""}">` +
+        `${layout(`<a href="breakdown.xhtml#chunk-${number}">${number}</a>`, hebrew, translation)}</div>`;
+    }).join("\n");
   }).join("\n");
-});
+};
+const texts = Object.entries(LAYOUTS).map(([letter, [label, layout]]) => ({
+  name: `text-${letter.toLowerCase()}`, label: `${letter}. ${label}`, body: fullText(layout),
+}));
 const total = number;
 
 number = 0;
@@ -107,7 +134,7 @@ const breakdown = text.sections.map((s) =>
     number++;
     const first = i === 0 && (s.title || number === 1);
     return `<div class="chunk${first ? " chunk-first" : ""}" id="chunk-${number}">` +
-      `${numbered(`<a href="text.xhtml#text-${number}">‹ ${number}</a>`, c.hebrew, c.translation)}</div>\n${c.words.map(word).join("\n")}`;
+      `${numbered(`<a href="text-a.xhtml#text-${number}">‹ ${number}</a>`, c.hebrew, c.translation)}</div>\n${c.words.map(word).join("\n")}`;
   }).join("\n")).join("\n");
 if (number !== total) throw new Error("chunk numbers differ");
 
@@ -126,7 +153,7 @@ function coverImage() {
   }
 }
 
-const id = `jewish-prayer-trainer-${name}-epub-test-6`;
+const id = `jewish-prayer-trainer-${name}-epub-test-7`;
 const files = {
   mimetype: [strToU8("application/epub+zip"), { level: 0 }],
   "META-INF/container.xml": strToU8(`<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`),
@@ -137,14 +164,14 @@ const files = {
 <manifest><item id="cover" href="cover.png" media-type="image/png" properties="cover-image"/><item id="css" href="style.css" media-type="text/css"/>
 ${FONTS.map((f, i) => `<item id="font${i}" href="${f}" media-type="font/ttf"/>`).join("")}<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
 <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
-<item id="text" href="text.xhtml" media-type="application/xhtml+xml"/><item id="breakdown" href="breakdown.xhtml" media-type="application/xhtml+xml"/></manifest>
-<spine toc="ncx"><itemref idref="text"/><itemref idref="breakdown"/></spine></package>`),
-  "OEBPS/nav.xhtml": strToU8(page("Contents", `<nav epub:type="toc"><h1>Contents</h1><ol><li><a href="text.xhtml">Full text</a></li><li><a href="breakdown.xhtml">Breakdown</a></li></ol></nav>`)),
-  "OEBPS/toc.ncx": strToU8(`<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1"><head><meta name="dtb:uid" content="${id}"/></head><docTitle><text>${escape(title)}</text></docTitle><navMap><navPoint id="n1" playOrder="1"><navLabel><text>Full text</text></navLabel><content src="text.xhtml"/></navPoint><navPoint id="n2" playOrder="2"><navLabel><text>Breakdown</text></navLabel><content src="breakdown.xhtml"/></navPoint></navMap></ncx>`),
+${texts.map((t) => `<item id="${t.name}" href="${t.name}.xhtml" media-type="application/xhtml+xml"/>`).join("")}<item id="breakdown" href="breakdown.xhtml" media-type="application/xhtml+xml"/></manifest>
+<spine toc="ncx">${texts.map((t) => `<itemref idref="${t.name}"/>`).join("")}<itemref idref="breakdown"/></spine></package>`),
+  "OEBPS/nav.xhtml": strToU8(page("Contents", `<nav epub:type="toc"><h1>Contents</h1><ol>${texts.map((t) => `<li><a href="${t.name}.xhtml">${t.label}</a></li>`).join("")}<li><a href="breakdown.xhtml">Breakdown</a></li></ol></nav>`)),
+  "OEBPS/toc.ncx": strToU8(`<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1"><head><meta name="dtb:uid" content="${id}"/></head><docTitle><text>${escape(title)}</text></docTitle><navMap>${[...texts, { name: "breakdown", label: "Breakdown" }].map((t, i) => `<navPoint id="n${i + 1}" playOrder="${i + 1}"><navLabel><text>${t.label}</text></navLabel><content src="${t.name}.xhtml"/></navPoint>`).join("")}</navMap></ncx>`),
   "OEBPS/style.css": strToU8(CSS),
   ...Object.fromEntries(FONTS.map((f) => [`OEBPS/${f}`, readFileSync(join(OUT, f))])),
   "OEBPS/cover.png": coverImage(),
-  "OEBPS/text.xhtml": strToU8(page(text.title, `<h1>${escape(text.title)}</h1>\n${pairs.join("\n")}`)),
+  ...Object.fromEntries(texts.map((t) => [`OEBPS/${t.name}.xhtml`, strToU8(page(t.label, `<h1>Layout ${t.label[0]}</h1>\n${t.body}`))])),
   "OEBPS/breakdown.xhtml": strToU8(page("Breakdown", breakdown)),
 };
 writeFileSync(join(OUT, `${name}-epub-test.epub`), zipSync(files));
