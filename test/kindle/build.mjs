@@ -21,7 +21,7 @@ const text = json(name);
 const roots = json("roots");
 const file = `${name}.json`;
 const FONTS = ["NotoSerifHebrew-Regular.ttf", "NotoSerifHebrew-Bold.ttf"];
-const title = `${text.title} (EPUB test 4)`;
+const title = `${text.title} (EPUB test 5)`;
 // Sizes are the Kindle PDF's, relative to its 10pt text. Whatever stands side by side is a table with a single row: the
 // Kindle ignores floats and flexbox. It also ignores page-break-inside and page-break-after, so every chunk starts a
 // new page, to keep its header with its first word. Colors are left to the Kindle where the PDF uses black, so that dark mode works.
@@ -40,7 +40,6 @@ table { width: 100%; border-collapse: collapse; }
 td { padding: 0; border: none; }
 .number { width: 15%; font-weight: bold; font-size: 1.1em; text-align: left; vertical-align: top; white-space: nowrap; }
 .body { width: 85%; vertical-align: top; }
-/* Full text: the number at the left, the chunk beside it. */
 .pair { margin: 0 0 0.45em; page-break-inside: avoid; }
 .last { margin-bottom: 1.5em; }
 .pair .number { padding: 0.3em 0; }
@@ -74,10 +73,10 @@ const page = (heading, body) => `<?xml version="1.0" encoding="utf-8"?>
 <head><meta charset="utf-8"/><title>${escape(heading)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head>
 <body>${body}</body></html>`;
 
-// A chunk with its number, a link, at the left.
+// A chunk with its number, a link, at the left, and the translation below them, starting under the number.
 const numbered = (link, hebrew, translation) =>
-  `<table><tr><td class="number">${link}</td><td class="body"><p class="he" dir="rtl">${escape(hebrew)}</p>` +
-  `<p class="en">${escape(translation)}</p></td></tr></table>`;
+  `<table><tr><td class="number">${link}</td><td class="body"><p class="he" dir="rtl">${escape(hebrew)}</p></td></tr></table>` +
+  `<p class="en">${escape(translation)}</p>`;
 
 let number = 0;
 const pairs = text.sections.flatMap((s) => s.lines).map((l) => {
@@ -124,7 +123,7 @@ function coverImage() {
   }
 }
 
-const id = `jewish-prayer-trainer-${name}-epub-test-4`;
+const id = `jewish-prayer-trainer-${name}-epub-test-5`;
 const files = {
   mimetype: [strToU8("application/epub+zip"), { level: 0 }],
   "META-INF/container.xml": strToU8(`<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`),
