@@ -21,7 +21,7 @@ const text = json(name);
 const roots = json("roots");
 const file = `${name}.json`;
 const FONTS = ["NotoSerifHebrew-Regular.ttf", "NotoSerifHebrew-Bold.ttf"];
-const title = `${text.title} (EPUB test 8)`;
+const title = `${text.title} (EPUB test 9)`;
 // Sizes are the Kindle PDF's, relative to its 10pt text. Whatever stands side by side is a row of inline blocks: the
 // Kindle ignores floats and flexbox, and splits a block with a table in it across pages. Their widths add up to less
 // than 100%, or the second could drop below the first. Colors are left to the Kindle where the PDF uses black, so that
@@ -59,8 +59,9 @@ a { color: inherit; }
 .word { border-bottom: 1px solid #888; padding: 0.5em 0; page-break-inside: avoid; break-inside: avoid; }
 .word-last { border-bottom: none; }
 .head { font-size: 1.7em; }
-.head .left { font-size: 0.59em; font-weight: bold; }
-.head .right { font-weight: bold; white-space: nowrap; }
+/* The Kindle lines up the blocks' bottoms, not their baselines; the padding raises the meaning to the Hebrew's baseline. */
+.head .left { font-size: 0.59em; font-weight: bold; vertical-align: bottom; padding-bottom: 0.23em; }
+.head .right { font-weight: bold; white-space: nowrap; vertical-align: bottom; }
 .standard { font-size: 1.1em; }
 .parts, .root, .related { margin-top: 0.25em; }
 .parts div, .root, .example { padding-left: 1em; text-indent: -1em; }
@@ -133,7 +134,7 @@ function coverImage() {
   }
 }
 
-const id = `jewish-prayer-trainer-${name}-epub-test-8`;
+const id = `jewish-prayer-trainer-${name}-epub-test-9`;
 const files = {
   mimetype: [strToU8("application/epub+zip"), { level: 0 }],
   "META-INF/container.xml": strToU8(`<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`),
