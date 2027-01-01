@@ -21,7 +21,7 @@ const text = json(name);
 const roots = json("roots");
 const file = `${name}.json`;
 const FONTS = ["NotoSerifHebrew-Regular.ttf", "NotoSerifHebrew-Bold.ttf"];
-const title = `${text.title} (EPUB test 12)`;
+const title = `${text.title} (EPUB test 13)`;
 // Sizes are the Kindle PDF's, relative to its 10pt text. Whatever stands side by side is a row of inline blocks: the
 // Kindle ignores floats and flexbox, and splits a block with a table in it across pages. Their widths add up to less
 // than 100%, or the second could drop below the first. Colors are left to the Kindle where the PDF uses black, so that
@@ -31,7 +31,7 @@ const CSS = `
 @font-face { font-family: "Noto Serif Hebrew"; src: url(NotoSerifHebrew-Bold.ttf); font-weight: bold; }
 body { font-family: "Noto Serif Hebrew", serif; line-height: 1.3; margin: 0; }
 h1 { font-size: 1.6em; text-align: center; margin: 0 0 1em; }
-h2 { font-size: 1.4em; text-align: center; margin: 0 0 0.6em; page-break-before: always; page-break-after: avoid; }
+h2 { font-size: 1.4em; text-align: center; margin: 0 0 0.6em; page-break-after: avoid; break-after: avoid; }
 p { margin: 0; text-indent: 0; }
 a { color: inherit; }
 .he, strong { font-family: "Noto Serif Hebrew", serif; }
@@ -50,7 +50,7 @@ a { color: inherit; }
 .last { margin-bottom: 1.5em; }
 .pair .number { font-size: 1.4em; }
 /* Chunk header, kept with its first word. */
-.start { margin-top: 1.2em; page-break-inside: avoid; break-inside: avoid; }
+.start { page-break-inside: avoid; break-inside: avoid; }
 .chunk { border-top: 2px solid; border-bottom: 2px solid; padding: 0.4em 0; page-break-after: avoid; break-after: avoid; }
 .chunk .number { font-size: 1.5em; }
 .chunk .right { font-weight: bold; }
@@ -68,7 +68,8 @@ a { color: inherit; }
 .parts .nested { padding-left: 1em; text-indent: 0; font-size: 0.85em; }
 .related { font-size: 0.9em; }
 .example { margin-top: 0.2em; }
-.example .sub { font-size: 0.9em; text-indent: 0; padding-left: 0; }
+/* The usage of a related word. In percent: the Kindle shrinks indents given in em to about a third. */
+.example .sub { font-size: 0.9em; text-indent: 0; padding-left: 0; margin-left: 6%; }
 .src, .tag { font-style: italic; }
 `;
 const page = (heading, body) => `<?xml version="1.0" encoding="utf-8"?>
@@ -88,7 +89,7 @@ const pairs = text.sections.flatMap((s) => s.lines).map((l) => {
   return chunks.map(({ hebrew, translation }, i) => {
     number++;
     return `<div id="text-${number}" class="pair${i === chunks.length - 1 ? " last" : ""}">` +
-      `${numbered(`<a href="breakdown.xhtml#chunk-${number}">${number}</a>`, hebrew, translation)}</div>`;
+      `${numbered(`<a href="chunk-${number}.xhtml#chunk-${number}">${number}</a>`, hebrew, translation)}</div>`;
   }).join("\n");
 });
 const total = number;
@@ -108,14 +109,20 @@ const word = (w, i, words) => {
     (root ? `<div class="root">Root <strong>${escape(w.root)}</strong> - ${escape(root.meaning)}</div>` : "") +
     (related.length ? `<div class="related">${related.map(relatedHtml).join("")}</div>` : "") + `</div>`;
 };
-const breakdown = text.sections.map((s) =>
-  (s.title ? `<h2>${escape(s.title)}</h2>` : "") +
-  s.lines.flatMap((l) => l.chunks).map((c) => {
+// The breakdown: every chunk is a chapter, a file of its own, titled with its Hebrew. The title of a section stands
+// above its first chunk.
+const chapters = text.sections.flatMap((s) =>
+  s.lines.flatMap((l) => l.chunks).map((c, i) => {
     number++;
     const [first, ...rest] = c.words.map(word);
-    return `<div class="start"><div class="chunk" id="chunk-${number}">` +
-      `${numbered(`<a href="text.xhtml#text-${number}">‹ ${number}</a>`, c.hebrew, c.translation)}</div>\n${first}</div>\n${rest.join("\n")}`;
-  }).join("\n")).join("\n");
+    return {
+      name: `chunk-${number}`,
+      title: c.hebrew,
+      body: (i === 0 && s.title ? `<h2>${escape(s.title)}</h2>` : "") +
+        `<div class="start"><div class="chunk" id="chunk-${number}">` +
+        `${numbered(`<a href="text.xhtml#text-${number}">‹ ${number}</a>`, c.hebrew, c.translation)}</div>\n${first}</div>\n${rest.join("\n")}`,
+    };
+  }));
 if (number !== total) throw new Error("chunk numbers differ");
 
 // The cover as a 1600 x 2560 picture; it is laid out 90 mm wide.
@@ -133,7 +140,8 @@ function coverImage() {
   }
 }
 
-const id = `jewish-prayer-trainer-${name}-epub-test-12`;
+const id = `jewish-prayer-trainer-${name}-epub-test-13`;
+const contents = [{ name: "text", title: "Full text" }, ...chapters];
 const files = {
   mimetype: [strToU8("application/epub+zip"), { level: 0 }],
   "META-INF/container.xml": strToU8(`<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`),
@@ -144,15 +152,15 @@ const files = {
 <manifest><item id="cover" href="cover.png" media-type="image/png" properties="cover-image"/><item id="css" href="style.css" media-type="text/css"/>
 ${FONTS.map((f, i) => `<item id="font${i}" href="${f}" media-type="font/ttf"/>`).join("")}<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
 <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
-<item id="text" href="text.xhtml" media-type="application/xhtml+xml"/><item id="breakdown" href="breakdown.xhtml" media-type="application/xhtml+xml"/></manifest>
-<spine toc="ncx"><itemref idref="text"/><itemref idref="breakdown"/></spine></package>`),
-  "OEBPS/nav.xhtml": strToU8(page("Contents", `<nav epub:type="toc"><h1>Contents</h1><ol><li><a href="text.xhtml">Full text</a></li><li><a href="breakdown.xhtml">Breakdown</a></li></ol></nav>`)),
-  "OEBPS/toc.ncx": strToU8(`<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1"><head><meta name="dtb:uid" content="${id}"/></head><docTitle><text>${escape(title)}</text></docTitle><navMap>${[{ name: "text", label: "Full text" }, { name: "breakdown", label: "Breakdown" }].map((t, i) => `<navPoint id="n${i + 1}" playOrder="${i + 1}"><navLabel><text>${t.label}</text></navLabel><content src="${t.name}.xhtml"/></navPoint>`).join("")}</navMap></ncx>`),
+${contents.map(({ name }) => `<item id="${name}" href="${name}.xhtml" media-type="application/xhtml+xml"/>`).join("")}</manifest>
+<spine toc="ncx">${contents.map(({ name }) => `<itemref idref="${name}"/>`).join("")}</spine></package>`),
+  "OEBPS/nav.xhtml": strToU8(page("Contents", `<nav epub:type="toc"><h1>Contents</h1><ol>${contents.map(({ name, title }) => `<li><a href="${name}.xhtml">${escape(title)}</a></li>`).join("")}</ol></nav>`)),
+  "OEBPS/toc.ncx": strToU8(`<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1"><head><meta name="dtb:uid" content="${id}"/></head><docTitle><text>${escape(title)}</text></docTitle><navMap>${contents.map((t, i) => `<navPoint id="n${i + 1}" playOrder="${i + 1}"><navLabel><text>${escape(t.title)}</text></navLabel><content src="${t.name}.xhtml"/></navPoint>`).join("")}</navMap></ncx>`),
   "OEBPS/style.css": strToU8(CSS),
   ...Object.fromEntries(FONTS.map((f) => [`OEBPS/${f}`, readFileSync(join(OUT, f))])),
   "OEBPS/cover.png": coverImage(),
   "OEBPS/text.xhtml": strToU8(page(text.title, `<h1>${escape(text.title)}</h1>\n${pairs.join("\n")}`)),
-  "OEBPS/breakdown.xhtml": strToU8(page("Breakdown", breakdown)),
+  ...Object.fromEntries(chapters.map((c) => [`OEBPS/${c.name}.xhtml`, strToU8(page(c.title, c.body))])),
 };
 writeFileSync(join(OUT, `${name}-epub-test.epub`), zipSync(files));
 console.log(`EPUB: ${total} links`);
